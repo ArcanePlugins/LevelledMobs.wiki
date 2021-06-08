@@ -18,3 +18,7 @@ How it works:
 * plugin conditions.  Have rules only apply to mobs from specific 3rd party plugins.
 * attribute multipliers use a different formula which should have more predictable results
 * custom mob groups.  Create a defined list of mobs then make rules apply or excluded from them
+* baby mob rule separation.  You can define separate rules / behaviors for baby mob variants
+* attributes are applied differently so that the base values are not overwritten.  This means that mobs with different variants of health, etc are preserved such as with horses and other tamable mobs.
+* added PAPI support for %level% and %displayname%
+
