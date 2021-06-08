@@ -6,7 +6,6 @@ How it works:
 * New Levelled Spawners.  Use a command to create a spawner that creates LevelledMobs only in a specific level or range of levels.
 * New mob commands.  Run commands when a mob is killed.  Can have specific conditions and placeholders are provided
 * New customdrops features: drop mob heads, custom mob head textures, overall chance, player caused only option
-* new options added: 
 * new option sunlight-intensity: have mobs burn in the daylight faster
 * customized tiered coloring scheme for nametags
 * new levelling scheme: blended levelling.  Combines y levelling and spawn distance levelling 
