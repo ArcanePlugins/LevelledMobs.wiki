@@ -10,12 +10,13 @@ Once you've sorted out the plugin's requirements of your server and what depende
 
 To update the plugin, simply delete the older version's file and follow the installation steps below. If you're downloading for the first time, follow the installation steps below.
 
-1. [Download LevelledMobs](https://www.spigotmc.org/resources/levelledmobs.74304/). If you wish to see LevelledMobs nametags, you must also download [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
-2. Move the downloaded file(s) into your server's `/plugins/` directory.
-3. Stop your server if it is already running. Afterwards, start it back up to let LevelledMobs generate its configuration files.
-4. Go to your server's `/plugins/LevelledMobs/` folder and edit the configuration files to your liking.
-5. Save your edits and run `/lm reload` to apply your changes to the configuration files.
-6. Done, we hope you enjoy LevelledMobs! :)
+1. [Download LevelledMobs](https://www.spigotmc.org/resources/levelledmobs.74304/).
+2. If you wish to see LevelledMobs nametags, you must also download [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
+3. Move the downloaded file(s) into your server's `/plugins/` directory.
+4. Stop your server if it is already running. Afterwards, start it back up to let LevelledMobs generate its configuration files.
+5. Go to your server's `/plugins/LevelledMobs/` folder and edit the configuration files to your liking.
+6. Save your edits and run `/lm reload` to apply your changes to the configuration files.
+7. Done, we hope you enjoy LevelledMobs! :)
 
 ***
 
