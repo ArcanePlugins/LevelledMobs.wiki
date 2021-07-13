@@ -1,3 +1,7 @@
+Here is a list of WorldGuard flags you can use for your WorldGuard regions - you must have WorldGuard installed if you wish to use these features. Note that WorldGuard is not required to be installed alongside LevelledMobs.
+
+***
+
 **This information has not been updated since Janurary 2021, it is likely outdated.** Please contact us if you wish to know the latest information. We will update this page in the near future.
 
 ***
