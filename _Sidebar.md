@@ -7,6 +7,7 @@ Below are the pages on the Wiki which you can read.
 * [Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
 * [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
 * [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
+* [Community Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Config-Translations)
 
 # Integrations
 * [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
@@ -19,3 +20,4 @@ Below are the pages on the Wiki which you can read.
 * [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
 * [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
 * [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
+* [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
