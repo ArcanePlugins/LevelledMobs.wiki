@@ -40,8 +40,8 @@ We have specifically tested the following plugins, with positive results, and ma
 ## Selection of plugins that also modify mobs
 > LM integrates with several plugins which then allow you to stop LevelledMobs from levelling mobs that belong to such other plugins. These are:
 > * MythicMobs
-* InfernalMobs
-* EliteMobs
-* Shopkeepers
-* Citizens
-* DangerousCaves
+> * InfernalMobs
+> * EliteMobs
+> * Shopkeepers
+> * Citizens
+> * DangerousCaves
