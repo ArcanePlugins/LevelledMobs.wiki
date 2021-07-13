@@ -1,0 +1,56 @@
+The following translations have been kindly provided by members of the community.
+
+If you have translated any LevelledMobs files, feel free to contact an ArcanePlugins administrator via our <a href="https://www.discord.io/arcaneplugins">Discord Server</a> and it can be listed here! :smiley:
+
+***
+
+# Up-to-date translations:
+(as of LevelledMobs v3.0.6)
+
+## Chinese (汉语)
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+    </tr>
+    <tr>
+        <td><a href="https://www.spigotmc.org/members/466850/">hope_no_no_no</a></td>
+        <td>settings.yml</td>
+        <td>30</td>
+        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">Attachment</a></td>
+    </tr>
+    <tr>
+        <td><a href="https://www.spigotmc.org/members/466850/">hope_no_no_no</a></td>
+        <td>messages.yml</td>
+        <td>4</td>
+        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">Attachment</a></td>
+    </tr>
+</table>
+
+***
+
+# Outdated translations:
+
+## Spanish (Español)
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+    </tr>
+    <tr>
+        <td>!xDiegoAV</td>
+        <td>messages.yml</td>
+        <td>3</td>
+        <td><a href="https://hatebin.com/lszgeupwpd">Hastebin</a></td>
+    </tr>
+    <tr>
+        <td><a href="https://www.spigotmc.org/members/236879/">Ant4rez</a></td>
+        <td>messages.yml</td>
+        <td>1</td>
+        <td><a href="https://hatebin.com/qlnzurobeq">Hastebin</a></td>
+    </tr>
+</table>
