@@ -1,0 +1,20 @@
+# Welcome!
+Below are the pages on the Wiki which you can read.
+
+# For Server Owners
+* [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
+* [Installation](https://github.com/lokka30/LevelledMobs/wiki/Installation)
+* [Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
+* [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
+* [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
+
+# Integrations
+* [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
+
+# For Developers
+* [Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
+* [Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
+
+# Other Info
+* [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
+* [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
