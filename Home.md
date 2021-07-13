@@ -1,3 +1,5 @@
+![LevelledMobs Banner Image](https://i.ibb.co/L1qh4js/banner.png)
+
 ## Welcome to the LevelledMobs wiki!
 
 ## Navigation
