@@ -1,4 +1,4 @@
-# Your questions, answered!
+Here are some questions which we are frequently asked - and of course, our answer!
 
 ## Why are LM's custom nametags not showing?
 > Please ensure you have followed the installation instructions page on the Wiki :)
