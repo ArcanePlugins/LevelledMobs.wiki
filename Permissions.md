@@ -1,7 +1,11 @@
-Note: This page is partly outdated as it was last modified in Jan 2021. We will update this information as soon as we can. Please chat to us on our Discord if you have any issues.
+# LevelledMobs Permissions
+Here are the list of permissions you can utilise with an installed permissions plugin (we recommend LuckPerms).
 
-# Permissions
-The following permissions can be assigned to users or groups using your favoured permissions plugin to allow players which are not of operator status to use certain or all permissible features that LevelledMobs has to offer, i.e. commands.
+***
+
+**This page is partly outdated as it was last modified in Jan 2021.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
+
+***
 
 * `levelledmobs.*`
   * Access to all LevelledMobs permissions.
