@@ -1,7 +1,3 @@
-# WorldGuard Flags List
-
-***
-
 **This information has not been updated since Janurary 2021, it is likely outdated.** Please contact us if you wish to know the latest information. We will update this page in the near future.
 
 ***
