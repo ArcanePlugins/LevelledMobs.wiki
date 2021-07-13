@@ -5,7 +5,7 @@ Before you install the plugin, ensure that your server meets the criteria for LM
 1. Must be running Minecraft 1.14.x to 1.17.x. **In most cases: the newer, the better.**
 2. Your server software must be based off of **Bukkit**. Popular examples are **SpigotMC**, **PaperMC**, **Tuinity** and **Purpur**. **We *highly* recommend you use PaperMC.** LM can also run on CraftBukkit, although not with full feature support.
 
-## Installation Instructions
+# Installation Instructions
 Once you've sorted out the plugin's requirements of your server and what dependencies you may want to install alongside it, here is how to install LevelledMobs!
 
 To update the plugin, simply delete the older version's file and follow the installation steps below. If you're downloading for the first time, follow the installation steps below.
@@ -30,17 +30,17 @@ The following plugins can be installed at your choice to improve LevelledMobs' f
 
 ***
 
-## Updating LevelledMobs
+# Updating LevelledMobs
 
-### How do I check for updates?
+## How do I check for updates?
 We recommend checking your Spigot alerts every week (less is better, a little over a week is fine), as LevelledMobs receives updates around every one to three weeks.
 
 Ensure that once you have downloaded LevelledMobs, you are 'watching' the resource (should be below the download button). This means you will receive alerts every time an update is released.
 
-### I see an update was released!
+## I see an update was released!
 *Prior* to hitting the **Download** button on the update, please read the 'important notes' part of the changelog, if it is specified. Small updates are unlikely to include this. We also recommend you read the rest of the changelog so you are aware of what we have adjusted, although this is not required.
 
-#### Layout of the Update Notes
+## Layout of the Update Notes
 Update notes are provided with each update entry. These contain the following sections:
 
 1. Important Notes (sometimes not included)
@@ -58,7 +58,7 @@ Update notes are provided with each update entry. These contain the following se
 
 ... and that's all. We try our best to make the *important* information easily accessible to server administrators so that they aren't surprised (in a negative way) when they update the plugin. :smiley:
 
-### I have downloaded an update - how do I install it?
+## I have downloaded an update - how do I install it?
 1. [Download](https://www.spigotmc.org/resources/levelledmobs.74304/) the latest stable version of the plugin from the SpigotMC resource page.
 2. Stop your server if it is already running. If your server is not running, proceed to Step 3.
 3. Remove the old version of the LevelledMobs plugin (the `.jar` file, **NOT the LevelledMobs folder**), which is in your `/plugins/` folder.
