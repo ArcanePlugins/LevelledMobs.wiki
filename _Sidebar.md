@@ -17,4 +17,5 @@ Below are the pages on the Wiki which you can read.
 
 # Other Info
 * [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
+* [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
 * [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
