@@ -1,4 +1,3 @@
-# LevelledMobs Permissions
 Here are the list of permissions you can utilise with an installed permissions plugin (we recommend LuckPerms).
 
 ***
