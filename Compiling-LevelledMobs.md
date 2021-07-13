@@ -1,4 +1,3 @@
-# Compiling LevelledMobs
 Here's a guide on how to compile LevelledMobs.
 
 ***
