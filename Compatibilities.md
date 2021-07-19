@@ -45,3 +45,6 @@ We have specifically tested the following plugins, with positive results, and ma
 > * Shopkeepers
 > * Citizens
 > * DangerousCaves
+
+## The following plugins have added in their own compatibility features
+* [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
