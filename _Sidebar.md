@@ -9,6 +9,19 @@ Below are the pages on the Wiki which you can read.
 * [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
 * [Community Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Config-Translations)
 
+# Documentation (WIP)
+* [settings.yml](#)
+* [rules.yml](#)
+  * [Custom Groups](#)
+  * [Default Rule](#)
+  * [Custom Rules](#)
+* [customdrops.yml](#)
+  * [Defaults](#)
+  * [Material Drops](#)
+  * [Command Drops](#)
+  * [Drop Tables](#)
+* [messages.yml](#)
+
 # Integrations
 * [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
 
