@@ -1,36 +1,42 @@
 # Welcome!
+
 Below are the pages on the Wiki which you can read.
 
 # For Server Owners
-* [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
-* [Installation](https://github.com/lokka30/LevelledMobs/wiki/Installation)
-* [Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
-* [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
-* [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
-* [Community Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Config-Translations)
+
+*   [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
+*   [Installation](https://github.com/lokka30/LevelledMobs/wiki/Installation)
+*   [Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
+*   [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
+*   [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
+*   [Community Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Config-Translations)
 
 # Documentation (WIP)
-* [settings.yml](#)
-* [rules.yml](#)
-  * [Custom Groups](#)
-  * [Default Rule](#)
-  * [Custom Rules](#)
-* [customdrops.yml](#)
-  * [Defaults](#)
-  * [Material Drops](#)
-  * [Command Drops](#)
-  * [Drop Tables](#)
-* [messages.yml](#)
+
+*   [settings.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml)
+*   [rules.yml](#)
+    *   [Custom Groups](#)
+    *   [Default Rule](#)
+    *   [Custom Rules](#)
+*   [customdrops.yml](#)
+    *   [Defaults](#)
+    *   [Material Drops](#)
+    *   [Command Drops](#)
+    *   [Drop Tables](#)
+*   [messages.yml](#)
 
 # Integrations
-* [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
+
+*   [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
 
 # For Developers
-* [Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
-* [Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
+
+*   [Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
+*   [Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
 
 # Other Info
-* [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
-* [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
-* [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
-* [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
+
+*   [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
+*   [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
+*   [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
+*   [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
