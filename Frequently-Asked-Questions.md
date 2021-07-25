@@ -1,16 +1,14 @@
 Here are some questions which we are frequently asked - and of course, our answer!
 
 ## Why are LM's custom nametags not showing?
-> Please ensure you have followed the installation instructions page on the Wiki :)
+> If you haven't already, install the latest suitable version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for your server. This should fix it.
 
-> Install [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/). This should fix it.
-
-> If you have indeed installed ProtocolLib - I'm sorry for assuming you haven't. Please ensure you have installed the correct version of ProtocolLib (ProtocolLib have different versions of the plugin for different versions of Minecraft, these are linked at the top of their page). If you are still unable to see the LevelledMobs nametags then please contact us. If there are any errors in your console then please attach these when you contact ArcanePlugins support.
+> If you have indeed installed ProtocolLib, and you are still unable to see the LevelledMobs nametags then please contact us. If there are any errors in your console then please attach these when you contact ArcanePlugins support.
 
 ## Why are mobs only Level 1?
 > By default, LevelledMobs uses the **Blended** levelling system. As you go deeper and farther from the spawn point in the world, the levels will increase.
 
-> If you wish to use an alternative levelling system such as **Random** levelling, please see the question below.
+> If you wish to use an alternative levelling system such as **Random** levelling (uses random numbers), please see the question below.
 
 ## How do I switch to another levelling system?
 > Find this area at the start of the default-rules section:
@@ -36,9 +34,9 @@ default-rule:
 > If you are having issues regarding mob spawning, please configure your server software and/or anti-lag plugin.
 
 ## What server software is supported?
-> We support SpigotMC, PaperMC, Tuinity and Purpur servers. Other implementations will receive limited support from our team.
+> We support SpigotMC, PaperMC, Tuinity and Purpur servers. Other implementations will receive limited support from our team, although LM could work perfectly on them.
 
-> LevelledMobs runs on CraftBukkit although without RGB color support for nametags and chat messages.
+> LevelledMobs runs on CraftBukkit although without RGB color support for nametags and chat messages. (Switch to Paper!! It is far better than CB.)
 
 ## Is LevelledMobs compatible with (resource)?
 > If it isn't listed on our Compatibility wiki page as compatible/incompatible, then we are unsure. We encourage you to test the compatibility on a separate test server, not your production server.
