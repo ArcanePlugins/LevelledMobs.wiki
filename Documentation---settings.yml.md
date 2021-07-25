@@ -13,7 +13,7 @@ assert-entity-validity-with-nametag-packets: true
 
 * `true` - Once an entity has reached zero health, packets for that entity will no longer be sent.
 
-* `false` - Once an entity has reached zero health, LM may send extra packets to try make sure the entity's nametag data (such as their health) is accurate
+* `false` - Once an entity has reached zero health, LM may send extra packets to try make sure the entity's nametag data (such as their health) is accurate.
 
 This setting attempts to fix a compatibility issue with ViaBackwards where VB detects LM sending name tag packets of entities which are dead.  
 
