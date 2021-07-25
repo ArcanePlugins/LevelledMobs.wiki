@@ -14,7 +14,7 @@ Below are the pages on the Wiki which you can read.
 # Documentation (WIP)
 
 *   [settings.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml)
-    *   [Debug-Misc](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml---Debug-Misc)
+    *   [Debug-Misc](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Debug-Misc)
 *   [rules.yml](#)
     *   [Custom Groups](#)
     *   [Default Rule](#)
