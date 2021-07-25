@@ -2,7 +2,7 @@ The following commands are available for LevelledMobs purposed for administrator
 
 ***
 
-**This page is partly outdated as it was last modified in Jan 2021.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
+**This page is partly outdated as it was last modified in Jan 2021, which was when LevelledMobs 2 was first released.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
 
 ***
 
