@@ -4,6 +4,11 @@ Here's a guide on how to compile LevelledMobs.
 
 # Resolve all dependencies
 
+## Important:
+In LM 3.1, this entire step is no longer necessary. Please let us know if we forget to remove this section.
+
+## Back to the guide:
+
 LevelledMobs utilises some resources which are not available via a public Maven repository, so individuals are required to install them via our local dependencies system. We are against redistributing other people's work, unless we are permitted to.
 
 > **Note:** This section is currently only written for Windows users. The development team currently only uses Windows so we don't know how this will be done on other operating systems. If you use Mac or Linux and manage to set this up, please let us know and we can include the setup process here. Thanks :)
