@@ -11,10 +11,14 @@ In this Wiki page, we aim to inform server owners of which server configurations
 We have specifically tested the following plugins, with negative results. We have listed known remedies to the conflicts tested.
 
 ## ViaBackwards
-> Please set `suppress-metadata-errors` to `true` in the **ViaVersion** config file, otherwise you may get [these](https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png) warnings in your console. LM even ensures mobs are valid before applying nametags, but for some reason ViaBw doesn't think so. (shrug)
+> Please set `suppress-metadata-errors` to `true` in the **ViaVersion** config file, otherwise you may get [these](https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png) warnings in your console.
+
+> LM even ensures mobs are valid before applying nametags, but for some reason ViaBw doesn't think so. It could be an issue on our end, we haven't confirmed yet.
+
+> This may have been fixed in a recent ViaBackwards update although we have not tested this.
 
 ## mcMMO and 'health bar in name tag' plugins
-> Plugins that try to temporarily modify nametags, such as health bar plugins that modify the nametag to display mob's health (even if they are packet-based!), mess with LevelledMob's nametag system, and also vice versa.
+> Plugins that try to temporarily modify nametags, such as health bar plugins that modify the nametag to display mob's health (**especially** if they are packet-based!), mess with LevelledMob's nametag system, and also vice versa.
 
 > To address this, either install an alternative (health bar on action bar, boss bar, etc), or disable LevelledMobs' name tag feature in the `rules.yml` file.
 
@@ -29,7 +33,6 @@ We have specifically tested the following plugins, with negative results. We hav
 > Personal opinion, but I believe mob stackers are pretty useless on mobs anyways. Consider optimising your server in the server configuration files (spigot.yml, bukkit.yml, etc).
 
 ## PerWorldPlugins
-
 > PerWordPlugins and similar plugins may break LM's behaviour. Note that LevelledMobs allows you to enable it in specific worlds anyways, so it should not be required to use PerWorldPlugins for LevelledMobs.
 
 ***
@@ -46,5 +49,5 @@ We have specifically tested the following plugins, with positive results, and ma
 > * Citizens
 > * DangerousCaves
 
-## The following plugins have added in their own compatibility features
-* [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
+## The following plugins contain their own intercompatibility code:
+> * [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
