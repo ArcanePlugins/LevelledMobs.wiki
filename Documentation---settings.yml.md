@@ -52,7 +52,7 @@ mobs-multiply-head-drops: false
 ```
 
 * `true` - Mob head item drops **will not** be multiplied if they otherwise would be.
-* `false` - Mob head item drops **will** be multiplied as if they were any other `MATERIAL` drop.
+* `false` - Mob head item drops **will** be multiplied as if they were any other material drop.
 
 On some servers, heads are considered too valuable of a resource to be multiplied alongside the other drops of an entity. This setting allows you to decide whether you want to allow these drops to multiply alongside everything else that would have dropped.
 
