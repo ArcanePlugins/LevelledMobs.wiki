@@ -147,7 +147,21 @@ player-levelling-mob-distance-squared: 250
 player-levelling-relevel-min-time: 5000
 ```
 
-`player-levelling-mob-distance-squared:` represents the distance necessary between a player and an entity before the level updates. The entity will always use the closest player to update it's level. This distance is calculated as the `raytraced` distance, not necessarily the number of blocks.
+`player-levelling-mob-distance-squared:` represents the distance necessary between a player and an entity before the level updates. The entity will always use the closest player to update it's level. This distance is calculated as the `raytraced` distance, not necessarily the number of blocks.<br />
 `player-levelling-relevel-min-time:` represents the time, in `ms`, before an entity is updated against the nearest player.
 
 These settings revolve around the levelling strategy known as `Player Levelling`.
+<br /><br /><br />
+# Updates and Debug Settings
+
+```yaml
+use-update-checker: true
+debug-entity-damage: false
+debug-misc: [ '' ]
+file-version: 30
+```
+<br />
+`use-update-checker:` When set to `true`, this will notify you once at server startup whether you have an up-to-date version of LM.<br />
+`debug-entity-damage:` When set to `true`, this will display detailed attribute information in-game when you hit an entity.<br />
+`debug-misc:` Refer to [settings.yml/Debug-Misc](#) for further details.<br />
+`file-version:` This value represents the config processing version. Do not alter this value, or you may break your plugin and configs.<br />
