@@ -161,7 +161,6 @@ debug-misc: [ '' ]
 file-version: 30
 ```
 <br />
-
 `use-update-checker:` When set to `true`, this will notify you once at server startup whether you have an up-to-date version of LM.<br />
 `debug-entity-damage:` When set to `true`, this will display detailed attribute information in-game when you hit an entity.<br />
 `debug-misc:` Refer to [settings.yml/Debug-Misc](#) for further details.<br />
