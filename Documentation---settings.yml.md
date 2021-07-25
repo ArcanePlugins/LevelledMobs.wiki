@@ -137,7 +137,7 @@ attributes-use-preset-base-values: false
 * `true` - Use the static, predefined entity attribute values.
 * `false` - Collect the attributes from the spawned entity itself.
 
-In LM2.X, we used a static file to generate the entity attributes. This helped to eliminate compatibility issues that existed at the time. Since then, we have significantly changed how attributes are gathered and modified. With that in mind, we decided to offer the static file as a backup solution in case future issues arise. It is not recommended that you alter this setting.
+In LM v2, we used a static file to generate the entity attributes. This helped to eliminate compatibility issues that existed at the time. Since then, we have significantly changed how attributes are gathered and modified. With that in mind, we decided to offer the static file as a backup solution in case future issues arise. It is not recommended that you alter this setting.
 
 <br /><br />
 
@@ -156,7 +156,7 @@ Since LM v2, we now fake the effect using packets through the ProtocolLib plugin
 
 As a backup solution we have this config which allows you to revert to a very similar process which LM v1 used to process nametags. It is not recommended that you alter this setting.
 
-This setting is irreversible!
+**This setting is irreversible!**
 
 <br /><br />
 
