@@ -11,7 +11,7 @@ Version: 3.1.0 b472
 assert-entity-validity-with-nametag-packets: true
 ```
 
-`true` - Once an entity has reached zero health, packets for that entity will no longer be sent.  
+`true` - Once an entity has reached zero health, packets for that entity will no longer be sent.<br />
 `false` - Once an entity has reached zero health, LM will continue to send packets until `RELOAD` / `RESTART`.
 
 This setting attempts to fix any conflicts with plugins similar to ViaBackwards.  
@@ -40,7 +40,7 @@ This setting will forcibly limit the number of entities which can be summoned wi
 mobs-multiply-head-drops: false
 ```
 
-`true` - Vanilla Entity 'head' drops **will not** be multiplied if they otherwise would be.
+`true` - Vanilla Entity 'head' drops **will not** be multiplied if they otherwise would be.<br />
 `false` - Vanilla Entity 'head' drops **will** be multiplied as if they were any other `MATERIAL` drop.
 
 On some servers, `PLAYER_HEAD`'s are considered too valuable of a resource to be multiplied alongside the other drops of an entity. This setting allows you to decide whether you want to allow these drops to multiply alongside everything else that would have dropped.
@@ -51,7 +51,7 @@ On some servers, `PLAYER_HEAD`'s are considered too valuable of a resource to be
 mobs-multiply-head-drops: false
 ```
 
-`true` - The vanilla `PLAYER_HEAD` drop will not multiply if it otherwise would have.  
+`true` - The vanilla `PLAYER_HEAD` drop will not multiply if it otherwise would have.<br />
 `false` - The vanilla `PLAYER_HEAD` will multiply based on the rules for any material drop.
 
 On some servers, `PLAYER_HEAD`'s are considered too valuable of a resource to be multiplied alongside the other drops of an entity. This setting allows you to decide whether you want to allow these drops to multiply alongside everything else that would have dropped.
@@ -90,8 +90,8 @@ kill-skip-conditions:
   convertingZombieVillager: true
 ```
 <br />
-For each kill-skip condition above:
-`true` - Entities under that condition **WILL** be skipped during LM's kill command.
+For each kill-skip condition above:<br />
+`true` - Entities under that condition **WILL** be skipped during LM's kill command.<br />
 `false` - Entities under that condition **WILL NOT** be skipped during LM's kill command.
 
 These will specify what entities are skipped when you utilize `/lm kill`.
@@ -103,7 +103,7 @@ This is useful to prevent any pets or other unintended entity deaths. It is reco
 ensure-mobs-are-levelled-on-chunk-load: true
 ```
 
-`true` - Loaded chunks nearby players will be checked for any entities which are missing a level which should not be.
+`true` - Loaded chunks nearby players will be checked for any entities which are missing a level which should not be.<br />
 `false` - Entities which were not levelled for whatever reason will not be double-checked.
 
 This system acts like a janitor, checking loaded chunks nearby players for any entities which should be levelled and are not. It is recommended that you do not change this setting without understanding what you are doing.
@@ -114,7 +114,7 @@ This system acts like a janitor, checking loaded chunks nearby players for any e
 attributes-use-preset-base-values: false
 ```
 
-`true` - Use the static entity attribute values.
+`true` - Use the static entity attribute values.<br />
 `false` - Collect the attributes from the spawned entity itself.
 
 Prior to LM3.X, we used a static file to generate the entity attributes. This helped to eliminate compatibility issues that existed at the time. Since then, we have significantly changed how attributes are gathered and modified. With that in mind, we decided to offer the static file as a backup solution incase future issues arise. It is not recommended that you alter this setting.
@@ -125,7 +125,7 @@ Prior to LM3.X, we used a static file to generate the entity attributes. This he
 use-customname-for-mob-nametags: false
 ```
 
-`true` - Use the entity's `CustomName` field for the LM nametag.
+`true` - Use the entity's `CustomName` field for the LM nametag.<br />
 `false` - Fake LM's nametag using packets/`ProtocolLib`.
 
 Prior to LM2.X, we used the actual physical nametag associated with entities when applying the LM nametag. This caused conflicts with other plugins, and so we now fake the effect using packets/`ProtocolLib`. As a backup solution we have this config which allows you to revert to a very similar process which LM1.X used to process nametags. It is not recommended that you alter this setting.
@@ -136,7 +136,7 @@ Prior to LM2.X, we used the actual physical nametag associated with entities whe
 level-mobs-upon-spawn: true
 ```
 
-`true` - Once an entity has been spawned into the world, LM will immediately attempt to apply a level to the entity.
+`true` - Once an entity has been spawned into the world, LM will immediately attempt to apply a level to the entity.<br />
 `false` - Entities will not receive a level until they either take damage from a player or have targeted a player.
 
 <br /><br /><br />
