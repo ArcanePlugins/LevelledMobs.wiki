@@ -180,7 +180,7 @@ player-levelling-relevel-min-time: 5000
 
 `player-levelling-mob-distance-squared:` represents the distance necessary between a player and an entity before the level updates. The entity will always use the closest player to update it's level. This distance is calculated as the **raytraced** distance, not necessarily the number of blocks.
 
-`player-levelling-relevel-min-time:` represents the time, in `ms`, before an entity is updated against the nearest player.
+`player-levelling-relevel-min-time:` represents the time, in milliseconds, before an entity is updated against the nearest player.
 
 These settings revolve around the levelling strategy known as **Player Levelling**.
 
