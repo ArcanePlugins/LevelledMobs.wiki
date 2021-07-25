@@ -22,15 +22,15 @@ We have specifically tested the following plugins, with negative results. We hav
 
 > To address this, either install an alternative (health bar on action bar, boss bar, etc), or disable LevelledMobs' name tag feature in the `rules.yml` file.
 
-## Competing 'RPG mobs' plugins
-> Beware of conflicting features between plugins that try to achieve the same systems we do. For example, plugins that edit the base values of mob attributes are likely to conflict with LM. Contact us if unsure.
+## Plugins that modify mob attributes
+> If other plugins modify the attributes of levelled mobs, there could be feature conflict between the two plugins and thus cause issues, such as excessive movement speed and whatnot.
 
 ## 'Stacker' plugins
 > May cause issues with LevelledMobs' drop multiplication system, if your mob stacker plugin messes with drops, then either disable their system or disable LevelledMobs drop multiplication.
 
 > May cause issues with LevelledMobs' nametag system, if the plugin modifies the nametag of levelled mobs. In this case, disable either the mob stacker plugins' nametags or LevelledMobs' nametags.
 
-> Personal opinion, but I believe mob stackers are pretty useless on mobs anyways. Consider optimising your server in the server configuration files (spigot.yml, bukkit.yml, etc).
+> Personal opinion: I (@lokka30) believe that mob stackers are pretty useless, if used incorrectly they can cause more harm than good. Consider optimising your server in the server configuration files (spigot.yml, bukkit.yml, and so on). Decreasing the amount of entities per-player will probably yield more benefits than using a stacker plugin.
 
 ## PerWorldPlugins
 > PerWordPlugins and similar plugins may break LM's behaviour. Note that LevelledMobs allows you to enable it in specific worlds anyways, so it should not be required to use PerWorldPlugins for LevelledMobs.
