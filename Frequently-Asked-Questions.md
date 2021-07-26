@@ -8,7 +8,7 @@ Here are some questions which we are frequently asked - and of course, our answe
 ## Why are mobs only Level 1?
 > By default, LevelledMobs uses the **Blended** levelling system. As you go deeper and farther from the spawn point in the world, the levels will increase.
 
-> If you wish to use an alternative levelling system such as **Random** levelling (uses random numbers), please see the question below.
+> If you wish to use an alternative levelling system such as **Random** levelling (uses random numbers), please see [this question/answer](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-switch-to-another-levelling-system), you will most likely want to enable the `random_Levelling` preset. Make sure you disable the other `..._Levelling` presets :)
 
 ## How do I switch to another levelling system?
 > Find this area at the start of the default-rules section:
