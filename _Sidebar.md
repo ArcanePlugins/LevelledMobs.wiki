@@ -24,7 +24,7 @@ Below are the pages on the Wiki which you can read.
     *   [Material Drops](#)
     *   [Command Drops](#)
     *   [Drop Tables](#)
-*   [messages.yml](#)
+*   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 
 # Integrations
 
