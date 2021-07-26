@@ -1,3 +1,7 @@
+```
+This page was last updated for LevelledMobs 3.0.7 b465
+```
+
 Here are some questions which we are frequently asked - and of course, our answer!
 
 ## Why are LM's custom nametags not showing?
