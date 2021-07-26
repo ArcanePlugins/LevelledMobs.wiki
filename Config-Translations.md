@@ -2,6 +2,8 @@
 This page was last updated for LevelledMobs 3.0.7 b465
 ```
 
+***
+
 The following translations have been kindly provided by members of the community.
 
 If you have translated any LevelledMobs files, feel free to contact an ArcanePlugins administrator via our <a href="https://www.discord.io/arcaneplugins">Discord Server</a> and it can be listed here! :smiley:
