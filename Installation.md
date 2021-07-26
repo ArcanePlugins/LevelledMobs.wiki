@@ -2,6 +2,8 @@
 This page was last updated for LevelledMobs 3.0.7 b465
 ```
 
+***
+
 Welcome to LevelledMobs! Here's how to install & update the plugin.
 
 # Server Requirements
