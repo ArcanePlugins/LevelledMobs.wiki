@@ -19,7 +19,7 @@ Below are the pages on the Wiki which you can read.
     *   [Custom Groups](#)
     *   [Default Rule](#)
     *   [Custom Rules](#)
-*   [customdrops.yml](#)
+*   [customdrops.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 
 # Integrations
