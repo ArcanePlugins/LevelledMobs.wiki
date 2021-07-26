@@ -1,3 +1,9 @@
+```
+This page was last updated for LevelledMobs 3.0.7 b465
+```
+
+***
+
 Here's a guide on how to compile LevelledMobs.
 
 ***
@@ -5,6 +11,7 @@ Here's a guide on how to compile LevelledMobs.
 # Resolve all dependencies
 
 ## Important:
+⚠ ⚠ ⚠ ⚠
 In the (as of writing this) upcoming version, LevelledMobs v3.1, this entire step is no longer necessary. Please let us know if we forget to remove this section.
 
 ## Back to the guide:
