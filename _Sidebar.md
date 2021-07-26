@@ -20,10 +20,6 @@ Below are the pages on the Wiki which you can read.
     *   [Default Rule](#)
     *   [Custom Rules](#)
 *   [customdrops.yml](#)
-    *   [Defaults](#)
-    *   [Material Drops](#)
-    *   [Command Drops](#)
-    *   [Drop Tables](#)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 
 # Integrations
