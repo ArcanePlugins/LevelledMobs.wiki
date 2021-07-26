@@ -1,4 +1,9 @@
-# Credits
+```
+This page was last updated for LevelledMobs 3.1.0 b472
+```
+
+***
+
 Thank you to all who have assisted us in developing LevelledMobs.
 If you're one of these individuals and you are not listed here, please let us know! :)
 
