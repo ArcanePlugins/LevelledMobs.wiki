@@ -1,3 +1,8 @@
+```
+Last updated: 07/26/21
+Version: 3.0.7 b465
+```
+
 Compatibility status with other plugins and resources
 
 In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
