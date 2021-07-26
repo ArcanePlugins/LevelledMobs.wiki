@@ -2,6 +2,8 @@
 This page was last updated for LevelledMobs 2.0.0
 ```
 
+***
+
 Here are the list of permissions you can utilise with an installed permissions plugin (we recommend LuckPerms).
 
 ***
