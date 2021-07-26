@@ -2,6 +2,8 @@
 This page was last updated for LevelledMobs 2.0.0
 ```
 
+***
+
 The following commands are available for LevelledMobs purposed for administrators to manage the plugin and existing levelled mobs in your worlds.
 
 ***
