@@ -39,7 +39,9 @@ default-rule:
 > LevelledMobs runs on CraftBukkit although without RGB color support for nametags and chat messages. (Switch to Paper!! It is far better than CB.)
 
 ## Is LevelledMobs compatible with (resource)?
-> If it isn't listed on our Compatibility wiki page as compatible/incompatible, then we are unsure. We encourage you to test the compatibility on a separate test server, not your production server.
+> Check the [Compatibility wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities). If it isn't listed there as incompatible, then there is no known incompatibility between the two plugins. It is very rare we come across plugins that are incompatible with LM, and we attempt to fix such issues promptly.
+
+> Plugins that are usually incompatible with LevelledMobs are ones which modify mob attributes or name tags on mobs. If it isn't listed as incompatible and the plugin does one or both of these, then we encourage you to test it, and optionally let us know how it went so we know it is compatible or not :)
 
 ## How are attribute values calculated?
 > The formula for each attribute value is `newValue = defaultValue + ((defaultValue x configValue) x ((entityLevel - 1) / (maxLevel - 1)))`
@@ -49,5 +51,7 @@ default-rule:
 
 > LevelledMobs runs some tasks asynchronously, so LevelledMobs should not have a significant impact on your TPS at all.
 
+> Make sure you keep your server software up-to-date.
+
 ## Your question not listed?
-> Please ask our staff on the ArcanePlugins Discord Server below. Thanks :)
+> Please ask our staff on the [ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins).
