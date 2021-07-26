@@ -1,6 +1,5 @@
 ```
-Last updated: 07/26/21
-Version: 3.0.7 b465
+This page was last updated for LevelledMobs 3.0.7 b465
 ```
 
 Compatibility status with other plugins and resources
