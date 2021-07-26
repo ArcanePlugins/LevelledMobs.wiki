@@ -92,7 +92,10 @@ There are several placeholders available which you can use when combined with a 
 You can specify a PLAYER_HEAD block drop with it's own texture, using either the UUID under mobhead-id:, or the TEXTURE value under mobhead-texture:. You can search online for 'minecraft player head database' to find appropriate values. While specifying both is good practice for redundancy, you are only required to specify one or the other to utilize the feature.
 
 MATERIAL drops gather their config options from the Defaults section listed above. Any config option listed there can be used within any MATERIAL, PLAYER_HEAD, or customCommand drop. 'customCommand:' tells CD that you wish to setup a command to process like a drop for an EntityType. In order for this feature to function, it requires at minimum the 'command:' config option with a valid console formatted command present.
-An example of a valid command might be 'effect give %player% strength %ranged_a% %ranged_b%', where the %player% tag represents the 
+An example of a valid command might be 'effect give %player% strength %ranged_a% %ranged_b%'.
+
+The tags prefixed with `ranged_` are unique. These allow you to construct a random number generator to be used within commands as placeholders. The example config above demonstrates how you would utilize the ranged config option, appending an A/B/C/D, et cetera to the end of `ranged_` creates the tag, while the value represents a range of potential values which could be applied to the placeholder tag present in the individual command drop.
+Using the previous example command, with the `ranged_A: 1-2` and `ranged_B: 3-5`, then the first tag would be any value between 1-2, while the second would be any value between 3-5 when utilized within the command being activated.
 
 
 
