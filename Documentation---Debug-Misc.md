@@ -1,9 +1,8 @@
 ```
-Last updated: 07/26/21
-Version: 3.1.0 b472
+This page was last updated for LevelledMobs 3.1.0 b472
 ```
 
----
+***
 
 # Debug-Misc
 
