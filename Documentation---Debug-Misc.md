@@ -15,8 +15,6 @@ These are all of the potential debug options to input into the `debug-misc:` con
 
 You can use multiple debug options, separated by commas. 
 
-<br /><br /><br />
-
 * `APPLY_LEVEL_SUCCESS` - Reports when LM applied a level, successfully.
 * `APPLY_LEVEL_FAIL` - Reports when LM does not apply a level, successfully.
 * `ENTITY_SPAWN` - Reports when an entity has spawned and LM has taken over.
