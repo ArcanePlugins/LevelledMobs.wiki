@@ -4,8 +4,6 @@ This page was last updated for LevelledMobs 3.0.7 b465
 
 ***
 
-Compatibility state with other plugins and resources
-
 In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
 
 ***
@@ -14,7 +12,15 @@ In this Wiki page, we aim to inform server owners of which server configurations
 
 ***
 
-# Verified **incompatible**
+# Minecraft versions
+The LevelledMobs team only guarantees functionality & provides support for servers running Minecraft 1.16.x or 1.17.x.
+
+The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far :)
+
+# Java versions
+The LevelledMobs team began using Java 11 in LevelledMobs v3.1, so this means all servers running LevelledMobs must also use **Java 11 or newer**.
+
+# **Incompatible** plugins
 We have specifically tested the following plugins, with negative results. We have listed known remedies to the conflicts tested.
 
 ## ViaBackwards
@@ -44,7 +50,7 @@ We have specifically tested the following plugins, with negative results. We hav
 
 ***
 
-# Verified **compatible**
+# **Compatible** plugins
 We have specifically tested the following plugins, with positive results, and may have included our own integrations to provide compatibility:
 
 ## Selection of plugins that also modify mobs
