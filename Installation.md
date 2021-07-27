@@ -6,10 +6,12 @@ This page was last updated for LevelledMobs 3.0.7 b465
 
 Welcome to LevelledMobs! Here's how to install & update the plugin.
 
-# Server Requirements
-Before you install the plugin, ensure that your server meets the criteria for LM to run on it:
-1. Must be running Minecraft 1.14.x to 1.17.x. **In most cases: the newer, the better.**
-2. Your server software must be based off of **Bukkit**. Popular examples are **SpigotMC**, **PaperMC**, **Tuinity** and **Purpur**. **We *highly* recommend you use PaperMC.** LM can also run on CraftBukkit, although not with full feature support.
+***
+
+# Make sure your server is compatible!
+In the [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities) Wiki page, we outline which Minecraft versions are able to run LevelledMobs, and what minimum Java version you must use. **Please read this page before trying to install LevelledMobs!**
+
+***
 
 # Installation Instructions
 Once you've sorted out the plugin's requirements of your server and what dependencies you may want to install alongside it, here is how to install LevelledMobs!
