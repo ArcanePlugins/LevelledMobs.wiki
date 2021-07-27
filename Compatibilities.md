@@ -6,9 +6,7 @@ This page was last updated for LevelledMobs 3.1.0 b475
 
 In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
 
-***
-
-**Almost all plugins will work with LevelledMobs. If you are unsure, please contact us.**
+Almost all plugins will work with LevelledMobs. If you are unsure, please contact us.
 
 ***
 
