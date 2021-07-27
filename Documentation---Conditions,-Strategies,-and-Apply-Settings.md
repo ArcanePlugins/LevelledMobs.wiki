@@ -4,8 +4,8 @@ This page was last updated for LevelledMobs 3.1.0 b472
 
 ***
 
-> ### Note: Some config options utilize a custom `MODALLIST` to configure it.
-> ### Below demonstrates how to use the MODALLIST feature:
+> Note: Some config options utilize a custom `MODALLIST` to configure it.  
+> Below demonstrates how to use the MODALLIST feature:
 
 ```yml
 entities:
