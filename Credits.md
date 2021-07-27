@@ -52,6 +52,8 @@ The LevelledMobs team devotes a good chunk of free time to constantly develop an
   * Added: Various bug fixes and code improvements
 * limzikiki - [GitHub](https://github.com/limzikiki)
   * Added: Configurable executed commands for Custom Drops
+* Zombie_Striker - [GitHub](https://github.com/ZombieStriker)
+  * We are utilizing Zombie's [mob head textures](https://github.com/ZombieStriker/MobHeads/blob/788ab1e6274f748190ef6e1fa34f4c168cb6b4ec/resources/config.yml).
 
 # Projects that make LM possible
 Big thanks to the teams behind the projects that make LM development possible! Here's a short list:
