@@ -16,6 +16,116 @@ For more details, [learn how to use the different conditions, strategies, and ap
 
 
 
+# Universal Mob and Biome Groups:
+LM includes several groups of entities and biomes which are bundled together in a convenient format.
+Each of these groups function as their own EntityType or Biome when using `allowed-groups:` or `excluded-groups:`, applying to multiple entities or biomes at once.
+We have also included the ability to craft your own entity and biome custom groups within the rules file!
+> ### NOTE: Currently the custom groups are limited to rules and cannot be used in the CustomDrops' Groups section.
+> This will change in the future!
+
+You can also establish your own mob and biome groups using the `mob-group:` and `biome-group:` section located above **Presets** in the rules file. The default config includes several examples of these groups.
+
+* `all_mobs` - All entities whether they are levelled or not.
+* `all_levellable_mobs` - All entities which have been levelled.
+* `all_hostile_mobs` - All hostile entities, whether they are levelled or not.
+* `all_passive_mobs` - All passive entities, whether they are levelled or not.
+* `all_overworld_mobs` - All Overworld entities, whether they are levelled or not.
+* `all_nether_mobs` - All Nether entities, whether they are levelled or not.
+* `all_flying_mobs` - All flying entities, whether they are levelled or not.
+* `all_ground_mobs` - All ground-limited entities, whether they are levelled or not.
+* `all_aquatic_mobs` - All aquatic entities, whether they are levelled or not.
+
+***
+
+* `snowy_biomes`
+  * SNOWY_TUNDRA
+  * ICE_SPIKES
+  * SNOWY_TAIGA
+  * SNOWY_TAIGA_MOUNTAINS
+  * SNOWY_TAIGA_HILLS
+  * FROZEN_RIVER
+  * SNOWY_BEACH
+  * SNOWY_MOUNTAINS
+* `cold_biomes`
+  * MOUNTAINS
+  * GRAVELLY_MOUNTAINS
+  * MODIFIED_GRAVELLY_MOUNTAINS
+  * WOODED_MOUNTAINS
+  * TAIGA
+  * TAIGA_MOUNTAINS
+  * TAIGA_HILLS
+  * GIANT_TREE_TAIGA
+  * GIANT_TREE_TAIGA_HILLS
+  * GIANT_SPRUCE_TAIGA
+  * GIANT_SPRUCE_TAIGA_HILLS
+  * STONE_SHORE
+* `temperate_biomes`
+  * PLAINS
+  * SUNFLOWER_PLAINS
+  * FOREST
+  * FLOWER_FOREST
+  * BIRCH_FOREST
+  * BIRCH_FOREST_HILLS
+  * TALL_BIRCH_FOREST
+  * TALL_BIRCH_HILLS
+  * DARK_FOREST
+  * DARK_FOREST_HILLS
+  * SWAMP
+  * SWAMP_HILLS
+  * JUNGLE
+  * MODIFIED_JUNGLE
+  * JUNGLE_HILLS
+  * MODIFIED_JUNGLE_EDGE
+  * BAMBOO_JUNGLE
+  * BAMBOO_JUNGLE_HILLS
+  * RIVER
+  * BEACH
+  * MUSHROOM_FIELDS
+  * MUSHROOM_FIELD_SHORE
+  * WOODED_HILLS
+* `dry_biomes`
+  * DESERT
+  * DESERT_LAKES
+  * DESERT_HILLS
+  * SAVANNA
+  * SHATTERED_SAVANNA
+  * SHATTERED_SAVANNA_PLATEAU
+  * BADLANDS
+  * ERODED_BADLANDS
+  * WOODED_BADLANDS_PLATEAU
+  * BADLANDS_PLATEAU
+  * SAVANNA_PLATEAU
+  * MODIFIED_BADLANDS_PLATEAU
+  * NODIFIED_WOODED_BADLANDS_PLATEAU
+  * MODIFIED_SAVANNA_PLATEAU
+* `ocean_biomes`
+  * WARM_OCEAN
+  * DEEP_WARM_OCEAN
+  * LUKEWARM_OCEAN
+  * DEEP_LUKEWARM_OCEAN
+  * OCEAN
+  * DEEP_OCEAN
+  * COLD_OCEAN
+  * DEEP_COLD_OCEAN
+  * FROZEN_OCEAN
+  * DEEP_FROZEN_OCEAN
+* `nether_biomes`
+  * NETHER_WASTES
+  * CRIMSON_FOREST
+  * WARPED_FOREST
+  * SOUL_SAND_VALLEY
+  * BASALT_DELTAS
+* `end_biomes`
+  * THE_END
+  * SMALL_END_ISLANDS
+  * END_MIDLANDS
+  * END_HIGHLANDS
+  * END_BARRENS
+
+***
+
+
+
 # Presets:
 LM allows you to craft certain sets of config options into sets known as **Presets**, which can be applied within either the **Default Rule** or any **Custom Rules** utilizing the `use-preset:` config line. For example:
 
