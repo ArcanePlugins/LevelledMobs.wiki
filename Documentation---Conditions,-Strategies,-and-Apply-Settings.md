@@ -206,7 +206,66 @@ This is not technically a levelling strategy. Once any other levelling system ha
 
 # Apply-Settings:
 
+These represent the many various settings and qualities which are applied utilizing the levelling **strategy** combined with a strong **conditions** check.
 
-WIP
+```yml
+apply-settings:
+  minLevel: 1
+  maxLevel: 25
+  nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded% %tiered%%heart_symbol% &r%health-indicator% &8&l༻'
+  creature-death-nametag: '%tiered%Lvl %mob-lvl%&8 | &f%entity-name%'
+  creature-nametag-always-visible: false
+  health-indicator:
+    indicator: '█'
+    indicator-half: '▌'
+    scale: 4
+    max: 5
+    colored-tiers:
+      tier-1: '&#22E76B' #Green
+      tier-2: '&#528CFF' #Blue
+      tier-3: '&#FFCD56' #Yellow
+      tier-4: '&#FE803C' #Orange
+      tier-5: '&#F2003D' #Red
+      tier-6: '&#B447FF' #Purple
+      default: '&#FFFFFF' #White
+    merge: true
+    multipliers:
+      max-health: 5.0
+      movement-speed: 0.15
+      attack-damage: 2.25
+      ranged-attack-damage: 2.0
+      creeper-blast-damage: 1.0
+      item-drop: 3
+      xp-drop: 5
+      custom-mob-level:
+        EntityType:
+          max-health: 5.0
+          movement-speed: 0.15
+          attack-damage: 2.25
+          ranged-attack-damage: 2.0
+          creeper-blast-damage: 1.0
+          item-drop: 3
+          xp-drop: 5
+    creeper-max-damage-radius: 3
+    tiered-coloring:
+      1-5: '&#22E76B' #Green
+      6-10: '&#528CFF' #Blue
+      11-15: '&#FFCD56' #Yellow
+      16-20: '&#F2003D' #Red
+      21-25: '&#B447FF' #Purple
+      default: '&#FFFFFF' #White
+  sunlight-intensity: 5
+  baby-mobs-inherit-adult-setting: true
+  level-inheritance: true
+  use-custom-item-drops-for-mobs: false
+  entity-name-override:
+    SKELETON: 'Jack Skellington'
+  entity-name-override:
+    LVL-LVL:
+      SKELETON: ['Verta Brae', 'Billy Bones']
+  nbt-data: ''
+```
+
+* `` - 
 
 ***
