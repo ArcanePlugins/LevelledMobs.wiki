@@ -17,7 +17,7 @@ You can use multiple debug options, separated by commas.
 * `APPLY_LEVEL_SUCCESS` - Reports when LM applied a level, successfully.
 * `APPLY_LEVEL_FAIL` - Reports when LM does not apply a level, successfully.
 * `ENTITY_SPAWN` - Reports when an entity has spawned and LM has taken over.
-* `RANGED_RAMAGE_MODIFICATION` - Reports the adjusted ranged damage output from projectiles.
+* `RANGED_DAMAGE_MODIFICATION` - Reports the adjusted ranged damage output from projectiles.
 * `ENTITY_TAME` - Reports when a levelled entity has been tamed.
 * `SET_LEVELLED_ITEM_DROPS` - Reports when LM adjusts an entity's experience or item drops.
 * `UPDATE_NAMETAG` - Reports when LM updates a nametag.
