@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.0.7 b465
+This page was last updated for LevelledMobs 3.1.0 b475
 ```
 
 ***
@@ -12,6 +12,12 @@ If you have translated any LevelledMobs files, feel free to contact an ArcanePlu
 
 # Up-to-date translations:
 Note: check the 'this page was last updated for' comment at the top of this page. If it is outdated then please let us know and we can validate that these translations are still 'up-to-date'.
+
+None. 😦 
+
+***
+
+# Outdated translations:
 
 ## Chinese (汉语)
 <table>
@@ -34,10 +40,6 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">Attachment</a></td>
     </tr>
 </table>
-
-***
-
-# Outdated translations:
 
 ## Spanish (Español)
 <table>
