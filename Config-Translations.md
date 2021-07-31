@@ -13,7 +13,9 @@ If you have translated any LevelledMobs files, feel free to contact an ArcanePlu
 # Up-to-date translations:
 Note: check the 'this page was last updated for' comment at the top of this page. If it is outdated then please let us know and we can validate that these translations are still 'up-to-date'.
 
-None. 😦 
+```
+None available. 😦 
+```
 
 ***
 
