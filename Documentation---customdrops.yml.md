@@ -25,6 +25,12 @@ defaults:
   nomultiplier: false
   nospawner: false
   equipped: 1.0
+  name: ''
+  lore:
+    - ''
+    - ''
+  enchantments:
+    ENCHANTMENT: X
   override: false
   maxdropgroup: 1
   priority: 0
@@ -45,6 +51,9 @@ defaults:
 * `nomultiplier:` - This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 * `nospawner:` - This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
 * `equipped:` - This represents the percent chance of an individual CD being equipped by the entity if it is able to. It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
+* `name:` - This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop. When used for a `customCommand`, it is merely a debug value. You can use Minecraft's color code or if your server software supports it, HEX colors!
+* `lore:` - This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop. You can use Minecraft's color code or if your server software supports it, HEX colors!
+* `enchantments:` `ENCHANTMENT:` `X` - This structure of config options allows you to apply enchantments to items. Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment. For example, `UNBREAKING: 2`.
 * `override:` - This will determine whether LM will process CD alongside the vanilla drops, or replace them entirely.
 * `maxdropgroup:` - This represents how many items within the same `groupid:` can be dropped, and once this value has been reached, any future drops which may have occurred from the same `groupid:` will not be processed. This is useful for creating a set of unique items with a shared chance, but you only want one or two to drop at any given death instead of possibly getting them all.
 * `priority:` - By default, CD processes the drops in a similar fashion to how LM processes the rules tree. By setting a `priority:` on an individual CD, you are letting certain items process first before others.
