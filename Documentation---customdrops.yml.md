@@ -8,7 +8,8 @@ This page was last updated for LevelledMobs 3.1.0 b475
 
 LevelledMobs' `customdrops.yml` file allows you to build custom drops utilizing many different config options to create unique materials and custom commands to add to or replace an entity's drops.
 
-**Need a sample config file to help you get a bearing?** UltimaOath created [this](https://cdn.discordapp.com/attachments/757933745620779033/869864007190872074/customdrops.yml) file which should hopefully help you out :)
+**Need a sample config file to help you get a bearing?**
+UltimaOath is currently working on a `customdrops.yml` file which will contain thousands of lines of potential Custom Drops to use within your server. The file is actively being maintained and is always being changed and updated. Once it is finished, a final copy will be left here. In the meantime, [you can keep up with the progress here](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops.yml)!
 
 ***
 
