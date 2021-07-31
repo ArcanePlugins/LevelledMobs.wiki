@@ -26,6 +26,7 @@ You can use multiple debug options, separated by commas.
 * `ENTITY_MISC` - Reports when a baby entity ages into an adult, levelled entity.
 * `CUSTOM_COMMANDS` - Reports when a `CustomCommand` from the `CustomDrop` system has been processed.
 * `MOB_SPAWNER` - Reports entities which have been levelled from a Spawner Cube.
+* `NBT_APPLY_SUCCESS` - Reports when NBT data was successfully applied to a levelled entity.
 * `DENIED_RULE_ENTITIES_LIST` - Reports a level being denied due to exclusion from entity list.
 * `DENIED_RULE_MINLEVEL` - Reports a level being denied due to the minimum not being reached.
 * `DENIED_RULE_MAXLEVEL` - Reports a level being denied due to the value being over maximum.
