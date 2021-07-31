@@ -266,6 +266,7 @@ apply-settings:
     LVL-LVL:
       SKELETON: ['Verta Brae', 'Billy Bones']
   nbt-data: ''
+  use-droptable-id: ''
 ```
 
 * `minLevel:` `maxLevel:` - These represent the minLevel and maxLevel to apply to the entity.
@@ -295,6 +296,7 @@ apply-settings:
 * `use-custom-item-drops-for-mobs:` - When set to `true`, this will enable the LM CustomDrops system. When set to `false`, LM will ignore the CustomDrops.
 * `entity-name-override:` `LVL-LVL:` - This config option has multiple methods to implement it. You can use the single line, single name option; For example: `SKELETON: 'Jack'`. You can also list multiple names which are then chosen at random; For example: `SKELETON: ['Jack', 'Sally']`. You can also specify that certain levels or level ranges apply specific nametags or sets of nametags as demonstrated above. Finally, the `entity-name-override:` system allows you to use the `%displayname%` tag within an entity's name; For example: `SKELETON: 'Ancient %displayname%'` which would output as 'Ancient Skeleton'. A neat way to utilize this would be to combine biome conditions and custom entity names to make things like the 'Dark Forest Creeper', or the 'Birch Zombie'.
 * `nbt-data:` - This config option requires the soft-dependency **NBT-API** to function. This allows you to apply NBT tags to entities which have spawned. Useful for crafting even more unique styles of entities.
+* `use-droptable-id:` - This config option requires the LM CustomDrops system to be enabled. It allows you to select a singular drop table from the CD to apply to entities selected through LM's Rules system, allowing for highly dynamic drop conditions.
 
 
 ***
