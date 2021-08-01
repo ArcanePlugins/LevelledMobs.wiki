@@ -17,17 +17,32 @@ Here are some questions which we are frequently asked - and of course, our answe
 > If you wish to use an alternative levelling system such as **Random** levelling (uses random numbers), please see [this question/answer](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-switch-to-another-levelling-system), you will most likely want to enable the `random_Levelling` preset. Make sure you disable the other `..._Levelling` presets :)
 
 ## How do I switch to another levelling system?
-> Find this area at the start of the default-rules section - note that yours will look different since this is from an older version of LM:
+> Find this area at the start of the default-rules section:
 
-```
+```yaml
+# +-------------------------------------------------------------------------------------------LM3
+# +                                                                                          +LM3
+# +   L O W E S T   P R I O R I T Y                                                          +LM3
+# +   Section 03 - Default Rules                                                             +LM3
+# +                                                                                          +LM3
+# +-------------------------------------------------------------------------------------------LM3
 default-rule:
   use-preset:
-    - spawn_Levelling
-    - blended_Levelling
     - allowed_worlds
-#    - random_Levelling
-#    - ycoord_Levelling
+    - nametag_using_numbers
+#    - nametag_using_indicator
+#    - hard_difficulty
+    - normal_difficulty
+#    - easy_difficulty
 #    - apply_LevellingVariance
+#    - weighted_random_hard
+    - weighted_random_normal
+#    - weighted_random_easy
+#    - spawn_Levelling
+#    - blended_Levelling
+#    - ycoord_Levelling
+#    - random_Levelling
+#    - player_Levelling
 ```
 
 > Comment out the levelling system you don't want to use and uncomment the one you want to use. Then run `/lm reload` or restart your server so the changes apply.
