@@ -17,7 +17,7 @@ Here are some questions which we are frequently asked - and of course, our answe
 > If you wish to use an alternative levelling system such as **Random** levelling (uses random numbers), please see [this question/answer](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-switch-to-another-levelling-system), you will most likely want to enable the `random_Levelling` preset. Make sure you disable the other `..._Levelling` presets :)
 
 ## How do I switch to another levelling system?
-> Find this area at the start of the default-rules section:
+> Find this area at the start of the default-rules section - note that yours will look different since this is from an older version of LM:
 
 ```
 default-rule:
@@ -58,6 +58,11 @@ default-rule:
 > LevelledMobs runs some tasks asynchronously, so LevelledMobs should not have a significant impact on your TPS at all.
 
 > Make sure you keep your server software up-to-date.
+
+## Why does the name tag indicator symbols look like a musical note?
+> The user on our discord `___MrCrazy___` found that the **Faithful resource pack** is a cause. Delete the `fonts` folder inside the resource pack - you will lose the Faithful font but the rest of the pack will still be there, and the issue should be resolved!
+
+> If you're not using the Faithful pack then please contact our support.
 
 ## Your question not listed?
 > Please ask our staff on the [ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins).
