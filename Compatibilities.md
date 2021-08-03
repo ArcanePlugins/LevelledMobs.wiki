@@ -15,6 +15,8 @@ The LevelledMobs team only guarantees functionality & provides support for serve
 
 The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far :)
 
+To reiterate, we will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported versions.
+
 # Java versions
 The LevelledMobs team began using Java 11 in LevelledMobs v3.1, so this means all servers running LevelledMobs must also use **Java 11 or newer**.
 
@@ -36,6 +38,8 @@ We have specifically tested the following plugins, with negative results. We hav
 ## Plugins that modify mob attributes
 > If other plugins modify the attributes of levelled mobs, there could be feature conflict between the two plugins and thus cause issues, such as excessive movement speed and whatnot.
 
+> Usually other 'Mobs' plugins do this, it is very likely LevelledMobs has a rule condition which allows you to not level mobs that belong to other plugins, such as MythicMobs.
+
 ## 'Stacker' plugins
 > May cause issues with LevelledMobs' drop multiplication system, if your mob stacker plugin messes with drops, then either disable their system or disable LevelledMobs drop multiplication.
 
@@ -43,8 +47,15 @@ We have specifically tested the following plugins, with negative results. We hav
 
 > Personal opinion: I (@lokka30) believe that mob stackers are pretty useless, if used incorrectly they can cause more harm than good. Consider optimising your server in the server configuration files (spigot.yml, bukkit.yml, and so on). Decreasing the amount of entities per-player will probably yield more benefits than using a stacker plugin.
 
+> Yes, this includes plugins like WildStacker, RoseStacker, MergedMob, and so on.
+
 ## PerWorldPlugins
 > PerWordPlugins and similar plugins may break LM's behaviour. Note that LevelledMobs allows you to enable it in specific worlds anyways, so it should not be required to use PerWorldPlugins for LevelledMobs.
+
+## OhTheDungeonsYou'llGo
+> This plugin is not only discontinued, but also uses bad mechanics that modify spawners. We have spoken to the PaperMC developers who suggest that the methods they use are misusing the API, causing issues in many places.
+
+> LevelledMobs will receive a patch (writing this as of 3.1.0) in the near future that will band-aid the issue although not solve it on this plugin's end.
 
 ***
 
