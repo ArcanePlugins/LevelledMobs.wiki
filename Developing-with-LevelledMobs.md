@@ -4,6 +4,25 @@ This page was last updated for LevelledMobs 3.1.0 b472
 
 ***
 
+# Maven Dependency
+Add the JitPack repository.
+```xml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+```
+
+Add the LevelledMobs dependency.
+```xml
+<dependency>
+    <groupId>com.github.lokka30</groupId>
+    <artifactId>LevelledMobs</artifactId>
+    <version>REPLACE ME</version>
+</dependency>
+```
+Replace `REPLACE ME` with the latest version (not including build number!) of LevelledMobs, e.g. `3.1.0`.
+
 # Accessing LevelledMobs directly
 We offer the [LevelInterface](https://github.com/lokka30/LevelledMobs/blob/master/src/main/java/me/lokka30/levelledmobs/LevelInterface.java) class to interact directly with LevelledMobs.
 
