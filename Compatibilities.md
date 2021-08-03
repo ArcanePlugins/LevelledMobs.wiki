@@ -55,7 +55,7 @@ We have specifically tested the following plugins, with negative results. We hav
 ## OhTheDungeonsYou'llGo
 > This plugin is not only discontinued, but also uses bad mechanics that modify spawners. We have spoken to the PaperMC developers who suggest that the methods they use are misusing the API, causing issues in many places.
 
-> LevelledMobs will receive a patch (writing this as of 3.1.0) in the near future that will band-aid the issue although not solve it on this plugin's end.
+> LevelledMobs will receive a patch (writing this as of 3.1.0) in the near future that will band-aid the issue although not solve it on that plugin's end.
 
 ***
 
