@@ -10,7 +10,7 @@ The following commands are available for LevelledMobs purposed for administrator
 
 ⚠
 
-**This page is partly outdated as it was last modified in Jan 2021, which was when LevelledMobs 2 was first released.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
+**This page is partly outdated as it was last modified in Aug 2021.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
 
 ***
 
@@ -19,6 +19,14 @@ To view the permissions in more depth, please see the Permissions page of this w
 * `/levelledmobs`
   * Base command of the plugin. Running it without supplying any arguments will return a list of commands you can use.
   * Requires permission `levelledmobs.command`
+
+* `/levelledmobs spawner`
+  * Creates a spawner in your inventory that will only spawn mobs within the specified min and max range.  You'll need to place an egg of the mob you want the spawner to use.
+  * Arguments.  Use any combination of the following arguments.  Most are optional:
+    * `/minlevel <number>` - mobs will be spawned with this level as the minimum
+    * `/maxlevel <number>` - mobs will be spawned with this level as the maximum
+    * `/name <name>`       - gives the spawner the specified custom name
+    * `/customdropid <id>` - will use the specified droptableid in customdrops.yml for any mobs spawned from this spawner
 
 * `/levelledmobs summon`
   * Similar to Minecraft's `/summon` command, this spawns in a levelled mob of your specification. For example, you can spawn a **Level 1 Zombie** at **Notch**'s location, or 5 blocks above your head.
