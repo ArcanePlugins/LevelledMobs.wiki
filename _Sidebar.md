@@ -28,6 +28,7 @@ Below are the pages on the Wiki which you can read.
 
 *   [Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
 *   [Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
+*   [Pull Requests](https://github.com/lokka30/LevelledMobs/wiki/Pull-Requests)
 
 # Other Info
 
