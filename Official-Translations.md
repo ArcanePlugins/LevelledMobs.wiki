@@ -4,8 +4,6 @@ This page was last updated for LevelledMobs 3.1.1 b481
 
 ***
 
-# Official Translations
-
 **UltimaOath** is working on official translations of various pieces of LevelledMobs for use in a future multi-lingual update.
 
 In the meantime, the files will be available here for download!
