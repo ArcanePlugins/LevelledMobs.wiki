@@ -21,6 +21,7 @@ Below are the pages on the Wiki which you can read.
 *   [customdrops.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
     *   [Sample CustomDrops](https://github.com/lokka30/LevelledMobs/wiki/Sample-CustomDrops)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
+*   [Official Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
 
 # Integrations
 
