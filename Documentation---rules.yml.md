@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.0 b475
+This page was last updated for LevelledMobs 3.1.1 b481
 ```
 
 ***
@@ -10,7 +10,7 @@ LevelledMobs' `rules.yml` file allows you to craft truly modular **Custom Rules*
 The rules file is broken into three major sections: **Presets**, **Default Rule**, and **Custom Rules**.
 This documentation provides a general understanding of how the rules file works.
 
-For more details, [learn how to use the different conditions, strategies, and apply-settings here](#).
+For more details, [learn how to use the different conditions, strategies, and apply-settings here](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings).
 
 ***
 
