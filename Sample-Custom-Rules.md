@@ -1,3 +1,9 @@
+```
+This page was last updated for LevelledMobs 3.1.1 b481
+```
+
+***
+
 # Sample Custom Rules
 
 Below are examples of different custom rules which you can apply to your own file for different unique effects! These are just the skeletons, so feel free to modify them to your liking. Almost anything is possible if you can imagine it!
