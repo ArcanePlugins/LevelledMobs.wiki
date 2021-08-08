@@ -11,6 +11,7 @@ This page was last updated for LevelledMobs 3.1.1 b481
 In the meantime, the files will be available here for download!
 
 `.yml` - This represents a fully translated version of the file, as of the listed version.
+
 `Name` - This represents the name of a list of items which have been translated. Usually used for the `EntityType` lists.
 
 *** 
