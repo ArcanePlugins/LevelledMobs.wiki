@@ -19,6 +19,7 @@ Below are the pages on the Wiki which you can read.
     *   [Conditions, Strategies, and Apply-Settings](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings)
     *   [Sample Custom Rules](https://github.com/lokka30/LevelledMobs/wiki/Sample-Custom-Rules)
 *   [customdrops.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
+    *   [Sample CustomDrops](https://github.com/lokka30/LevelledMobs/wiki/Sample-CustomDrops)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 
 # Integrations
@@ -36,5 +37,4 @@ Below are the pages on the Wiki which you can read.
 
 *   [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
 *   [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
-*   [Sample Configs](https://github.com/lokka30/LevelledMobs/wiki/Sample-Configurations)
 *   [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
