@@ -9,7 +9,6 @@ Below are the pages on the Wiki which you can read.
 *   [Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
 *   [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
 *   [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
-*   [Community Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Config-Translations)
 
 # Documentation
 
@@ -21,7 +20,8 @@ Below are the pages on the Wiki which you can read.
 *   [customdrops.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
     *   [Sample CustomDrops](https://github.com/lokka30/LevelledMobs/wiki/Sample-CustomDrops)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
-*   [Official Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
+*   [Official Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
+*   [Unofficial Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Unofficial-Translations)
 
 # Integrations
 
