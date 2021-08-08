@@ -17,6 +17,7 @@ Below are the pages on the Wiki which you can read.
     *   [Debug-Misc](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Debug-Misc)
 *   [rules.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---rules.yml)
     *   [Conditions, Strategies, and Apply-Settings](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings)
+    *   [Sample Custom Rules](https://github.com/lokka30/LevelledMobs/wiki/Sample-Custom-Rules)
 *   [customdrops.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
 *   [messages.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 
