@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.0 b475
+This page was last updated for LevelledMobs 3.1.1 b481
 ```
 
 ---
