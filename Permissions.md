@@ -1,71 +1,129 @@
 ```
-This page was last updated for LevelledMobs 2.0.0
+This page was last updated for LevelledMobs v3.1.2 b486
 ```
 
 ***
 
-Here are the list of permissions you can utilise with an installed permissions plugin (we recommend LuckPerms).
+Here are the list of permissions you can utilize with an installed permissions plugin.
+
+We highly recommend [LuckPerms](https://luckperms.net/), but LevelledMobs doesn't care which permissions plugin you use :)
 
 ***
 
-⚠
-
-**This page is partly outdated as it was last modified in Jan 2021, when LevelledMobs 2 was first released.** We will update this information in the near future. Please chat to us on our Discord if you have any issues.
+Columns:
+* `Permission`: the permission label you assign to users &/or groups using a permissions management plugin.
+* `Default Ownership`: shows which players have the permission by default.
+  * `Everyone`: all players have the permission by default.
+  * `Operators`: players with operator status (from `/op`) have the permission by default.
+  * `Nobody`: no players have the permission by default.
+* `Description`: a short description about what the permission gives users access to.
 
 ***
 
-* `levelledmobs.*`
-  * Access to all LevelledMobs permissions.
-  * Given to operators by default.
-
-* `levelledmobs.command.*`
-  * Access to all LevelledMobs commands.
-  * Given to operators by default.
-
-* `levelledmobs.compatibility-notice`
-  * If the compatibility checker found any incompatibilities, then users with this permission will be notified on join.
-  * Given to operators by default.
-
-* `levelledmobs.command`
-  * Allows access to `/levelledmobs`, but not all subcommands.
-  * Given to all users by default.
-
-* `levelledmobs.command.summon`
-  * Allows access to `/levelledmobs summon`.
-  * Also requires permission `levelledmobs.command`.
-  * Given to operators by default.
-
-* `levelledmobs.command.kill.*`
-  * Allows access to `/levelledmobs kill <all/near>`.
-  * Also requires permission `levelledmobs.command`.
-  * Given to operators by default.
-
-* `levelledmobs.command.kill`
-  * Allows access to `/levelledmobs kill` but does not give access to `all` or `near` without their individual permissions below.
-  * Also requires permission `levelledmobs.command`.
-  * Given to operators by default.
-
-* `levelledmobs.command.kill.all`
-  * Allows access to `/levelledmobs kill all` but not `near`.
-  * Also requires permissions `levelledmobs.command` and `levelledmobs.command.kill`.
-  * Given to operators by default.
-
-* `levelledmobs.command.kill.near`
-  * Allows access to `/levelledmobs kill near` but not `all`.
-  * Also requires permissions `levelledmobs.command` and `levelledmobs.command.kill`.
-  * Given to operators by default.
-
-* `levelledmobs.command.reload`
-  * Allows access to `/levelledmobs reload`.
-  * Also requires permission `levelledmobs.command`.
-  * Given to operators by default.
-
-* `levelledmobs.command.info`
-  * Allows access to `/levelledmobs info`.
-  * Also requires permission `levelledmobs.command`.
-  * Given to all players by default.
-
-* `levelledmobs.command.compatibility`
-  * Allows access to `/levelledmobs compatibility`.
-  * Also requires permission `levelledmobs.command`.
-  * Given to operators by default.
+<table>
+    <tr>
+        <th>Permission</th>
+        <th>Default Ownership</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>levelledmobs.*</td>
+        <td>Operators</td>
+        <td>Access to all LevelledMobs permissions.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.*</td>
+        <td>Operators</td>
+        <td>Access to all LevelledMobs commands permissions.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command</td>
+        <td>Everyone</td>
+        <td>Access to the base command, `/levelledmobs`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.summon.*</td>
+        <td>Operators</td>
+        <td>Access to all `/levelledmobs summon` permissions.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.summon</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs summon`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.summon.bypass-level-limit</td>
+        <td>Operators</td>
+        <td>Makes LevelledMobs ignore the levels specified in `/levelledmobs summon` if they are above the level limit in your configuration.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.kill.*</td>
+        <td>Operators</td>
+        <td>Access to all `/levelledmobs kill` permissions.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.kill</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs kill`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.kill.all</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs kill all`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.kill.near</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs kill near`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.reload</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs reload`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.info</td>
+        <td>Everyone</td>
+        <td>Access to `/levelledmobs info`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.compatibility</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs compatibility`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.spawner.*</td>
+        <td>Operators</td>
+        <td>Access to all `/levelledmobs spawner` commands.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.spawner</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs spawner`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.spawner.copy</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs spawner copy`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.command.rules</td>
+        <td>Operators</td>
+        <td>Access to `/levelledmobs rules`.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.debug</td>
+        <td>Operators</td>
+        <td>Ability to utilise debug functionality, if enabled in the settings file.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.compatibility-notice</td>
+        <td>Operators</td>
+        <td> Ability to view the compatibility notice on join if any possible incompatibilities are found on startup.</td>
+    </tr>
+    <tr>
+        <td>levelledmobs.receive-update-notifications</td>
+        <td>Operators</td>
+        <td>Receive update checker notifications in chat on join, if enabled.</td>
+    </tr>
+</table>
