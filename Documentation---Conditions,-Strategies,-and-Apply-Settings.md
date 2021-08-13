@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.1 b481
+This page was last updated for LevelledMobs 3.1.2 b490
 ```
 
 ***
@@ -279,7 +279,7 @@ apply-settings:
 * `colored-tiers:` `tier-#:` `default:` `merge: true` - This represents the different colors of the Health Indicator bar, used to express higher levels of health by using different colors which change from one to the next as the health decreases. Each tier represents a chunk of health calculated as: ` 1Tier = ( max: x scale: ) `, and so each subsequent tier represents an additional chunk of health. For example, using a `scale: 4` and `max: 5`, that means each tier is worth `20hp`. If I had an entity which, at max level, would be `110hp`, then that means I would need a minimum of `6` tiers to color every tier of health that could display. Any health that exceeds the available health within the tiers is given the `default:` color. Finally, if you separate your `health-indicator:` settings as we have done in the default configuration file, you can use `merge: true` to bring the two values together.
 * `multipliers:` - This represents the beginning of the Multipliers system tree, where you can adjust the change in entity attributes based on their maximum level. This value represents the percent increase of the entity's attribute when at maximum level. Each of the multipliers are calculated using the following formula:
   > 0.5 = 50% increase ; 1.5 = 150% increase ; 5.0 = 500% increase  
-  > newValue = defaultValue + (( defaultValue x configValue ) x (( entityLevel - 1 ) / ( maxLevel - 1 )))
+  > newValue = defaultValue + (( defaultValue x configValue ) x (( entityLevel ) / ( maxLevel )))
   * `max-health:` - This represents the maximum added health applied to an entity as a percent.
   * `movement-speed:` - This represents the maximum added movement speed applied to an entity as a percent. This setting is highly sensitive to changes.
   * `attack-damage:` - This represents the maximum added melee attack damage applied to an entity as a percent.
