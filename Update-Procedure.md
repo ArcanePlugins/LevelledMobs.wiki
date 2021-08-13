@@ -8,12 +8,15 @@ This page contains the update procedure for LevelledMobs. It's only useful for t
 
 ***
 
-1. Compile a changelog.
-2. Test the build.
-  * Make changes if necessary.
-    * Re-test if necessary.
-    * Recompile changelog if necessary.
-3. Publish the build to GitHub.
-4. Publish the build to JitCI.
-5. Publish the build to Spigot.
-6. Publish the ...just kidding, all done now
+# In development
+* Compile a changelog.
+* Test the build. Make changes if necessary.
+
+# Publishing
+* Merge dev branch into main branch.
+* Publish the build to GitHub.
+* Publish the build to JitCI.
+* Publish the build to Spigot.
+
+# Done
+yep, it's done
