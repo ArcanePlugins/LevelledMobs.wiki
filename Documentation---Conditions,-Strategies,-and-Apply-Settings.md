@@ -4,23 +4,6 @@ This page was last updated for LevelledMobs 3.1.2 b490
 
 ***
 
-> Note: Some config options utilize a custom `MODALLIST` to configure it.  
-> Below demonstrates how to use the MODALLIST feature:
-
-```yml
-entities:
-  allowed-list: ['']
-  allowed-groups: ['']
-  excluded-list: ['']
-  excluded-groups: ['']
-  merge: true
-```
-
-Some `MODALLIST` config options cannot utilize the '-groups' line, as those are limited to Entity and Biome custom or universal groups. If you wish to combine the lists of two different `MODALLIST` from the Default-Rule and a Custom Rule, then simply add a `merge: true` take to the end of the config lines to combine the two lists together.
-Remember that these represent a condition being met before any settings are actually applied. What you are selecting using a `MODALLIST` are groups or individual entities which would either be excluded from or added to the list of entities to have the Custom Rule applied to. A good example of this situation would be the first default Custom Rule which disables levelling to passive entities. This list creates an 'allowed' list of entities, excluding all others, to apply the custom rule of 'disabling levelling' to these entities. 
-
-***
-
 # Conditions:
 
 These represent the many various checks available against an entity before any **Strategies** or **Apply-Settings** are applied.
@@ -46,161 +29,188 @@ conditions:
   level-plugins:
 ```
 
-* `minLevel:` / `maxLevel:` - These are special config options that are specifically checking for a level AFTER LM has calculated the level of an entity. There are very rare instances where this could even be used.
-* `chance:` - This represents the percent chance of a Custom Rule occurring. It will otherwise be skipped.
-* `stop-processing:` - This represents a forced stop on the processing of the queued stack of rules. Once a rule has trigged which contains this config line, it will prevent any future Custom Rules from being processed for that particular entity.
-* `mob-customname-status:` / `mob-tamed-status:` - These config options represent a check against whether an entity has a set CustomName or has been tamed. These tags have the following options:
-  * `NOT_SPECIFIED` - The Default status, essentially not checked or utilized
-  * `EITHER` - The entity's CustomName or tamed status does not matter
-  * `NAMETAGGED` / `TAMED` - The entity needs to have a CustomName or be tamed
-  * `NOT_NAMETAGGED` / `NOT_TAMED` - The entity needs to NOT have a CustomName or NOT be tamed
-* `worlds:` - A `MODALLIST` config option, this represents a check against the world of the entity.
-* `apply-above-y:` / `apply-below-y:` - This checks whether the entity is above or below a specific Y coordinate.
-* `min-distance-from-spawn:` / `max-distance-from-spawn:` - This checks whether the entity is within a specific minimum or maximum distance from the spawn coordinates.
-* `allowed-worldguard-regions:` - A `MODALLIST` config option, this represents a check against the WorldGuard region where the entity spawned.
-* `allowed-spawn-reasons:` - A `MODALLIST` config option, this represents a check against the possible spawn reasons. For example, `SPAWNER`.
-* `custom-names:` - A `MODALLIST` config option, this represents a check against an entity's CustomName when a level is freshly applied.
-* `entities:` - A `MODALLIST` config option, this represents the entities which the Custom Rule would apply to.
-* `biomes:` - A `MODALLIST` config option, this represents a check against the biome where the entity spawned.
-* `mythicmobs-internal-names:` - A `MODALLIST` config option, this represents a check against the internal names for MythicMob's custom mobs.
-* `apply-plugins:` - A `MODALLIST` config option, this represents a check against whether the spawned entity came from an approved plugin.
-* `level-plugins:` - Functions in a similar fashion to `apply-plugins:` above, utilizing a different format used in Default Rules for convenience (though they are interchangeable).
+|Config Line Option|Description
+|:-:|:---
+|`minLevel:`<br />`maxLevel:`|These particular config options are specifically checking for a level AFTER LM has calculated the level of the entity.<br />**Example:** a transforming entity, such as a zombie villager to a regular zombie; or for applying `use-droptable-id:` to entities based on their level or other conditions within the Rules system rather than the CustomDrops system.
+|`chance:`|This represents the percent chance of a Custom Rule occurring. It will otherwise be skipped.<br />**Example:** setting `chance: 0.5` would result in a 50% chance.
+|`stop-processing:`|This represents a forced stop on the processing of the queued stack of Custom Rules. Once a rule has trigged which contains this config line option, it will prevent any future Custom Rules from being processed.
+|`mob-customname-status:`<br />`mob-tamed-status:`|These config options represent a check against whether an entity has a set CustomName or has been tamed:<br />`NOT_SPECIFIED` - The Default status, essentially not checked or utilized<br />`EITHER` - The entity's CustomName or tamed status does not matter<br />`NAMETAGGED` / `TAMED` - The entity needs to have a CustomName or be tamed<br />`NOT_NAMETAGGED` / `NOT_TAMED` - The entity needs to NOT have a CustomName or NOT be tamed
+|`worlds:`|A `MODALLIST` config option; this represents a check against the world where the entity spawned.
+|`apply-above-y:`<br />`apply-below-y:`|This checks whether the entity is above or below a specific Y coordinate.
+|`min-distance-from-spawn:`<br />`max-distance-from-spawn:`|This checks whether the entity is within a specific minimum or maximum distance from the spawn coordinates.
+|`allowed-worldguard-regions:`|A `MODALLIST` config option; this represents a check against the WorldGuard region where the entity spawned.
+|`allowed-spawn-reasons:`|A `MODALLIST` config option; this represents a check against possible spawn reason flags.<br />You can reference [the SpigotMC javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) regarding `CreatureSpawnEvent.SpawnReason` for the different options.
+|`custom-names:`|A `MODALLIST` config option; this represents a check against an entity's CustomName when a level is freshly applied, presuming it has one.
+|`entities:`|A `MODALLIST` config option; this represents the entities which the Custom Rule would apply to.
+|`biomes:`|A `MODALLIST` config option; this represents a check against the biome where the entity spawned.
+|`mythicmobs-internal-names:`|A `MODALLIST` config option; this represents a check against the internal names for MythicMob's custom mobs.<br />**NOTE:** We have experienced several reported issues with establishing compatibility with **MM5** specifically. We are awaiting a solution from the **MM** team. In the meantime, we would recommend sticking with versions of **MM** prior to **5.0.0** until this is resolved.
+|`apply-plugins:`|A `MODALLIST` config option; this represents a check against whether the spawned entity came from an internally supported plugin.
+|`level-plugins:`|Functions in a similar fashion to `apply-plugins:` above, utilizing a different format used in Default Rules for convenience (though they are interchangeable).
 
+*** 
 
+> Note: Some config options utilize a custom `MODALLIST` to configure it.  
+> Below demonstrates how to use the MODALLIST feature:
+
+```yml
+  allowed-list: ['']
+  allowed-groups: ['']
+  excluded-list: ['']
+  excluded-groups: ['']
+  merge: true
+```
+
+The `MODALLIST` config option is fairly simple to read, as they're used exclusively within the Conditions section.
+If a config option requires a `MODALLIST` to be used, such as `entities:` and `worlds:`, then what config option you use will depend on your needs.
+
+**Example:** If you want the Condition to check whether an entity is a zombie, you would use the `allowed-list:`, meaning the list will only allow those which you have approved to meet the Condition.
+
+**Example:** If you want the Condition to apply to all entities, except for the zombie, then you would use `excluded-list:`, meaning the list will use all entities except for those you excluded from meeting the Condition.
+
+**Example:** If you want the Condition to apply to the `all_passive_mobs` group, but want to skip the chicken, you would use a combination of `allowed-groups:` and `excluded-list:`, where you would allow all passive entities in the group to meet the Condition, while your `excluded-list:` would be removed before final processing.
+
+Some `MODALLIST` config options cannot utilize the '-groups' line, as those are limited to Entity and Biome custom or universal groups. If you wish to combine the lists of two different `MODALLIST` from the Default-Rule and a Custom Rule, then simply add a `merge: true` line to the end of the config list to combine the two together.
 
 ***
 
 # Strategies:
 
-> ## Distance from Spawn Levelling / Blended Levelling
-
-```yml
-strategies:
-  distance-from-spawn:
-    increase-level-distance: 150
-    start-distance: 250
-    spawn-location:
-      x: default
-      z: default
-    blended-levelling:
-      enabled: false
-      transition-y-height: 62
-      lvl-multiplier: 0.05
-      multiplier-period: 10
-      scale-downward: true
-```
-
-This strategy enables 'Distance from Spawn' Levelling.
-* `distance-from-spawn:` - This enables the levelling system.
-* `increase-level-distance:` - This represents the number of blocks before the next level increase occurs.
-* `start-distance:` - This represents the number of blocks from spawn before the `increase-level-distance:` begins counting.
-* `spawn-location:` `x:` `z:` - This allows you to adjust the 'spawn' location which LM utilizes for this feature. By leaving it as `default`, it will use your world's set spawn coordinates. You can change this by adjusting the X and Z coordinates.
-* `blended-levelling:` `enabled:` - This system represents the start of the **Blended Levelling** addon to **Distance from Spawn** levelling. This is not it's own levelling system, but rather an attachment to the Distance from Spawn system. When this is enabled, it will continue to use your Distance from Spawn levelling for any entities spawned at `transition-y-height:`. Based on the default settings, any entities which spawn at a higher Y-Coordinate will have their level decrease, while those spawned further underground will increase in level, in relation to the current Spawn Distance level.
-* `transition-y-height:` - This represents the Y-coordinate where Spawn Distance Levelling would apply exactly, and where the transition line between a level increase or decrease trend would occur.
-* `lvl-multiplier:` - This represents the multiplier applied to the expected Spawn Distance level, applied exponentially every `multiplier-period:` in both directions from the `transition-y-height:`. If the `multiplier-period:` is low, or the `lvl-multiplier:` is high, then entities will increase or decrease in levels at faster rates as you go further from spawn and the multiplier continues to multiply.
-* `multiplier-period:` - This represents the number of blocks from the `transition-y-height:` before a `lvl-multiplier:` is applied. 
-* `scale-downward:` - This setting will determine in what direction the levels would increase from the `transition-y-height:`. When set to `true`, any entity spawned below this transition line will have a positive level multiplier applied, while those above the transition will have a negative multiplier. If this is set to false, then the reverse is true.
-
-> ### Here are the formula used to calculate the final applied level when using Spawn Distance Levelling combined with Blended Levelling
-> ### The 'postResult' is the final result applied to the entity.
+> ## Distance from Spawn Levelling & Blended Levelling
+> This strategy describes 'Distance from Spawn' and 'Blended' Levelling.
 > 
-> preResult = (((( transition-y-height: - entityYCoordinate ) / multiplier-period: ) x lvl-multipler: ) x distanceFromSpawnLevel )
-> 
+> ```yml
+> strategies:
+>   distance-from-spawn:
+>     increase-level-distance: 150
+>     start-distance: 250
+>     spawn-location:
+>       x: default
+>       z: default
+>     blended-levelling:
+>       enabled: false
+>       transition-y-height: 62
+>       lvl-multiplier: 0.05
+>       multiplier-period: 10
+>       scale-downward: true
+> ```
+> ### Here are the formulae used when calculating the Blended Levelling value.<br />The 'postResult' is the final result applied to the entity.<br />
+> preResult = (((( transition-y-height: - entityYCoordinate ) / multiplier-period: ) x lvl-multipler: ) x distanceFromSpawnLevel )<br />
 > postResult = ( round( preResult ) + distanceFromSpawnLevel )
-> 
 
+|Config Line Option|Description
+|:-:|:---
+|`distance-from-spawn:`|This enables the levelling system.
+|`increase-level-distance:`|This represents the number of blocks before the next level increase occurs.
+|`start-distance:`|This represents the number of blocks from spawn before the `increase-level-distance:` begins counting.
+|`spawn-location:`  `x:`  `z:`|This allows you to adjust the 'spawn' location which LM utilizes for this feature.<br />By leaving it as `default`, it will use your world's set spawn coordinates. You can change this by adjusting the X and Z coordinates.
+|`blended-levelling:`  `enabled:`|This system represents the start of the **Blended Levelling** addon to **Distance from Spawn** levelling. This is not it's own levelling system, but rather an attachment to the Distance from Spawn system. When this is enabled, it will continue to use your Distance from Spawn levelling for any entities spawned at `transition-y-height:`.<br />Based on the default settings, any entities which spawn at a higher Y-Coordinate will have their level decrease, while those spawned further underground will increase in level, in relation to the current Spawn Distance level.
+|`transition-y-height:`|This represents the Y-coordinate where Spawn Distance Levelling would apply exactly, and where the transition line between a level increase or decrease trend would occur.
+|`lvl-multiplier:`|This represents the multiplier applied to the expected Spawn Distance level, applied exponentially every `multiplier-period:` in both directions from the `transition-y-height:`. If the `multiplier-period:` is low, or the `lvl-multiplier:` is high, then entities will increase or decrease in levels at faster rates as you go further from spawn and the multiplier continues to multiply.
+|`multiplier-period:`|This represents the number of blocks from the `transition-y-height:` before a `lvl-multiplier:` is applied.
+|`scale-downward:`|This setting will determine in what direction the levels would increase from the `transition-y-height:`. When set to `true`, any entity spawned below this transition line will have a positive level multiplier applied, while those above the transition will have a negative multiplier. If this is set to false, then the reverse is true.
 
+***
 
 > ## Y-Coordinate Levelling
+> This strategy enables 'Y-Coordinate' Levelling.
+> 
+> ```yml
+> strategies:
+>   y-coordinate:
+>     start: 100
+>     end: 20
+>     period: 0
+> ```
 
-```yml
-strategies:
-  y-coordinate:
-    start: 100
-    end: 20
-    period: 0
-```
+|Config Line Option|Description
+|:-:|:---
+|`y-coordinate:`|This enables the levelling system.
+|`start:`|This represents the starting Y-Coordinate; where entities are the lowest level.
+|`end:`|This represents the ending Y-Coordinate; where entities are the highest level.
+|`period:`|Any value in this position other than `0` will override the 'end:' config option, instead counting the number of blocks in increments of this value starting from the 'start:' Y-Coordinate, increasing the level every 'period:' in blocks towards `0`.
 
-This strategy enables 'Y-Coordinate' Levelling.
-* `y-coordinate:` - This enables the levelling system.
-* `start:` - This represents the starting Y-Coordinate, where entities are the lowest level.
-* `end:` - This represents the ending Y-Coordinate, where entities are the highest level.
-* `period:` - Any value in this position will override the 'end:' config option, instead counting the number of blocks in increments of this value starting from the 'start:' value, increasing the level every 'period:'.
-
-
+***
 
 > ## Weighted-Random Levelling
-
-```yml
-strategies:
-  weighted-random:
-    1-2: 5
-    3-4: 4
-    5-6: 3
-    7-8: 2
-    9-10: 1
-    lvl-lvl: chance
-```
-
-> The above weighted random will generate a list of numbers, using the 'weight' value listed on the right to increase or decrease the chance of the level being randomly selected.
+> This strategy enables 'Weighted Random' Levelling.
 > 
-> 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8, 8, 9, 10
-> 
+> ```yml
+> strategies:
+>   weighted-random:
+>     1-2: 5
+>     3-4: 4
+>     5-6: 3
+>     7-8: 2
+>     9-10: 1
+>     lvl-lvl: chance
+> ```
+> **Example:** The above weighted random will generate a list of numbers, using the 'weight' value listed on the right to increase or decrease the chance of the level being randomly selected.<br />1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8, 8, 9, 10
 
-This strategy enables 'Weighted Random' Levelling.
-* `weighted-random:` - This enables the levelling system.
-* `lvl-lvl:` - These represent the level ranges which will have their own weights applied, affecting how 'random' the entities will spawn. 
+|Config Line Option|Description
+|:-:|:---
+|`weighted-random:`|This enables the levelling system.
+|`lvl-lvl:`|These represent the level ranges which will have their own weights applied, affecting how 'random' the entities will level.
+
+***
 
 > ## True Random Levelling / Lower Level Bias Factor
+> This strategy enables 'True Random' Levelling.
+> 
+> ```yml
+> strategies:
+>   random: true
+>   lower-mob-level-bias-factor: 5
+> ```
 
-```yml
-strategies:
-  random: true
-  lower-mob-level-bias-factor: 5
-```
+|Config Line Option|Description
+|:-:|:---
+|`random:`|This enables the levelling system.
+|`lower-mob-level-bias-factor:`|These will apply a similar effect to the weighted random levelling strategy, but with far less control. The only applicable values here are `0-9`.
 
-This strategy enables 'True Random' Levelling.
-* `random: true` - This enables the levelling system.
-* `lower-mob-level-bias-factor:` - These will apply a similar effect to the weighted random levelling strategy, but with far less control. The only applicable values here are `0-9`.
+***
 
 > ## Player Levelling
+> This strategy has special settings located within the `settings.yml` file.
+[Check here for details](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml#player-levelling-strategy-settings)!<br />By default, entities will update every five seconds based on the nearest player within 250 RAYTRACED distance.
+> 
+> This strategy enables 'Player' Based Levelling.
+> 
+> ```yml
+> strategies:
+>   player-levelling:
+>     match-level: true
+>     use-player-max-level: true
+>     player-level-scale: 1.0
+>     level-cap: 30
+>     tiers:
+>       1-15: 1-10
+>       16-30: 11-20
+>       31-45: 21-25
+>       v1-v2: lvl-lvl
+>     variable: '%level%'
+> ```
 
-```yml
-strategies:
-  player-levelling:
-    match-level: true
-    use-player-max-level: true
-    player-level-scale: 1.0
-    level-cap: 30
-    tiers:
-      1-15: 1-10
-      16-30: 11-20
-      31-45: 21-25
-      v1-v2: lvl-lvl
-    variable: '%level%'
-```
+|Config Line Option|Description
+|:-:|:---
+|`player-levelling:`|This enables the levelling system.
+|`match-level:`|When enabled, this will disable `variable:`. This will change the entity levels based on the nearest player, and the entity will share whatever Minecraft level the player has.<br />**Example:** If I am LVL 30, all entities that adjust their level based on my own will also be LVL 30.
+|`use-player-max-level:`|When enabled, this will disable `variable:`. This will change the entity levels based on the nearest player, and the entity will use a randomly selected value between 1 and the current Minecraft level of that player.<br />**Example:** If I am LVL 30, all entities that adjust their level based on my own will be a randomly selected value between `1-30`. 
+|`level-cap:`|This sets a hard limit on how high an entity can achieve using this levelling strategy. This is useful to prevent entities outside of an approved range.
+|`tiers:`|This represents the logic behind how this system applies levels to entities. The values on the left, marked as `v1` and `v2` in the config above, represent the min and max range of whatever value is listed in the `variable:` config.<br />**Example:** Using the config example above, since the variable checks the players' level; if the players level was 10, then it would fit within the first variable range of `1-15`, which means it will then apply a random level between the values on the right, marked as `lvl-lvl`.
+|`variable:`|This represents any dynamic PAPI (PlaceholderAPI) tag, plus a few built in, which will be the variable used when constructing the levels of entities. There should be no limits to this system, so long as the final result of the 'variable:' is numeric.
 
-This strategy has special settings located within the `settings.yml` file.
-[Check here for details](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml#player-levelling-strategy-settings)!
-By default, entities will update every five seconds based on the nearest player within 250 RAYTRACED distance.
-
-This strategy enables 'Player' Levelling.
-* `player-levelling:` - This enables the levelling system.
-* `match-level:` - This will use the nearest player's current Minecraft level when determining entity level through the `tiers:` structure.
-* `use-player-max-level:` - This will use the nearest player's current Minecraft level as the level to apply to the nearest entity.
-* `level-cap:` - This represents a hard cap on the level an entity can attain through this system regardless of the player's level or the 'variable:'.
-* `tiers:` - This represents the logic behind how this system applies levels to entities. The values on the left, marked as `v1` and `v2` in the config above, represent the min and max range of whatever value is listed in the `variable:` config. Using the config example above, since the variable checks the players' level; if the players level was 10, then it would fit within the first variable range of `1-15`, which means it will then apply a random level between the values on the right, marked as `lvl-lvl`. 
-* `variable:` - This represents any dynamic PAPI (PlaceholderAPI) tag, plus a few built in, which will be the variable used when constructing the levels of entities. There should be no limits to this system so long as the 'variable:' is numeric.
+***
 
 > ## Apply Random Level Variance
+> 
+> ```yml
+> strategies:
+>   max-random-variance: 2
+> ```
 
-```yml
-strategies:
-  max-random-variance: 2
-```
+This is not technically a levelling strategy.
 
-This is not technically a levelling strategy. Once any other levelling system has crafted a final level to apply, you can further modify that value by applying a random variance after all is said and done. This would combine with other levelling systems.
-
+Once any other levelling system has crafted a final level to apply, you can further modify that value by applying a random variance, which will add or remove levels to an entity at random upon the final application of the level. This would combine with other levelling strategies.
 
 ***
 
