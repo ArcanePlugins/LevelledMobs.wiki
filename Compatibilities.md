@@ -26,26 +26,26 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
     </tr>
     <tr>
       <td>1.17</td>
-      <td>Full</td>
-      <td>Full</td>
+      <td>🟢 Full</td>
+      <td>🟢 Full</td>
       <td>Recommended version</td>
     </tr>
     <tr>
         <td>1.16</td>
-        <td>Full</td>
-        <td>Full</td>
+        <td>🟢 Full</td>
+        <td>🟢 Full</td>
         <td>Use Java 11 or newer for compatibility.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
-        <td>Partial</td>
-        <td>None</td>
+        <td>🟡 Partial</td>
+        <td>🔴 None</td>
         <td>Default nametags aren't colored: replace hex color codes with standard color codes (&b, &a, &c, &f, etc).</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
-        <td>None</td>
-        <td>None</td>
+        <td>🔴 None</td>
+        <td>🔴 None</td>
         <td>These Minecraft versions lack the features that makes LevelledMobs possible.</td>
     </tr>
   </table>
