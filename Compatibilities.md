@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.0 b475
+This page was last updated for LevelledMobs 3.1.4 b502
 ```
 
 ***
@@ -16,6 +16,39 @@ The LevelledMobs team only guarantees functionality & provides support for serve
 The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far.
 
 **To reiterate, we will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported versions.**
+
+<table>
+    <tr>
+      <th>MC Version</th>
+      <th>Compatibility</th>
+      <th>Support</th>
+      <th>Other Info</th>
+    </tr>
+    <tr>
+      <td>1.17</td>
+      <td>Full</td>
+      <td>Full</td>
+      <td>Recommended version</td>
+    </tr>
+    <tr>
+        <td>1.16</td>
+        <td>Full</td>
+        <td>Full</td>
+        <td>Use Java 11 or newer for compatibility.</td>
+    </tr>
+    <tr>
+        <td>1.14 and 1.15</td>
+        <td>Partial</td>
+        <td>None</td>
+        <td>Default nametags aren't colored: replace hex color codes with standard color codes (&b, &a, &c, &f, etc).</td>
+    </tr>
+    <tr>
+        <td>1.13 and older</td>
+        <td>None</td>
+        <td>None</td>
+        <td>These Minecraft versions lack the features that makes LevelledMobs possible.</td>
+    </tr>
+  </table>
 
 # Java versions
 The LevelledMobs team began using Java 11 in LevelledMobs v3.1, so this means all servers running LevelledMobs must also use **Java 11 or newer**.
