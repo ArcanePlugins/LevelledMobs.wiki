@@ -19,10 +19,10 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
 
 <table>
     <tr>
-      <th>MC Version</th>
-      <th>Compatibility</th>
-      <th>Support</th>
-      <th>Other Info</th>
+      <th width="11%">MC Version</th>
+      <th width="10%">Compatibility</th>
+      <th width="10%">Support</th>
+      <th>Description</th>
     </tr>
     <tr>
       <td>1.17</td>
@@ -34,13 +34,13 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>1.16</td>
         <td>🟢 Full</td>
         <td>🟢 Full</td>
-        <td>Use Java 11 or newer for compatibility.</td>
+        <td>Requires Java 11 or newer.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
         <td>🟡 Partial</td>
         <td>🔴 None</td>
-        <td>Default nametags aren't colored: replace hex color codes with standard color codes (&b, &a, &c, &f, etc). Compatibility is not guaranteed for future versions.</td>
+        <td>Requires Java 11 or newer. Default nametags aren't colored - to fix this, replace hex color codes with standard color codes (&b, &a, &c, &f, etc). Compatibility is not guaranteed for future versions.</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
@@ -51,7 +51,10 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
   </table>
 
 # Java versions
-The LevelledMobs team began using Java 11 in LevelledMobs v3.1, so this means all servers running LevelledMobs must also use **Java 11 or newer**.
+Any Minecraft server using a version older than 1.17 must use **Java 11** on their server.
+
+* If you're with a hosting provider, ask them how to update.
+* If you're self-hosting, shut down any processes using Java (i.e., your servers), install Java 11 and restart your machine.
 
 # **Incompatible** plugins
 This does not mean that they are **fully** incompatible - please read the descriptions.
