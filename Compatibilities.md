@@ -52,11 +52,6 @@ We have specifically tested the following plugins, with negative results. We hav
 ## PerWorldPlugins
 > PerWordPlugins and similar plugins may break LM's behaviour. Note that LevelledMobs allows you to enable it in specific worlds anyways, so it should not be required to use PerWorldPlugins for LevelledMobs.
 
-## OhTheDungeonsYou'llGo
-> This plugin is not only discontinued, but also uses bad mechanics that modify spawners. We have spoken to the PaperMC developers who suggest that the methods they use are misusing the API, causing issues in many places.
-
-> LevelledMobs will receive a patch (writing this as of 3.1.0) in the near future that will band-aid the issue although not solve it on that plugin's end.
-
 ***
 
 # **Compatible** plugins
@@ -69,7 +64,8 @@ We have specifically tested the following plugins, with positive results, and ma
 > * EliteMobs
 > * Shopkeepers
 > * Citizens
-> * DangerousCaves
+> * DangerousCaves 2
+> * EcoBosses
 
 ## The following plugins contain their own intercompatibility code:
 > * [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
