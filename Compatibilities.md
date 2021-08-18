@@ -11,24 +11,22 @@ Almost all plugins will work with LevelledMobs. If you are unsure, please contac
 ***
 
 # Minecraft versions
-The LevelledMobs team only guarantees functionality & provides support for servers running Minecraft 1.16.x or 1.17.x.
+The LevelledMobs team only guarantees functionality & provides support for servers running Minecraft **1.16.x or 1.17.x**.
 
-The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far :)
+The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far.
 
-To reiterate, we will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported versions.
+**To reiterate, we will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported versions.**
 
 # Java versions
 The LevelledMobs team began using Java 11 in LevelledMobs v3.1, so this means all servers running LevelledMobs must also use **Java 11 or newer**.
 
 # **Incompatible** plugins
-We have specifically tested the following plugins, with negative results. We have listed known remedies to the conflicts tested.
+This does not mean that they are **fully** incompatible - please read the descriptions.
 
 ## ViaBackwards
-> Please set `suppress-metadata-errors` to `true` in the **ViaVersion** config file, otherwise you may get [these](https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png) warnings in your console.
+> If you get [this](https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png) spam in your console then set `suppress-metadata-errors` to `true` in the **ViaVersion (not ViaBackwards)** config file.
 
-> LM even ensures mobs are valid before applying nametags, but for some reason ViaBw doesn't think so. It could be an issue on our end, we haven't confirmed yet.
-
-> This may have been fixed in a recent ViaBackwards update although we have not tested this.
+> Haven't heard of anyone having this issue for a long time, so ViaBackwards may have patched it.
 
 ## mcMMO and 'health bar in name tag' plugins
 > Plugins that try to temporarily modify nametags, such as health bar plugins that modify the nametag to display mob's health (**especially** if they are packet-based!), mess with LevelledMob's nametag system, and also vice versa.
