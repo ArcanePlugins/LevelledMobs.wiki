@@ -178,8 +178,8 @@ Some `MODALLIST` config options cannot utilize the '-groups' line, as those are 
 > ```yml
 > strategies:
 >   player-levelling:
->     match-level: true
->     use-player-max-level: true
+>     match-level: false
+>     use-player-max-level: false
 >     player-level-scale: 1.0
 >     level-cap: 30
 >     tiers:
