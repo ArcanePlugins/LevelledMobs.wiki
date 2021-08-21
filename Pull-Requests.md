@@ -28,6 +28,3 @@ three total `l` characters).
 * Any contributions must fall under the same license described in `LICENSE.md`.
 * You are expected to own or clearly credit the code you have contributed.
   * Check the license of copied code beforehand.
-
-# Conclusion
-Although following this guide is optional, it is highly appreciated by the developers of the resource, since we will have to fix or even reject contributions that don't follow it.
