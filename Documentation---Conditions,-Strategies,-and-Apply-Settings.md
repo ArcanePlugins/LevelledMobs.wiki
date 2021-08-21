@@ -278,8 +278,31 @@ apply-settings:
   nbt-data: ''
   use-droptable-id: ''
 ```
+
 > ### Here is the formula used when calculating the Multipliers.<br />
 > newValue = defaultValue + (( defaultValue x configValue ) x (( entityLevel ) / ( maxLevel )))
+
+# Hard-Code Placeholders
+
+Below consists of a list of premade, built-in placeholders which can be used when constructing a `nametag:`.
+
+|Placeholder|Description
+|:-:|:---
+|`%displayname%`|This represents the killed entity's CustomName field.
+|`%health-indicator%`|This represents the health-indicator bar system.
+|`%mob-lvl%`|This represents the killed entity's level.
+|`%entity-name%`|This represents the killed entity's EntityType.
+|`%entity-health%`|This represents the killed entity's health, exactly.
+|`%entity-health-rounded%`|This represents the killed entity's health, rounded to nearest whole exactly.
+|`%entity-max-health%`|This represents the killed entity's maximum health, exactly.
+|`%entity-max-health-rounded%`|This represents the killed entity's maximum health, rounded to nearest whole number.
+|`%heart_symbol`|This represents the symbol `♥`.
+|`%tiered%`|This represents the effective color as selected by `tiered-coloring:`.
+|`%wg_region%`|This represents the WorldGuard region where the entity died.
+|`%world%`|This represents the world name where the entity died.
+|`%location%`|This represents the three coordinate points for the location of the entity's death. The output is as `X Y Z`.
+
+*** 
 
 |Config Line Option|Description
 |:-:|:---
