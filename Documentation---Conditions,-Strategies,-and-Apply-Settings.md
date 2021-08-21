@@ -282,7 +282,7 @@ apply-settings:
 > ### Here is the formula used when calculating the Multipliers.<br />
 > newValue = defaultValue + (( defaultValue x configValue ) x (( entityLevel ) / ( maxLevel )))
 
-# Hard-Code Placeholders
+# Hard-Coded Placeholders
 
 Below consists of a list of premade, built-in placeholders which can be used when constructing a `nametag:`.
 
@@ -296,7 +296,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`%entity-health-rounded%`|This represents the killed entity's health, rounded to nearest whole exactly.
 |`%entity-max-health%`|This represents the killed entity's maximum health, exactly.
 |`%entity-max-health-rounded%`|This represents the killed entity's maximum health, rounded to nearest whole number.
-|`%heart_symbol`|This represents the symbol `♥`.
+|`%heart_symbol%`|This represents the symbol `♥`.
 |`%tiered%`|This represents the effective color as selected by `tiered-coloring:`.
 |`%wg_region%`|This represents the WorldGuard region where the entity died.
 |`%world%`|This represents the world name where the entity died.
