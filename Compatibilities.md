@@ -19,9 +19,9 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
 
 <table>
     <tr>
-      <th width="11%">MC Version</th>
-      <th width="10%">Compatibility</th>
-      <th width="10%">Support</th>
+      <th width="15%">MC Version</th>
+      <th width="15%">Compatibility</th>
+      <th width="15%">Support</th>
       <th>Description</th>
     </tr>
     <tr>
