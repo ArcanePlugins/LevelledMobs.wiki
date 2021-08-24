@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.1 b481
+This page was last updated for LevelledMobs 3.1.5 b502
 ```
 
 ---
@@ -20,15 +20,16 @@ It is not recommended that you change this setting unless you understand exactly
 
 <br /><br />
 
-# Automatic Asynchronous Nametag and Levelling Updater
+# Automatic Asynchronous Nametag and Level Updater
 
 ```yaml
-nametag-auto-update-task-period: 6
+async-task-update-period: 6
+async-task-max-blocks-from-player: 100
 ```
 
-This setting will check the the area nearby a player for any entities which should have been levelled, or are missing attributes for whatever reason.  
+This setting will check the the area within X blocks of a player, where X is the `async-task-max-blocks-from-player:`, for any entities which should have been levelled, LM nametagged, or are missing attributes for whatever reason.  
 
-The time is counted in seconds, and it is not recommended that you change this setting unless you fully understand what you are doing, as making this too short may cause lag.
+The `async-task-update-period:` is counted in seconds, while `async-task-max-blocks-from-player:` is counted in blocks from the players current location when the task is performed.
 
 <br /><br />
 
