@@ -46,7 +46,7 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>1.13 and older</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
-        <td>These Minecraft versions lack the features that makes LevelledMobs possible.</td>
+        <td>These Minecraft versions lack the features that makes LevelledMobs possible. Don't even try :)</td>
     </tr>
   </table>
 
