@@ -40,7 +40,7 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>1.14 and 1.15</td>
         <td>🟡 Partial</td>
         <td>🔴 None</td>
-        <td>Requires Java 11 or newer. Default nametags aren't colored - to fix this, replace hex color codes with standard color codes (&b, &a, &c, &f, etc). Compatibility is not guaranteed for future versions.</td>
+        <td>Requires Java 11 or newer. Default nametags aren't colored - to fix this, replace hex color codes with standard color codes (&b, &a, &c, &f, etc). Compatibility is observed, not guaranteed.</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
