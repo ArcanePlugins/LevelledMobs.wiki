@@ -50,6 +50,59 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
     </tr>
   </table>
 
+# Server software
+We support users running mainstream server software, as indicated below.
+<table>
+    <tr>
+        <th>Server Software</th>
+        <th width="15%">Compatibility</th>
+        <th width="15%">Support</th>
+        <th>Description</th>
+    </tr>
+    <tr>
+        <td>Purpur</td>
+        <td>🟢 Full</td>
+        <td>🟢 Full</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Tuinity</td>
+        <td>🟢 Full</td>
+        <td>🟢 Full</td>
+        <td>Tuinity is being merged into Paper, we will drop support for Tuinity in the future.</td>
+    </tr>
+    <tr>
+        <td>PaperMC</td>
+        <td>🟢 Full</td>
+        <td>🟢 Full</td>
+        <td>Recommended software by the LM team.</td>
+    </tr>
+    <tr>
+        <td>SpigotMC</td>
+        <td>🟢 Full</td>
+        <td>🟢 Full</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>CraftBukkit</td>
+        <td>🟡 Mostly</td>
+        <td>🟢 Full</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to Paper or Spigot.</td>
+    </tr>
+    <tr>
+        <td>Sponge and other non-bukkit software</td>
+        <td>🔴 None</td>
+        <td>🔴 None</td>
+        <td>LevelledMobs requires a Bukkit-based server to run - e.g. SpigotMC, CraftBukkit, Paper and so on.</td>
+    </tr>
+    <tr>
+        <td>Unlisted servers</td>
+        <td>🟢 Most likely full</td>
+        <td>🟠 Somewhat</td>
+        <td>We only test LM and resolve bugs for the 'full support' software above. We will answer questions although unusual bug reports may be disregarded.</td>
+    </tr>
+</table>
+
 # Java versions
 Any Minecraft server using a version older than 1.17 must use **Java 11** on their server.
 
