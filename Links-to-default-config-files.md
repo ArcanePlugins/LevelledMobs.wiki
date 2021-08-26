@@ -10,7 +10,3 @@ These links point to the **latest release**'s default config files. The same lin
 * [messages.yml](https://github.com/lokka30/LevelledMobs/blob/master/src/main/resources/messages.yml)
 * [rules.yml](https://github.com/lokka30/LevelledMobs/blob/master/src/main/resources/rules.yml)
 * [customdrops.yml](https://github.com/lokka30/LevelledMobs/blob/master/src/main/resources/customdrops.yml)
-
-***
-
-* [View all project resources](https://github.com/lokka30/LevelledMobs/tree/master/src/main/resources) (for more advanced users)
