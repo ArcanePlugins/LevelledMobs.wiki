@@ -167,3 +167,4 @@ We have specifically tested the following plugins, with positive results, and ma
 
 ## The following plugins contain their own intercompatibility code:
 > * [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
+> * [Money From Mobs](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/)
