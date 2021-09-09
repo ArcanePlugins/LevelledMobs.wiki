@@ -1,12 +1,19 @@
 ```
-This page was last updated for LevelledMobs 3.1.1 b481
+This page was last updated for LevelledMobs 3.1.7 b508
 ```
 
 ***
 
 Here are some questions which we are frequently asked - and of course, our answer!
 
+## Questions List
+* [Why are LM's custom nametags not showing?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#why-are-lms-custom-nametags-not-showing)
+* [I don't have a phone number, so I can't join the Discord.](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#i-dont-have-a-phone-number-so-i-cant-join-the-discord)
+
+
 ## Why are LM's custom nametags not showing?
+> Remember, by default you need to be very close to a mob and look at them directly to see their nametag. This can be changed in rules.yml.
+
 > If you haven't already, install the latest suitable version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for your server. This should fix it.
 
 > Still unable to see LevelledMobs nameatags?
@@ -14,6 +21,24 @@ Here are some questions which we are frequently asked - and of course, our answe
 > * Make sure you have restarted the server after installing ProtocolLib and LevelledMobs. This allows both plugins to start up normally.
 > * Note that only new mobs (mobs that spawn *after* LevelledMobs is installed) will become levelled. This is because we don't want to cause issues with other plugins.
 > * If you still can't see the nametags then please contact us on our Discord. Ensure you check for any console errors as these are very useful for us.
+
+## I don't have a phone number, so I can't join the [Discord](https://www.discord.io/arcaneplugins).
+> Please [send a private message to lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30), saying that this is the case and make sure to note your Discord tag (e.g. `lokka30#6659`, it should be in the bottom left corner of the application). You will then be given a special hidden role that makes you bypass this requirement. :smiley:
+
+## How can I change / extend the view distance of LevelledMobs nametags?
+> Minecraft gives us only two options to display nametags:
+> * Only display it when the player is very close to the mob, can see the mob, and is looking directly at the mob (enabled by default)
+> * Display it all the time, can still be seen through blocks (e.g. see ones in caves even when above ground)
+
+> Many of us wish there was a third, essentially the second option except it's hidden through blocks.
+
+> In the future we will be working on a custom system that does just that - displays the nametag if the player can see the mob. To do this we will repeatedly have to check if the player can see the mob. If the player can't see the mob, use option 1 for the mob, effectively hiding the nametag. Otherwise, option 2 will be enabled so the player can see the mob nametag. Since we need to prioritize performance very highly with this feature, it will take longer to add in.
+
+
+> So, unfortunately for now you'll have to either:
+> * Stick with option 1, but the view distance won't be extended
+> * Switch to option 2, but nametags are visible even through blocks
+> * Use option 1 or 2 for the mean time and wait a few months (or longer? unsure) for the new nametag system to come out
 
 ## Why are mobs only Level 1?
 > You are most likely using an alternative levelling system, such as Blended/Spawn-Distance/Y-Levelling. Please experiment with moving away from the spawnpoint, perhaps underground, and see if levels change. You can switch to Weighted Random levelling if you wish to have just random numbers.
@@ -57,14 +82,10 @@ default-rule:
 > If you are having issues regarding mob spawning, please configure your server software and/or anti-lag plugin.
 
 ## What server software is supported?
-> We support SpigotMC, PaperMC, Tuinity and Purpur servers. Other implementations will receive limited support from our team, although LM could work perfectly on them.
-
-> LevelledMobs runs on CraftBukkit although without RGB color support for nametags and chat messages. (Switch to Paper!! It is far better than CB.)
+> See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
 ## Is LevelledMobs compatible with (resource)?
-> Check the [Compatibility wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities). If it isn't listed there as incompatible, then there is no known incompatibility between the two plugins. It is very rare we come across plugins that are incompatible with LM, and we attempt to fix such issues promptly.
-
-> Plugins that are usually incompatible with LevelledMobs are ones which modify mob attributes or name tags on mobs. If it isn't listed as incompatible and the plugin does one or both of these, then we encourage you to test it, and optionally let us know how it went so we know it is compatible or not :)
+> See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
 ## How are attribute values calculated?
 > The formula for each attribute value is `newValue = defaultValue + ((defaultValue x configValue) x ((entityLevel - 1) / (maxLevel - 1)))`
