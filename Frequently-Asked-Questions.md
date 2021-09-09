@@ -32,7 +32,7 @@ Still unable to see LevelledMobs nameatags?
 * Note that only new mobs (mobs that spawn *after* LevelledMobs is installed) will become levelled. This is because we don't want to cause issues with other plugins.
 * If you still can't see the nametags then please contact us on our Discord. Ensure you check for any console errors as these are very useful for us.
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## I don't have a phone number, so I can't join the [Discord](https://www.discord.io/arcaneplugins).
 Please [send a private message to lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30), saying that this is the case and make sure to note your Discord tag (e.g. `lokka30#6659`, it should be in the bottom left corner of the application). You will then be given a special hidden role that makes you bypass this requirement. :smiley:
