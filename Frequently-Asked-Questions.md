@@ -52,7 +52,7 @@ So, unfortunately for now you'll have to either:
 * Switch to option 2, but nametags are visible even through blocks
 * Use option 1 or 2 for the mean time and wait a few months (or longer? unsure) for the new nametag system to come out
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Why are mobs only Level 1?
 You are most likely using an alternative levelling system, such as Blended/Spawn-Distance/Y-Levelling. Please experiment with moving away from the spawnpoint, perhaps underground, and see if levels change. You can switch to Weighted Random levelling if you wish to have just random numbers.
@@ -92,29 +92,29 @@ Comment out the levelling system you don't want to use and uncomment the one you
 
 Note that existing mobs will not have their levels changed. You can run `/lm kill all *` to regenerate all levelled mobs. Unfortunately this command does not kill unloaded mobs, we are working on a different solution that re-levels mobs instead of having to kill them.
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Does LM change how many mobs spawn on my server?
 **No.** LevelledMobs only 'levels up' mobs that spawn. It doesn't spawn more mobs in, and it doesn't stop mobs from spawning. Zero spawning mechanics are altered. We are highly reluctant to change this behavior with LevelledMobs.
 
 If you are having issues regarding mob spawning, please configure your server software and/or anti-lag plugin.
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## What server software is supported?
 See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Is LevelledMobs compatible with (resource)?
 See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## How are attribute values calculated?
 The formula for each attribute value is `newValue = defaultValue + ((defaultValue x configValue) x ((entityLevel - 1) / (maxLevel - 1)))`
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Will LM make my server lag?
 It should not. If you find that LM is the cause of significant lag on your server, then please send your timings to us and we will try our best to promptly solve the issue. Few lag reports have ever been sent to us, we aim to address new reports as soon as possible.
@@ -125,16 +125,16 @@ Make sure you keep your server software up-to-date.
 
 Sometimes, other plugins cause server freezes, and LevelledMobs appears in the log. This is because LevelledMobs runs background tasks. We have received a few reports from Paper-based servers with LevelledMobs appearing in their crash log even though we have not been the cause at all.
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Why does the name tag indicator symbols look like a musical note?
 The user on our discord `___MrCrazy___` found that the **Faithful resource pack** is a cause. Delete the `fonts` folder inside the resource pack - you will lose the Faithful font but the rest of the pack will still be there, and the issue should be resolved!
 
 If you're not using the Faithful pack then please contact our support.
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Your question not listed?
 Please ask our staff on the [ArcanePlugins Discord Server](https://www.discord.io/arcaneplugins).
 
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
