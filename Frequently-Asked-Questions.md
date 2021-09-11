@@ -7,8 +7,8 @@ This page was last updated for LevelledMobs 3.1.7 b508
 Here are some questions which we are frequently asked - and of course, our answer!
 
 ## Navigation
-* [Why are LM's custom nametags not showing?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/#why-are-lms-custom-nametags-not-showing)
-* [I don't have a phone number, so I can't join the Discord.](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/#i-dont-have-a-phone-number-so-i-cant-join-the-discord)
+* [Why are LM's custom nametags not showing?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#why-are-lms-custom-nametags-not-showing)
+* [I don't have a phone number, so I can't join the Discord.](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#i-dont-have-a-phone-number-so-i-cant-join-the-discord)
 * [How can I change / extend the view distance of LevelledMobs nametags?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-can-i-change--extend-the-view-distance-of-levelledmobs-nametags)
 * [Why are mobs only Level 1 on my server?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#why-are-mobs-only-level-1)
 * [How do I switch to another levelling system?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-switch-to-another-levelling-system)
