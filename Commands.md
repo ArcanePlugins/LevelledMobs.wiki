@@ -1,12 +1,10 @@
 ```
-This page was last updated for LevelledMobs 3.1.0 b451
+This page was last updated for LevelledMobs 3.1.7 b508
 ```
 
 ***
 
 The following commands are available for LevelledMobs purposed for administrators to manage the plugin and existing levelled mobs in your worlds.
-
-⚠ This page is incomplete.
 
 ***
 
@@ -15,6 +13,15 @@ To view the permissions in more depth, please see the Permissions page of this w
 * `/levelledmobs`
   * Base command of the plugin. Running it without supplying any arguments will return a list of commands you can use.
   * Requires permission `levelledmobs.command`
+
+# /levelledmobs rules
+  * `force_all`                - forces all mobs to be reevaluated by LevelledMobs
+  * `help_discord`             - shows the link to join Arcane Plugins Discord
+  * `help_wiki`                - shows the link for this wiki
+  * `reset <easy/normal/hard>` - resets the rules.yml with a predefined difficulty
+  * `show_all`                 - shows all rules as configured in rules.yml
+  * `show_effective`           - shows current rules applicable to the mob closest to you
+  * `show_rule <name>`         - shows the specified rule
 
 # /levelledmobs spawner
 * `/levelledmobs spawner create`
@@ -32,6 +39,16 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/requiredplayerrange <number>` - sets the maximum distance (squared) a player can be in order for this spawner to be active
     * `/spawncount <number>`          - sets how many mobs attempt to spawn
     * `/spawnrange <number>`          - set the new spawn range
+
+  * `info` - shows you information about LM spawners by right-clicking on them
+    * run without arguments to show if it is enabled or not.
+    * `on`  - enables spawner info mode
+    * `off` - disables spawner info mode
+
+  * `copy` - allows you to duplicate a LM spawner by right-clicking on it
+    * run without arguments to show if it is enabled or not.
+    * `on`  - enables spawner copy mode
+    * `off` - disables spawner copy mode
 
 # /levelledmobs summon
   * Similar to Minecraft's `/summon` command, this spawns in a levelled mob of your specification. For example, you can spawn a **Level 1 Zombie** at **Notch**'s location, or 5 blocks above your head.
