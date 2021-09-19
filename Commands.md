@@ -16,13 +16,21 @@ To view the permissions in more depth, please see the Permissions page of this w
   * Base command of the plugin. Running it without supplying any arguments will return a list of commands you can use.
   * Requires permission `levelledmobs.command`
 
-* `/levelledmobs spawner`
+* `/levelledmobs spawner create`
   * Creates a spawner in your inventory that will only spawn mobs within the specified min and max range.  You'll need to place an egg of the mob you want the spawner to use.
   * Arguments.  Use any combination of the following arguments.  Most are optional:
-    * `/minlevel <number>` - mobs will be spawned with this level as the minimum
-    * `/maxlevel <number>` - mobs will be spawned with this level as the maximum
-    * `/name <name>`       - gives the spawner the specified custom name
-    * `/customdropid <id>` - will use the specified droptableid in customdrops.yml for any mobs spawned from this spawner
+    * `/minlevel <number>`           - mobs will be spawned with this level as the minimum
+    * `/maxlevel <number>`           - mobs will be spawned with this level as the maximum
+    * `/name <name>`                 - gives the spawner the specified custom name
+    * `/customdropid <id>`           - will use the specified droptableid in customdrops.yml for any mobs spawned from this spawner
+    * `/spawntype <type>`            - sets the spawner's creature type.
+    * `/delay <number>`               - sets the spawner's delay
+    * `/maxnearbyentities <number>`   - sets the maximum number of similar entities that are allowed to be within spawning range of this spawner
+    * `/minspawndelay <number>`       - sets the minimum spawn delay amount (in ticks)
+    * `/maxspawndelay <number>`       - sets the maximum spawn delay amount (in ticks)
+    * `/requiredplayerrange <number>` - sets the maximum distance (squared) a player can be in order for this spawner to be active
+    * `/spawncount <number>`          - sets how many mobs attempt to spawn
+    * `/spawnrange <number>`          - set the new spawn range
 
 * `/levelledmobs summon`
   * Similar to Minecraft's `/summon` command, this spawns in a levelled mob of your specification. For example, you can spawn a **Level 1 Zombie** at **Notch**'s location, or 5 blocks above your head.
