@@ -40,12 +40,12 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/spawncount <number>`          - sets how many mobs attempt to spawn
     * `/spawnrange <number>`          - set the new spawn range
 
-  * `info` - shows you information about LM spawners by right-clicking on them
+* `/levelledmobs spawner info` - shows you information about LM spawners by right-clicking on them
     * run without arguments to show if it is enabled or not.
     * `on`  - enables spawner info mode
     * `off` - disables spawner info mode
 
-  * `copy` - allows you to duplicate a LM spawner by right-clicking on it
+* `/levelledmobs spawner copy` - allows you to duplicate a LM spawner by right-clicking on it
     * run without arguments to show if it is enabled or not.
     * `on`  - enables spawner copy mode
     * `off` - disables spawner copy mode
