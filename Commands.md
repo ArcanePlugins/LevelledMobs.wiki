@@ -17,7 +17,7 @@ To view the permissions in more depth, please see the Permissions page of this w
   * Requires permission `levelledmobs.command`
 
 * `/levelledmobs spawner create`
-  * Creates a spawner in your inventory that will only spawn mobs within the specified min and max range.  You'll need to place an egg of the mob you want the spawner to use.
+  * Creates a spawner in your inventory that will only spawn mobs within the specified min and max range.  You'll need to place an egg of the mob you want the spawner to use if you don't specify spawntype in the arguments below.
   * Arguments.  Use any combination of the following arguments.  Most are optional:
     * `/minlevel <number>`           - mobs will be spawned with this level as the minimum
     * `/maxlevel <number>`           - mobs will be spawned with this level as the maximum
