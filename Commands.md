@@ -16,7 +16,7 @@ To view the permissions in more depth, please see the Permissions page of this w
   * Base command of the plugin. Running it without supplying any arguments will return a list of commands you can use.
   * Requires permission `levelledmobs.command`
 
-* `/levelledmobs spawner create`
+# /levelledmobs spawner create
   * Creates a spawner in your inventory that will only spawn mobs within the specified min and max range.  You'll need to place an egg of the mob you want the spawner to use if you don't specify spawntype in the arguments below.
   * Arguments.  Use any combination of the following arguments.  Most are optional:
     * `/minlevel <number>`           - mobs will be spawned with this level as the minimum
@@ -32,7 +32,7 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/spawncount <number>`          - sets how many mobs attempt to spawn
     * `/spawnrange <number>`          - set the new spawn range
 
-* `/levelledmobs summon`
+# /levelledmobs summon
   * Similar to Minecraft's `/summon` command, this spawns in a levelled mob of your specification. For example, you can spawn a **Level 1 Zombie** at **Notch**'s location, or 5 blocks above your head.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.summon`
   * Usages (self-explanatory)
@@ -40,7 +40,7 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/levelledmobs summon <amount> <entity> <level> atPlayer <player>`
     * `/levelledmobs summon <amount> <entity> <level> atLocation <x> <y> <z> [world]`
 
-* `/levelledmobs kill`
+# /levelledmobs kill
   * Similar to Essentials' `/killall` command, this kills only levelled mobs nearby or all in the world of your specification.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.kill`, plus an extra permission for each subcommand found below in the Usages section.
   * Usages:
@@ -51,13 +51,13 @@ To view the permissions in more depth, please see the Permissions page of this w
       * This kills all levelled mobs within the radius of the sender.
       * Requires additional permission `levelledmobs.command.kill.near`
 
-* `/levelledmobs reload`
+# /levelledmobs reload
   * Similar to a lot of plugins' `reload` subcommands, this simply reloads the configuration files from the disk to apply its changes without having to restart your server.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.reload`
 
-* `/levelledmobs info`
+# /levelledmobs info
   * This subcommand prints information about the version of the plugin installed, including its name, version, author, description, list of supported Minecraft versions and the great code contributors that also made this plugin possible.
 
-* `/levelledmobs compatibility`
+# /levelledmobs compatibility
   * This subcommand runs the compatibility checker. Simply check the console logs to see if your server may be missing significant features or running an unsupported configuration.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.compatibility`
