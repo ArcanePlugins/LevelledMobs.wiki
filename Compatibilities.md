@@ -126,13 +126,13 @@ This does not mean that they are **fully** incompatible - please read the descri
     </tr>
     <tr>
         <td>ViaVersion</td>
-        <td>🟢 Low</td>
+        <td>🔵 Resolved</td>
         <td>If you are getting <a href="https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png">spam in your console</a> from this plugin relating to LevelledMobs' nametags, set `suppress-metadata-errors` to `true` in the <b>ViaVersion</b> config. Haven't heard any reports of this in a long time so it may have been resolved.</td>
     </tr>
     <tr>
         <td>'Health bar in nametag' plugins</td>
         <td>🟡 Medium</td>
-        <td>Plugins that mess with nametags such as health bar plugins conflict with LevelledMobs. Either disable their feature(s) or disable our nametags.</td>
+        <td>Plugins that mess with nametags such as health bar plugins conflict with LevelledMobs. Either disable their feature(s) or disable our nametags. Consider using boss-bar or action-bar health indication plugins instead.</td>
     </tr>
     <tr>
         <td>mcMMO</td>
@@ -147,12 +147,12 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>'Mob Stacker' plugins</td>
         <td>🟠 High</td>
-        <td>Lots of them cause issues with our drop multiplication and also with our nametag system. These are quite useless anyways.</td>
+        <td>Lots of them cause issues with our drop multiplication and also with our nametag system. In our opinion, these plugins are quite useless anyways. Either disable their conflicting systems or our conflicting systems.</td>
     </tr>
     <tr>
         <td>PerWorldPlugins</td>
         <td>🔴 Very High</td>
-        <td>LevelledMobs has per-world functionality anyways. Don't manage it using PWP.</td>
+        <td>Manages other plugins very poorly. LevelledMobs has per-world functionality anyways, don't manage it using PWP.</td>
     </tr>
 </table>
 
