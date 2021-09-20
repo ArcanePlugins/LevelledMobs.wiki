@@ -9,7 +9,7 @@ Welcome to LevelledMobs! Here's how to install & update the plugin.
 ***
 
 # ⚠️ Make sure your server is compatible! ⚠️ 
-In the [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities) Wiki page, we outline which Minecraft versions are able to run LevelledMobs, and what minimum Java version you must use. **Please read this page before trying to install LevelledMobs!**
+In the [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities) Wiki page, we outline which Minecraft versions are able to run LevelledMobs, and what minimum Java version you must use. **Please read this page before trying to install LevelledMobs to ensure your server is compatible!**
 
 ***
 
