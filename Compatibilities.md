@@ -63,19 +63,19 @@ We support users running mainstream server software, as indicated below.
         <td>PaperMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>The LM team highly recommends using PaperMC.</td>
+        <td>Highly recommended.</td>
     </tr>
     <tr>
         <td>Airplane</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Used by part of the support team.</td>
+        <td>Highly recommended.</td>
     </tr>
     <tr>
         <td>Purpur</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td></td>
+        <td>No comment.</td>
     </tr>
     <tr>
         <td>Tuinity</td>
