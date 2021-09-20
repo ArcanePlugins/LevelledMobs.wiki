@@ -60,6 +60,18 @@ We support users running mainstream server software, as indicated below.
         <th>Description</th>
     </tr>
     <tr>
+        <td>PaperMC</td>
+        <td>🟢 High</td>
+        <td>🟢 High</td>
+        <td>The LM team highly recommends using PaperMC.</td>
+    </tr>
+    <tr>
+        <td>Airplane</td>
+        <td>🟢 High</td>
+        <td>🟢 High</td>
+        <td>Used by part of the support team.</td>
+    </tr>
+    <tr>
         <td>Purpur</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
@@ -69,25 +81,19 @@ We support users running mainstream server software, as indicated below.
         <td>Tuinity</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Tuinity is being merged into Paper, we will drop support for Tuinity in the future.</td>
-    </tr>
-    <tr>
-        <td>PaperMC</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
-        <td>Recommended software by the LM team.</td>
+        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>.</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td></td>
+        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>.</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
         <td>🟡 Medium</td>
         <td>🟢 High</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to Paper or Spigot.</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's far better software. Additionally, it is probable that LevelledMobs will eventually cease compatibility with CraftBukkit servers entirely.</td>
     </tr>
     <tr>
         <td>Sponge and other non-bukkit software</td>
@@ -97,8 +103,8 @@ We support users running mainstream server software, as indicated below.
     </tr>
     <tr>
         <td>Other unlisted Bukkit/Spigot-based servers</td>
-        <td>❓ Likely 'Full'</td>
-        <td>🟠 Low</td>
+        <td>❓ High, is very likely.</td>
+        <td>🟡 Medium</td>
         <td>We only test LM and resolve bugs for the 'full support' software above. We will answer questions although unusual bug reports may be disregarded.</td>
     </tr>
 </table>
