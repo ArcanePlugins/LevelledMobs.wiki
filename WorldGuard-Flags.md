@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 2.0.0
+This page was last updated for LevelledMobs 3.2.0 b511
 ```
 
 ***
@@ -10,7 +10,7 @@ Here is a list of WorldGuard flags you can use for your WorldGuard regions - you
 
 ⚠
 
-**This information has not been updated since Janurary 2021, it is likely outdated.** Please contact us if you wish to know the latest information. We will update this page in the near future.
+**As of LevelledMobs 3.2.0 b511, the WorldGuard flags were removed. We instead exclusively use the `allowed-worldguard-regions:` [condition](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditionshttps://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditions) configuration option.
 
 ***
 
