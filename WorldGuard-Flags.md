@@ -4,15 +4,15 @@ This page was last updated for LevelledMobs 3.2.0 b511
 
 ***
 
-Here is a list of WorldGuard flags you can use for your WorldGuard regions - you must have WorldGuard installed if you wish to use these features. Note that WorldGuard is not required to be installed alongside LevelledMobs.
-
-***
-
 ⚠
 
-**As of LevelledMobs 3.2.0 b511, the WorldGuard flags were removed. We instead exclusively use the `allowed-worldguard-regions:` [condition](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditionshttps://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditions) configuration option.
+**As of LevelledMobs 3.2.0 b511, the WorldGuard flags were removed.**
+
+**We instead exclusively use the `allowed-worldguard-regions:` [condition](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditionshttps://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditions) configuration option.**
 
 ***
+
+Here is a list of WorldGuard flags you can use for your WorldGuard regions - you must have WorldGuard installed if you wish to use these features. Note that WorldGuard is not required to be installed alongside LevelledMobs.
 
 ## `LM-AllowLevelledMobs`
 Allows you to disable mobs that spawn inside the region from being levelled.
