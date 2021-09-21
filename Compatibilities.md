@@ -37,7 +37,7 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>🟢 High</td>
         <td>🟢 High</td>
         <td>11</td>
-        <td>Likely to have long term support.</td>
+        <td>Likely to be supported for quite a long time.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
