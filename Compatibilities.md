@@ -22,31 +22,35 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
       <th width="15%">MC Version</th>
       <th width="15%">Compatibility</th>
       <th width="15%">Support</th>
-      <th>Description</th>
+      <th width="15%">Minimum Java Ver</th>
+      <th>Comment</th>
     </tr>
     <tr>
       <td>1.17</td>
       <td>🟢 High</td>
       <td>🟢 High</td>
-      <td>Recommended version</td>
+      <td>16</td>
+      <td>Highly recommended.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Requires Java 11 or newer.</td>
+        <td>11</td>
+        <td>Likely to have long term support.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
         <td>🟡 Medium</td>
         <td>🔴 None</td>
-        <td>Requires Java 11 or newer. Default nametags aren't colored - to fix this, replace hex color codes with standard color codes (&b, &a, &c, &f, etc). Compatibility is observed, not guaranteed.</td>
+        <td>11</td>
+        <td>Replace all hex color codes in the rules.yml file with standard color codes (&a, &b, &c, ...).</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
-        <td>These Minecraft versions lack the features that makes LevelledMobs possible. Don't even try :)</td>
+        <td>These versions lack the PersistentDataContainer for mobs, making it impossible to run the plugin.</td>
     </tr>
   </table>
 
@@ -57,37 +61,37 @@ We support users running mainstream server software, as indicated below.
         <th>Server Software</th>
         <th width="15%">Compatibility</th>
         <th width="15%">Support</th>
-        <th>Description</th>
+        <th>Comment</th>
     </tr>
     <tr>
         <td>PaperMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Highly recommended.</td>
+        <td>Highly recommended</td>
     </tr>
     <tr>
         <td>Airplane</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Highly recommended.</td>
+        <td>Highly recommended</td>
     </tr>
     <tr>
         <td>Purpur</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>No comment.</td>
+        <td>No comment</td>
     </tr>
     <tr>
         <td>Tuinity</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>.</td>
+        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a></td>
     </tr>
     <tr>
         <td>SpigotMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>.</td>
+        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a></td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
