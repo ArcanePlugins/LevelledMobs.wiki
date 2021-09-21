@@ -50,6 +50,7 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>1.13 and older</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
+        <td>11</td>
         <td>These versions lack the PersistentDataContainer for mobs, making it impossible to run the plugin.</td>
     </tr>
   </table>
