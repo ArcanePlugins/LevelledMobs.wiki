@@ -258,9 +258,6 @@ apply-settings:
       attack-knockback: 0
       knockback-resistance: 0
       follow-range: 0
-#   Player Attributes (Not Functional)
-      luck: 0
-      attack-speed: 0
 #   Horse Attributes
       horse-jump-strength: 0
 #   Parrot/Bee Attributes
