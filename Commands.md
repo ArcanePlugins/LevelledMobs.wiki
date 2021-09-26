@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.7 b508
+This page was last updated for LevelledMobs 3.2.0 b520
 ```
 
 ***
@@ -72,6 +72,10 @@ To view the permissions in more depth, please see the Permissions page of this w
 # /levelledmobs reload
   * Similar to a lot of plugins' `reload` subcommands, this simply reloads the configuration files from the disk to apply its changes without having to restart your server.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.reload`
+
+# /levelledmobs debug
+  * This initiates the Debug branch of LevelledMobs. In the future, you will be able to enable and disable Debug options via command instead of through the `settings.yml` file alone.
+  * Check back for updates!
 
 # /levelledmobs info
   * This subcommand prints information about the version of the plugin installed, including its name, version, author, description, list of supported Minecraft versions and the great code contributors that also made this plugin possible.
