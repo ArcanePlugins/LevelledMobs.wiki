@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.1 b481
+This page was last updated for LevelledMobs 3.2.0 b520
 ```
 
 ***
@@ -37,6 +37,8 @@ You can use multiple debug options, separated by commas.
 * `DENIED_RULE_CUSTOM_NAME` - Reports a level being denied due to the `CustomName` matching a configured value.
 * `DENIED_RULE_RULE_CHANCE` - Reports a level being denied due to random chance configuration.
 * `DENIED_RULE_WG_REGION` - Reports a level being denied due to the rules of a `WorldGuard` region.
+* `DENIED_RULE_MYTHIC_MOBS_INTERNAL_NAME` - Reports a level being denied due to a condition check against the MM entity name.
 * `DENIED_RULE_RULE_Y_LEVEL` - Reports a level being denied due to the entity's position being above or below a specific Y-Coordinate configured.
+* `DENIED_LEVEL_0` - Reports a level being denied due to `maxLevel: 0` set for that entity.
 * `DENIED_RULE_RULE_STOP_PROCESSING` - Reports a level being denied due to the `stop-processing:` config option.
 * `PLAYER_LEVELLING` - Shows debug information relating to the `Player Levelling` strategy, if utilized.
