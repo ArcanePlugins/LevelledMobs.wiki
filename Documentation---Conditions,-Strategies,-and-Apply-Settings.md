@@ -19,6 +19,7 @@ conditions:
   worlds:
   apply-above-y: 62
   apply-below-y: 62
+  world-time-tick:
   allowed-worldguard-regions:
   allowed-spawn-reasons:
   custom-names:
@@ -38,6 +39,7 @@ conditions:
 |`mob-customname-status:`<br />`mob-tamed-status:`|These config options represent a check against whether an entity has a set CustomName or has been tamed:<br />`NOT_SPECIFIED` - The Default status, essentially not checked or utilized<br />`EITHER` - The entity's CustomName or tamed status does not matter<br />`NAMETAGGED` / `TAMED` - The entity needs to have a CustomName or be tamed<br />`NOT_NAMETAGGED` / `NOT_TAMED` - The entity needs to NOT have a CustomName or NOT be tamed
 |`worlds:`|A `MODALLIST` config option; this represents a check against the world where the entity spawned.
 |`apply-above-y:`<br />`apply-below-y:`|This checks whether the entity is above or below a specific Y coordinate.
+|`world-time-tick:`|A `MODALLIST` config option; this represents a check against the current time of day in the world, represented by ticks. A 24 hour day in Minecraft is represented by a world-tick value between `0-24000`. You can get a [better sense of the time of by by referencing this link](https://minecraft.fandom.com/wiki/Daylight_cycle#24-hour_Minecraft_day).
 |`min-distance-from-spawn:`<br />`max-distance-from-spawn:`|This checks whether the entity is within a specific minimum or maximum distance from the spawn coordinates.
 |`allowed-worldguard-regions:`|A `MODALLIST` config option; this represents a check against the WorldGuard region where the entity spawned.
 |`allowed-spawn-reasons:`|A `MODALLIST` config option; this represents a check against possible spawn reason flags.<br />You can reference [the SpigotMC javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) regarding `CreatureSpawnEvent.SpawnReason` for the different options.
