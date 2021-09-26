@@ -26,6 +26,7 @@ defaults:
   maxLevel: -1
   min-player-level: -1
   max-player-level: -1
+  player-level-variable: ''
   custommodeldata: -1
   nomultiplier: false
   nospawner: false
@@ -51,7 +52,8 @@ defaults:
 |`chance:`|This represents the percent chance of an individual CD being dropped.
 |`amount:`|This represents the number of individual CD being dropped. This may be ranged, such as `1-3`, where a value is randomly selected from between the two min/max values.
 |`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required of the entity before an individual CD will drop.<br />Replace with `-1` to disable the particular level check.
-|`min-player-level:` `max-player-level:`|This represents the minimum and maximum level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
+|`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
+|`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
 |`custommodeldata:`|This is an advanced config option; This represents a custom model to apply to the material CD.
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
