@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.3 b496
+This page was last updated for LevelledMobs 3.2.0 b520
 ```
 
 ***
@@ -9,7 +9,7 @@ This page was last updated for LevelledMobs 3.1.3 b496
 LevelledMobs' `customdrops.yml` file allows you to build custom drops utilizing many different config options to create unique materials and custom commands to add to or replace an entity's drops.
 
 **Need a sample config file to help you get a bearing?**
-UltimaOath is currently working on a `customdrops.yml` file which will contain thousands of lines of potential Custom Drops to use within your server. The file is actively being maintained and is always being changed and updated. Once it is finished, a final copy will be left here. In the meantime, [you can keep up with the progress here](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops.yml)!
+UltimaOath is currently working on a `customdrops.yml` file which will contain thousands of lines of potential Custom Drops to use within your server. The file is being maintained and is always being changed and updated. Once it is finished, a final copy will be left here. In the meantime, [you can keep up with the progress here](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops.yml)!
 
 ***
 
@@ -24,6 +24,8 @@ defaults:
   amount: 1
   minLevel: -1
   maxLevel: -1
+  min-player-level: -1
+  max-player-level: -1
   custommodeldata: -1
   nomultiplier: false
   nospawner: false
@@ -48,7 +50,8 @@ defaults:
 |:-:|:---
 |`chance:`|This represents the percent chance of an individual CD being dropped.
 |`amount:`|This represents the number of individual CD being dropped. This may be ranged, such as `1-3`, where a value is randomly selected from between the two min/max values.
-|`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required for an individual CD being dropped.<br />Replace with `-1` to disable the particular level check.
+|`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required of the entity before an individual CD will drop.<br />Replace with `-1` to disable the particular level check.
+|`min-player-level:` `max-player-level:`|This represents the minimum and maximum level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
 |`custommodeldata:`|This is an advanced config option; This represents a custom model to apply to the material CD.
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
