@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.5 b502
+This page was last updated for LevelledMobs 3.2.0 b520
 ```
 
 ---
@@ -174,13 +174,10 @@ level-mobs-upon-spawn: true
 # Player Levelling Strategy Settings
 
 ```yaml
-player-levelling-mob-distance-squared: 250
 player-levelling-relevel-min-time: 5000
 ```
 
-`player-levelling-mob-distance-squared:` represents the distance necessary between a player and an entity before the level updates. The entity will always use the closest player to update it's level. This distance is calculated as the **raytraced** distance, not necessarily the number of blocks.
-
-`player-levelling-relevel-min-time:` represents the time, in milliseconds, before an entity is updated against the nearest player.
+`player-levelling-relevel-min-time:` represents the time, in milliseconds, before an entity is updated against the nearest player. Setting this to `0` will prevent any relevelling. 
 
 These settings revolve around the levelling strategy known as **Player Levelling**.
 
