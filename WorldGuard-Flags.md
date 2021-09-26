@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b511
+This page was last updated for LevelledMobs 3.2.0 b520
 ```
 
 ***
@@ -9,6 +9,8 @@ This page was last updated for LevelledMobs 3.2.0 b511
 **As of LevelledMobs 3.2.0 b511, the WorldGuard flags were removed.**
 
 **We instead exclusively use the `allowed-worldguard-regions:` [condition](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditionshttps://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#conditions) configuration option.**
+
+** This section will be removed at a future date.
 
 ***
 
