@@ -248,6 +248,16 @@ apply-settings:
       creeper-blast-damage: 1.0
       item-drop: 3
       xp-drop: 5
+      armor-bonus: 0
+      armor-toughness: 0
+      attack-knockback: 0
+      attack-speed: 0
+      flying-speed: 0
+      knockback-resistance: 0
+      luck: 0
+      horse-jump-strength: 0
+      zombie-spawn-reinforcements: 0
+      follow-range: 0
       custom-mob-level:
         EntityType:
           max-health: 5.0
