@@ -29,9 +29,19 @@ async-task-max-blocks-from-player: 100
 
 This setting will check the the area within X blocks of a player, where X is the `async-task-max-blocks-from-player:`, for any entities which should have been levelled, LM nametagged, or are missing attributes for whatever reason.  
 
-The `async-task-update-period:` is counted in seconds, while `async-task-max-blocks-from-player:` is counted in blocks from the players current location when the task is performed.
+The `async-task-update-period:` is counted in seconds.
 
 <br /><br />
+
+# Nametag Always-Visible Timer
+
+```yml
+nametag-always-visible-time: 8000
+```
+
+This setting sets the cooldown timer for when you damage an entity or an entity has locked onto you, the nametag remains 'always-on' for the duration of the attack. This makes nametags easier to see when the situation calls for it.
+
+The `nametag-always-visible-time:` is counted in milliseconds.
 
 # Customize Summon Command Limit
 
