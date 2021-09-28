@@ -120,6 +120,9 @@ Any Minecraft server using a version older than 1.17 must use **Java 11** on the
 * If you're with a hosting provider, ask them how to update.
 * If you're self-hosting, shut down any processes using Java (i.e., your servers), install Java 11 and restart your machine.
 
+# LevelledMobs versions
+We will **only** support users running the **latest** version of LevelledMobs. By running an outdated version you are not only missing out on features but general enhancements and bug fixes. If you need help getting updated or are facing any issues please contact our team.
+
 # **Incompatible** plugins
 This does not mean that they are **fully** incompatible - please read the descriptions.
 
