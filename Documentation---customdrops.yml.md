@@ -45,6 +45,8 @@ defaults:
   groupid: ''
   overall_chance: 0.0
   nbt-data: ''
+  overall_permission: ['']
+  permission: ['']
 ```
 
 |Config Line Option|Description
@@ -68,6 +70,7 @@ defaults:
 |`overall_chance:`|This represents a percent chance of any of the EntityType's CD being processed at all. This only needs to be placed once for an EntityType, and if the chance fails, none of the CD for that EntityType will process.
 |`nbt-data:`|This allows you to specify any NBT data to apply to a material drop.<br />**NOTE:** This requires the soft-dependency **[NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/)**
 |`item-flags:`|This allows you to specify the various `ITEM_FLAGS` that Minecraft provides to apply to materials.<br />`HIDE_ATTRIBUTES` - Will hide attributes, like damage.<br />`HIDE_DESTROYS` - Will hide what the Item can destroy.<br />`HIDE_DYES` - Will hide the dye color applied to Item.<br />`HIDE_ENCHANTS` - Will hide enchantments on Item.<br />`HIDE_PLACED_ON` - Will hide where the Item can be placed.<br />`HIDE_POTION_EFFECTS` - Will hide potion effects placed on the Item.<br />`HIDE_UNBREAKABLE` - Will hide unbreakable status of Item.
+|`overall_permission:` `permission:`|A `MODALLIST` config option; this represents a check against the nearest player to the entity, OR the player who killed an entity, depending on it's implementation. All permissions as registered as `levelledmobs.permission.<node>`, where `<node>` represents the value of this config. For example, if your permission was `levelledmobs.permission.vip`, you would configure it as such: `permission: ['vip']`. Using `overall_permission:` will apply to all items within the set, while `permission:` applies to each singular item.
 
 
 
