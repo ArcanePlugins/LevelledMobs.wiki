@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b522
+This page was last updated for LevelledMobs 3.2.0 b525
 ```
 
 ---
@@ -32,16 +32,6 @@ This setting will check the the area within X blocks of a player, where X is the
 The `async-task-update-period:` is counted in seconds.
 
 <br /><br />
-
-# Nametag Always-Visible Timer
-
-```yml
-nametag-always-visible-time: 8000
-```
-
-This setting sets the cooldown timer for when you damage an entity or an entity has locked onto you, the nametag remains 'always-on' for the duration of the attack. This makes nametags easier to see when the situation calls for it.
-
-The `nametag-always-visible-time:` is counted in milliseconds.
 
 # Customize Summon Command Limit
 
