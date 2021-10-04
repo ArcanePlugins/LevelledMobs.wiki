@@ -29,6 +29,8 @@ conditions:
   apply-plugins:
   level-plugins:
   spawner-names:
+  overall_permission:
+  permission:
 ```
 
 |Config Line Option|Description
@@ -50,6 +52,7 @@ conditions:
 |`apply-plugins:`|A `MODALLIST` config option; this represents a check against whether the spawned entity came from an internally supported plugin.
 |`level-plugins:`|Functions in a similar fashion to `apply-plugins:` above, utilizing a different format used in Default Rules for convenience (though they are interchangeable).
 |`spawner-names:`| A `MODALLIST` config option; this represents a check against the name of the `LM Spawner` which created the entity.
+|`overall_permission:` `permission:`|A `MODALLIST` config option; this represents a check against the nearest player to the entity, OR the player who killed an entity, depending on it's implementation. All permissions as registered as `lm.permission.<node>`, where `<node>` represents the value of this config. For example, if your permission was `lm.permission.vip`, you would configure it as such: `permission: ['vip']`.
 
 *** 
 
