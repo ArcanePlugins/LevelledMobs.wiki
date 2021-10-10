@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b525
+This page was last updated for LevelledMobs 3.2.0 b527
 ```
 
 ***
@@ -293,6 +293,7 @@ apply-settings:
   use-custom-item-drops-for-mobs: false
   entity-name-override:
     SKELETON: 'Jack Skellington'
+    all_entities: 'Spawner %displayname%'
   entity-name-override:
     LVL-LVL:
       SKELETON: ['Verta Brae', 'Billy Bones']
