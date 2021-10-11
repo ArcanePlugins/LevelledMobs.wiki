@@ -28,6 +28,16 @@ conditions:
   mythicmobs-internal-names:
   apply-plugins:
   level-plugins:
+    DANGEROUS_CAVES: false
+    ECO_BOSSES: false
+    MYTHIC_MOBS: false
+    ELITE_MOBS: false
+    ELITE_MOBS_NPCS: false
+    ELITE_MOBS_SUPER_MOBS: false
+    INFERNAL_MOBS: false
+    CITIZENS: false
+    SHOPKEEPERS: false
+    SIMPLE_PETS: false
   spawner-names:
   permission:
 ```
