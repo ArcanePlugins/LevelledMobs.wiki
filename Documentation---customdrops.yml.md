@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b520
+This page was last updated for LevelledMobs 3.2.0 b530
 ```
 
 ***
@@ -31,6 +31,7 @@ defaults:
   nomultiplier: false
   nospawner: false
   equipped: 1.0
+  only-drop-if-equipped: false
   name: ''
   lore:
     - ''
@@ -60,6 +61,7 @@ defaults:
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
 |`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
+|`only-drop-if-equipped:`|This represents a check, if an Entity has `equipped:` the item successfully, whether the `chance:` to drop will apply. If set to `true`, then only if the item was successfully equipped will the `chance:` be attempted in the drop. If set to `false`, then the item will attempt to drop regardless of it's equipped status.
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`lore:`|This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`enchantments:`  `ENCHANTMENT:`  `X`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.
