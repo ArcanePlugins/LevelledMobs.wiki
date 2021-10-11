@@ -84,6 +84,25 @@ Below are examples of different custom rules which you can apply to your own fil
 
 *** 
 
+> ### Nerfed Spawner Cube Entities
+> ```yml
+>   - enabled: false
+>     name: 'CR - Nerfed Spawner Cubes'
+>     priority: 1
+>     use-preset: allowed_worlds
+>     conditions:
+>       allowed-spawn-reasons:
+>         allowed-list: ['SPAWNER']
+>     apply-settings:
+>       entity-name-override:
+>         all_entities: 'Spawned %displayname%'
+>       multipliers:
+>         max-health: 0.0 # For Farming
+> ```
+> Once enabled, this custom rules will level entities that are generated from Spawner Cubes the same as any other on the server, except for their health not changing (their damage will still increase!). This also adds the `Spawned ` prefix to their names, making them easier to locate. 
+
+*** 
+
 > ### NBT-API | Startled Creepers!
 > ```yml
 >   - enabled: false
