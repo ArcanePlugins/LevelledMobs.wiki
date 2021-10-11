@@ -248,25 +248,21 @@ apply-settings:
       default: '&#FFFFFF' #White
     merge: true
     multipliers:
-#   All Entities/Default Attributes
+#     All Entities/Default Attributes
       max-health: 5.0
       movement-speed: 0.15
       attack-damage: 2.25
       ranged-attack-damage: 2.0
       creeper-blast-damage: 1.0
+      follow-range: 0
       item-drop: 3
       xp-drop: 5
-      armor-bonus: 0
-      armor-toughness: 0
-      attack-knockback: 0
-      knockback-resistance: 0
-      follow-range: 0
-#   Horse Attributes
-      horse-jump-strength: 0
-#   Parrot/Bee Attributes
-      flying-speed: 0
-#   Adult Zombie Attributes
-      zombie-spawn-reinforcements: 0
+#     Special Multipliers (0.0 Min - 1.0 Max)
+      armor-bonus: 0.5
+      armor-toughness: 0.2
+      attack-knockback: 0.25
+      knockback-resistance: 0.2
+      zombie-spawn-reinforcements: 0.25
 
       custom-mob-level:
         EntityType:
@@ -301,8 +297,19 @@ apply-settings:
   use-droptable-id: ''
 ```
 
-> ### Here is the formula used when calculating the Multipliers.<br />
-> newValue = defaultValue + (( defaultValue x configValue ) x (( entityLevel ) / ( maxLevel )))
+> ### Here is the formula used when calculating the Default Multipliers.<br />
+> newValue = defaultValue + (( defaultValue x configValue ) x ( entityLevel / maxLevel ))
+
+> ### Here is the formula used when calculating the Special Multipliers.<br />
+> newValue = (entityLevel / maxLevel) x (attributeMax x configValue)
+> 
+> The `attributeMax` is hardcoded to reflect the following, based on the Maximum value possible in-game.
+> 
+> `armor-bonus:` - 30.0 <br />
+> `armor-toughness:` - 20.0 <br />
+> `attack_knockback:` - 5.0 <br />
+> `knockback_resistance:` - 1.0 <br />
+> `zombie-spawn-reinforcements:` - 1.0 
 
 # Hard-Coded Placeholders
 
@@ -336,7 +343,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`indicator:`  `indicator-half:`|These two config options represent the character used as an indicator within the Health Indicator system. The `indicator:` is used for most tiers, while the `indicator-half:` is used once the creature has reached the final tier of their health and it begins to wind down to zero.
 |`scale:`  `max:`|These two config options adjust how the Health Indicator looks. The `max:` represents how many of the `indicator:` are present in the bar, while the `scale:` represents how many health points each `indicator:` represents. This is also used to determine what tier it is in.
 |`colored-tiers:`  `tier-#:`  `default:`  `merge: true`|This represents the different colors of the Health Indicator bar, used to express higher levels of health by using different tiers of colors which change from one to the next as the health changes.<br />Each tier represents a chunk of health calculated as ` 1Tier = ( max: x scale: ) ` and so each subsequent tier represents an additional same chunk of health.<br />**Example:** using a `scale: 4` and `max: 5`, that means each tier is worth `20hp`. If I had an entity which, at max level, would be `110hp`, then that means I would need a minimum of `6` tiers to color every tier of health that could display. Any health that exceeds the available health within the tiers is given the `default:` color. Finally, if you separate your `health-indicator:` settings as we have done in the default configuration file, you can use `merge: true` to bring the two values together.
-|`multipliers:`|This represents the beginning of the Multipliers system tree, where you can adjust the change in entity attributes based on their maximum level. This value represents the percent increase of the entity's attribute when at maximum level. By default, we use the multipliers `max-health`, `movement-speed`, `attack-damage`, `ranged-attack-damage`, `creeper-blast-damage`, `item-drop`, and `xp-drop`. The remaining attributes are entity restricted in some fashion, for example, `flying-speed` only applies to Parrots and Bees. This is not something we have control of, as we are simply modifying the vanilla attributes. If you are unsure, [refer to this page to see whether your chosen attribute will work](https://minecraft.fandom.com/wiki/Attribute)!
+|`multipliers:`|This represents the beginning of the Multipliers system tree, where you can adjust the change in entity attributes based on their maximum level. This value represents the percent increase of the entity's attribute when at maximum level. By default, we use the multipliers `max-health`, `movement-speed`, `attack-damage`, `ranged-attack-damage`, `creeper-blast-damage`, `follow-range`, `item-drop`, and `xp-drop`. The remaining attributes are special due to the fact that most entities do not spawn with a value in this slot. As we are artificially adding them, we need to use a different formula to apply their attributes, from a `0.0` or 0% of that attribute to a `1.0` or 100% of that attribute. If you are unsure, [refer to this page to see whether your chosen attribute will work](https://minecraft.fandom.com/wiki/Attribute)!
 |`multipliers:`  `custom-mob-level:`|This represents the ability to make adjustments to a specific entity's multipliers in a convenient way. This is meant to be a sub-section of `multipliers:` as demonstrated in the above code. Once you select a specific EntityType, ensure you match the necessary formatting, and then use the above listed `multipliers:` to make adjustments to the default applied values.
 |`creeper-max-damage-radius:`|This represents the radius of a Creeper explosion.<br />Minecraft's vanilla value is `3`, a stronger middle ground would be `5`; anything higher than `10` is basically a nuke and is not recommended unless you're into that :3 .
 |`tiered-coloring:`  `LVL-LVL:`  `default:`|This represents the beginning of the Tiered Coloring system tree, where you define the settings necessary to utilize the `%tiered%` tag which can be used within the `nametag:` config option. To apply a color based on the current level of an entity.<br />You would establish a level range at `LVL-LVL:` and then either a Hex or Minecraft Color Code prefixed with an `&` in place of the `color`.<br />You can establish a `default:` color which would apply to any entity which has spawned or was summoned in a level range which is not already specified.
