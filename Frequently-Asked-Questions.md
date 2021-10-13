@@ -21,7 +21,6 @@ Here are some questions which we are frequently asked - and of course, our answe
 ***
 
 ## Why are LM's custom nametags not showing?
-Remember, by default you need to be very close to a mob and look at them directly to see their nametag. This can be changed in rules.yml.
 
 If you haven't already, install the latest suitable version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for your server. This should fix it.
 
