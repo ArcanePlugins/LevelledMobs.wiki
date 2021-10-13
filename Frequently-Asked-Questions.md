@@ -42,7 +42,7 @@ You are most likely using an alternative levelling system, such as Blended/Spawn
 > [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions/_edit#navigation)
 
 ## How do I switch to another levelling system?
-Find this area at the start of the default-rules section:
+Find this area at the start of the default-rules section: (your file may look slightly different)
 
 ```yaml
 # +-------------------------------------------------------------------------------------------LM3
