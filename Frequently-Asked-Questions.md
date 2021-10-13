@@ -9,7 +9,6 @@ Here are some questions which we are frequently asked - and of course, our answe
 ## Navigation
 * [Why are LM's custom nametags not showing?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#why-are-lms-custom-nametags-not-showing)
 * [I don't have a phone number, so I can't join the Discord.](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#i-dont-have-a-phone-number-so-i-cant-join-the-discord)
-* [How can I change / extend the view distance of LevelledMobs nametags?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-can-i-change--extend-the-view-distance-of-levelledmobs-nametags)
 * [Why are mobs only Level 1 on my server?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#why-are-mobs-only-level-1)
 * [How do I switch to another levelling system?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-switch-to-another-levelling-system)
 * [Does LM change how many mobs spawn on my server?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#does-lm-change-how-many-mobs-spawn-on-my-server)
@@ -36,23 +35,6 @@ Still unable to see LevelledMobs nameatags?
 
 ## I don't have a phone number, so I can't join the [Discord](https://www.discord.io/arcaneplugins).
 Please [send a private message to lokka30 on SpigotMC.org](https://www.spigotmc.org/conversations/add?to=lokka30), saying that this is the case and make sure to note your Discord tag (e.g. `lokka30#6659`, it should be in the bottom left corner of the application). You will then be given a special hidden role that makes you bypass this requirement. :smiley:
-
-## How can I change / extend the view distance of LevelledMobs nametags?
-Minecraft gives us only two options to display nametags:
-* Only display it when the player is very close to the mob, can see the mob, and is looking directly at the mob (enabled by default)
-* Display it all the time, can still be seen through blocks (e.g. see ones in caves even when above ground)
-
-Many of us wish there was a third, essentially the second option except it's hidden through blocks.
-
-In the future we will be working on a custom system that does just that - displays the nametag if the player can see the mob. To do this we will repeatedly have to check if the player can see the mob. If the player can't see the mob, use option 1 for the mob, effectively hiding the nametag. Otherwise, option 2 will be enabled so the player can see the mob nametag. Since we need to prioritize performance very highly with this feature, it will take longer to add in.
-
-
-So, unfortunately for now you'll have to either:
-* Stick with option 1, but the view distance won't be extended
-* Switch to option 2, but nametags are visible even through blocks
-* Use option 1 or 2 for the mean time and wait a few months (or longer? unsure) for the new nametag system to come out
-
-> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
 ## Why are mobs only Level 1?
 You are most likely using an alternative levelling system, such as Blended/Spawn-Distance/Y-Levelling. Please experiment with moving away from the spawnpoint, perhaps underground, and see if levels change. You can switch to Weighted Random levelling if you wish to have just random numbers.
