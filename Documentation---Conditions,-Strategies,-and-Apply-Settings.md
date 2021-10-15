@@ -268,8 +268,8 @@ apply-settings:
       item-drop: 3
       xp-drop: 5
 #     Special Multipliers (0.0 Min - 1.0 Max)
-      armor-bonus: 0.5
-      armor-toughness: 0.2
+      armor-bonus: 0.25
+      armor-toughness: 0.15
       attack-knockback: 0.25
       knockback-resistance: 0.2
       zombie-spawn-reinforcements: 0.25
