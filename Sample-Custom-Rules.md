@@ -100,6 +100,7 @@ Below are examples of different custom rules which you can apply to your own fil
 >         max-health: 0.0 # For Farming
 >         armor-bonus: 0.0
 >         armor-toughness: 0.0
+>         xp-drop: 0.0
 > ```
 > Once enabled, this custom rules will level entities that are generated from Spawner Cubes the same as any other on the server, except for their health not changing (their damage will still increase!). This also adds the `Spawned ` prefix to their names, making them easier to locate. 
 
