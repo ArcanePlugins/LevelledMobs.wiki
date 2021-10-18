@@ -48,24 +48,6 @@ Ensure that once you have downloaded LevelledMobs, you are 'watching' the resour
 ## I see an update was released!
 *Prior* to hitting the **Download** button on the update, please read the 'important notes' part of the changelog, if it is specified. Small updates are unlikely to include this. We also recommend you read the rest of the changelog so you are aware of what we have adjusted, although this is not required.
 
-## Layout of the Update Notes
-Update notes are provided with each update entry. These contain the following sections:
-
-1. Important Notes (sometimes not included)
-  * If there is a highly important change or announcement we must make with an update, then it will be included here, at the top of the page.
-  * Please *carefully* read this section. If you don't understand something, please contact us on our Discord server.
-  * Example: 'Drastic change has been made to Custom Drops, please adapt the Custom Drops config after you run the new update.'
-
-2. Notes
-  * Things which may be of interest to you.
-  * Example: '`settings.yml` has been modified, but the Migrator will automatically update your old settings file.'
-
-3. Changelog
-  * All of the changes that the developers of the update have recorded of the new version.
-  * Example: 'Improved performance; code clean-up; fixed minor bugs regarding Spawn Distance Levelling.'
-
-... and that's all. We try our best to make the *important* information easily accessible to server administrators so that they aren't surprised (in a negative way) when they update the plugin. :smiley:
-
 ## I have downloaded an update - how do I install it?
 1. [Download](https://www.spigotmc.org/resources/levelledmobs.74304/) the latest stable version of the plugin from the SpigotMC resource page.
 2. Stop your server if it is already running. If your server is not running, proceed to Step 3.
