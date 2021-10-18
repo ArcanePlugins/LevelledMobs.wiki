@@ -145,17 +145,17 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>mcMMO</td>
         <td>🟢 Low</td>
-        <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag.</td>
+        <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag - since both plugins use packet-based nametags, mcMMO doesn't know that LevelledMobs has even put a nametag on the mob (vice-versa)</td>
     </tr>
     <tr>
         <td>'Mob attribute modification' plugins</td>
         <td>🟡 Medium</td>
-        <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on.</td>
+        <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer).</td>
     </tr>
     <tr>
         <td>'Mob Stacker' plugins</td>
         <td>🟠 High</td>
-        <td>Lots of them cause issues with our drop multiplication and also with our nametag system. In our opinion, these plugins are quite useless anyways. Either disable their conflicting systems or our conflicting systems.</td>
+        <td>Lots of them cause issues with our drop multiplication and also with our nametag system. In our opinion, these plugins are quite useless anyways. Either disable their conflicting systems or our conflicting systems. Mob stacker plugins tend to cause lots of issues...</td>
     </tr>
     <tr>
         <td>PerWorldPlugins</td>
@@ -170,15 +170,15 @@ This does not mean that they are **fully** incompatible - please read the descri
 We have specifically tested the following plugins, with positive results, and may have included our own integrations to provide compatibility:
 
 ## Selection of plugins that also modify mobs
-> LM integrates with several plugins which then allow you to stop LevelledMobs from levelling mobs that belong to such other plugins. These are:
-> * MythicMobs
-> * InfernalMobs
-> * EliteMobs
-> * Shopkeepers
-> * Citizens
-> * DangerousCaves 2
-> * EcoBosses
+LM integrates with several plugins which then allow you to stop LevelledMobs from levelling mobs that belong to such other plugins. These are:
+* MythicMobs
+* InfernalMobs
+* EliteMobs
+* Shopkeepers
+* Citizens
+* DangerousCaves 2
+* EcoBosses
 
-## The following plugins contain their own intercompatibility code:
-> * [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
-> * [Money From Mobs](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/)
+## The following plugins support and integrate with LevelledMobs:
+* [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
+* [Money From Mobs](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/)
