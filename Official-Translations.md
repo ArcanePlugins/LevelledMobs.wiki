@@ -10,7 +10,7 @@ In the meantime, the files will be available here for download!
 
 `.yml` - This represents a fully translated version of the file, as of the listed version.
 
-`Name` - This represents the name of a list of items which have been translated. Usually used for the `EntityType` lists.
+`Name` - This represents the name of a list of items which have been translated. Typically used for the `entity-name-override:` configuration option.
 
 *** 
 
