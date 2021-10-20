@@ -20,7 +20,7 @@ In the meantime, the files will be available here for download!
 * `customdrops.yml`
   * None Available / Keine Verfügbar
 * `rules.yml`
-  * None Available / Keine Verfügbar
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-GER.yml)
 * `messages.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml)
 * `EntityType` List / Liste Der Entitäten
