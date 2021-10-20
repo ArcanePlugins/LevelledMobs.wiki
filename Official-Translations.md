@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.1 b481
+This page was last updated for LevelledMobs 3.2.3 b542
 ```
 
 ***
@@ -22,7 +22,7 @@ In the meantime, the files will be available here for download!
 * `rules.yml`
   * None Available / Keine Verfügbar
 * `messages.yml`
-  * [3.1.1 b481] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml)
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml)
 * `EntityType` List / Liste Der Entitäten
   * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml)
 
@@ -36,7 +36,7 @@ In the meantime, the files will be available here for download!
 * `rules.yml`
   * None Available / Aucun Disponible
 * `messages.yml`
-  * None Available / Aucun Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
 * `EntityType` List / Liste Des Entités
   * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml)
 
@@ -50,7 +50,7 @@ In the meantime, the files will be available here for download!
 * `rules.yml`
   * None Available / No Disponible
 * `messages.yml`
-  * None Available / No Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
 * `EntityType` List / Lista De Entidades
   * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml)
 
