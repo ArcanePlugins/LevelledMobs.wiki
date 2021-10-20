@@ -30,6 +30,8 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/minlevel <number>`           - mobs will be spawned with this level as the minimum
     * `/maxlevel <number>`           - mobs will be spawned with this level as the maximum
     * `/name <name>`                 - gives the spawner the specified custom name
+    * `/lore <lore>`                 - sets the specified lore. use `\n` for multiple lines
+    * `/nolore`                      - removes the default lore
     * `/customdropid <id>`           - will use the specified droptableid in customdrops.yml for any mobs spawned from this spawner
     * `/spawntype <type>`            - sets the spawner's creature type.
     * `/delay <number>`               - sets the spawner's delay
