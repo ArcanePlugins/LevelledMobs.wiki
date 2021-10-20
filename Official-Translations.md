@@ -36,7 +36,7 @@ In the meantime, the files will be available here for download!
 * `rules.yml`
   * None Available / Aucun Disponible
 * `messages.yml`
-  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
 * `EntityType` List / Liste Des Entités
   * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml)
 
