@@ -50,7 +50,7 @@ In the meantime, the files will be available here for download!
 * `rules.yml`
   * None Available / No Disponible
 * `messages.yml`
-  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml)
 * `EntityType` List / Lista De Entidades
   * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml)
 
