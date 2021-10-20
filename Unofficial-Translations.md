@@ -13,15 +13,8 @@ If you have translated any LevelledMobs files, feel free to contact an ArcanePlu
 # Up-to-date translations:
 Note: check the 'this page was last updated for' comment at the top of this page. If it is outdated then please let us know and we can validate that these translations are still 'up-to-date'.
 
-```
-None available. 😦 
-```
-
-***
-
-# Outdated translations:
-
 ## Chinese (汉语)
+
 <table>
     <tr>
         <th>Author</th>
@@ -40,6 +33,20 @@ None available. 😦
         <td>entitytype.yml</td>
         <td>For MC 1.17.1</td>
         <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">Attachment</a></td>
+    </tr>
+</table>
+
+***
+
+# Outdated translations:
+
+## Chinese (汉语)
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
     </tr>
     <tr>
         <td><a href="https://www.spigotmc.org/members/466850/">hope_no_no_no</a></td>
