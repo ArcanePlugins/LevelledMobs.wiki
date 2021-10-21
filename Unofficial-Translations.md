@@ -30,7 +30,7 @@ Note: check the 'this page was last updated for' comment at the top of this page
     </tr>
     <tr>
         <td><a href="https://github.com/ChromaPIE">ChromaPIE</a></td>
-        <td>entitytype.yml</td>
+        <td>entitytype.yml (put these into the entity-name-override in rules.yml)</td>
         <td>For MC 1.17.1</td>
         <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">Attachment</a></td>
     </tr>
