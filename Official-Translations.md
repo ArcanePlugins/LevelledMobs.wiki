@@ -48,7 +48,7 @@ In the meantime, the files will be available here for download!
 * `customdrops.yml`
   * None Available / No Disponible
 * `rules.yml`
-  * None Available / No Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-SPA.yml)
 * `messages.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml)
 * `EntityType` List / Lista De Entidades
