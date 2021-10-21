@@ -16,7 +16,7 @@ In the meantime, the files will be available here for download!
 
 > # German Translations | Deutsche Übersetzungen
 * `settings.yml`
-  * None Available / Keine Verfügbar
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-GER.yml)
 * `customdrops.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-GER.yml)
 * `rules.yml`
@@ -30,7 +30,7 @@ In the meantime, the files will be available here for download!
 
 > # French Translations | Traductions En Français
 * `settings.yml`
-  * None Available / Aucun Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-FRE.yml)
 * `customdrops.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-FRE.yml)
 * `rules.yml`
@@ -44,7 +44,7 @@ In the meantime, the files will be available here for download!
 
 > # Spanish Translations | Traducciones Al Español
 * `settings.yml`
-  * None Available / No Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/settings-SPA.yml)
 * `customdrops.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops-SPA.yml)
 * `rules.yml`
