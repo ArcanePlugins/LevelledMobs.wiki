@@ -41,6 +41,7 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `/requiredplayerrange <number>` - sets the maximum distance (squared) a player can be in order for this spawner to be active
     * `/spawncount <number>`          - sets how many mobs attempt to spawn
     * `/spawnrange <number>`          - set the new spawn range
+    * `/giveplayer <player>`          - gives the spawner to the specified player
 
 * `/levelledmobs spawner info` - shows you information about LM spawners by right-clicking on them
     * run without arguments to show if it is enabled or not.
