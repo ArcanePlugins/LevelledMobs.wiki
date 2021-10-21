@@ -10,7 +10,7 @@ In the meantime, the files will be available here for download!
 
 `.yml` - This represents a fully translated version of the file, as of the listed version.
 
-`Name` - This represents the name of a list of items which have been translated. Typically used for the `entity-name-override:` configuration option.
+`EntityType` - This represents a list of entities used for the `entity-name-override:` configuration option.
 
 *** 
 
@@ -34,7 +34,7 @@ In the meantime, the files will be available here for download!
 * `customdrops.yml`
   * None Available / Aucun Disponible
 * `rules.yml`
-  * None Available / Aucun Disponible
+  * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/rules-FRE.yml)
 * `messages.yml`
   * [3.2.3 b542] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
 * `EntityType` List / Liste Des Entités
