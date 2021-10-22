@@ -12,7 +12,7 @@ In the meantime, the files will be available here for download!
 
 `EntityType` - This represents a list of entities used for the `entity-name-override:` configuration option.
 
-`[3.2.3]-[5]` - This represents the build from which the English version of the file was pulled from, then the `file-version:` of that file. 
+`[3.2.3]-[5]` - This represents the build from which the English version of the file was pulled, then the `file-version:` of that file. 
 
 *** 
 
