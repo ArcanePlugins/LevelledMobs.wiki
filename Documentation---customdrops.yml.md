@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b530
+This page was last updated for LevelledMobs 3.2.3 b542
 ```
 
 ***
@@ -84,6 +84,7 @@ There are several placeholders available which you can use when combined with a 
 |Config Line Option|Description
 |:-:|:---
 |`%mob-lvl%`|This represents the killed entity's level.
+|`%player%`|This represents the player who killed the entity.
 |`%displayname%`|This represents the killed entity's CustomName field.
 |`%entity-name%`|This represents the killed entity's EntityType.
 |`%entity-max-health%`|This represents the killed entity's maximum health, exactly.
