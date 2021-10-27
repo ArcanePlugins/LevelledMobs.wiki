@@ -1,5 +1,3 @@
-![LevelledMobs Banner Image](https://i.ibb.co/5LrYGdt/LM-Banner-transparent-a.png)
-
 # Welcome to the LevelledMobs wiki!
 
 ## Navigation
