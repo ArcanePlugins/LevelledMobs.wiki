@@ -35,3 +35,5 @@
 *   [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
 *   [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
 *   [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
+
+\* Banner designed by JWEvans
