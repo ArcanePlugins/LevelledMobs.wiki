@@ -1,7 +1,3 @@
-# Welcome!
-
-Below are the pages on the Wiki which you can read.
-
 # For Server Owners
 
 *   [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
@@ -25,7 +21,7 @@ Below are the pages on the Wiki which you can read.
 
 # Integrations
 
-*   [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags)
+*   [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags) (Depreciated)
 
 # For Developers
 
