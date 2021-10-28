@@ -1,3 +1,7 @@
+# Wiki Navigation
+
+***
+
 # For Server Owners
 
 *   [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
