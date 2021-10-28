@@ -1,5 +1,3 @@
-![LevelledMobs Banner Image](https://i.ibb.co/5LrYGdt/LM-Banner-transparent-a.png)
-
 # For Server Owners
 
 *   [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
