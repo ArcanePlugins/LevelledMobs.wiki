@@ -1,8 +1,8 @@
-# Wiki Navigation
+# 📜 Wiki Navigation
 
 ***
 
-# For Server Owners
+# 🤵 For Server Owners
 
 *   [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities)
 *   [Installation](https://github.com/lokka30/LevelledMobs/wiki/Installation)
@@ -10,7 +10,7 @@
 *   [Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
 *   [Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
 
-# Documentation
+# 📖 Documentation
 
 *   [settings.yml](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml)
     *   [Debug-Misc](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Debug-Misc)
@@ -23,21 +23,19 @@
 *   [Official Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
 *   [Unofficial Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Unofficial-Translations)
 
-# Integrations
+# 🧩 Integrations
 
 *   [WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags) (Depreciated)
 
-# For Developers
+# 👩‍💻 For Developers
 
 *   [Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
 *   [Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
 *   [Pull Requests](https://github.com/lokka30/LevelledMobs/wiki/Pull-Requests)
 *   [Update Procedure](https://github.com/lokka30/LevelledMobs/wiki/Update-Procedure)
 
-# Other Info
+# 📃 Other Info
 
 *   [Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
 *   [Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
 *   [bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
-
-\* Banner designed by JWEvans
