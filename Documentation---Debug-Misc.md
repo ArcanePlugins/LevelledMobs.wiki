@@ -16,6 +16,7 @@ You can use multiple debug options, separated by commas.
 
 * `APPLY_LEVEL_SUCCESS` - Reports when LM applied a level, successfully.
 * `APPLY_LEVEL_FAIL` - Reports when LM does not apply a level, successfully.
+* `DENIED_FORCE_BLOCKED_ENTITY_TYPE` - When LM does not apply a level due to a hardcoded entity type.
 * `ENTITY_SPAWN` - Reports when an entity has spawned and LM has taken over.
 * `RANGED_DAMAGE_MODIFICATION` - Reports the adjusted ranged damage output from projectiles.
 * `ENTITY_TAME` - Reports when a levelled entity has been tamed.
