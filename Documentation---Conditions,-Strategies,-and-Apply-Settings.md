@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b530
+This page was last updated for LevelledMobs 3.3.0 b561
 ```
 
 ***
@@ -242,6 +242,8 @@ apply-settings:
   creature-death-nametag: '%tiered%Lvl %mob-lvl%&8 | &f%entity-name%'
   nametag-always-visible-time: 4000
   nametag-visibility-method: ['TARGETED', 'TRACKING', 'ATTACKED']
+  nametag-placeholder-unlevelled: ''
+  nametag-placeholder-levelled: ''
   health-indicator:
     indicator: '█'
     indicator-half: '▌'
@@ -349,6 +351,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`nametag:`|This represents LM's nametag which hovers over the entity. You must have [**ProtocolLib**](https://www.spigotmc.org/resources/protocollib.1997/) installed for this feature to function.
 |`creature-death-nametag:`|This represents the name used whenever a player is killed by a levelled entity.
 |`nametag-visible-time:` `nametag-visiblity-method:`|These settings control when and for how long LevelledMobs will display the Nametag for an entity. By default, the three options `TARGETED`, `TRACKING`, and `ATTACKED` are used.<br />`TARGETED` - When an entity has targeted a player with Line of Sight.<br />`ATTACKED` - When a Player attacks an entity.<br />`TRACKING` - When an entity is actively tracking a targeted player (Follow Range).<br />`ALWAYS_ON` - The Nametag remains visible, even through blocks.<br />`MELEE` - The Nametag is only visible in melee range.<br />`DISABLED` - The Nametag is disabled.<br />If the entity's Nametag has been enabled, the timer, measured in milliseconds, will count down until the next activation event, otherwise it will reset the Nametag back to the default configuration.<br />We are working to improve the Nametag system without sacrificing efficiency and resource management. This is the latest step, but we are always looking for the Holy Grail; if you've got a way to improve it, let us know!
+|`nametag-placeholder-unlevelled:` `nametag-placeholder-levelled:`|This represents the different potential values for the `%levelledmobs_mob-target%` placeholder. If not populated, the default `nametag:` value will be used.
 |`health-indicator:`|This represents the beginning of the Health Indicator system tree, where you define the settings necessary to utilize the `%health-indicator%` tag which can be used within the `nametag:` config option.
 |`indicator:`  `indicator-half:`|These two config options represent the character used as an indicator within the Health Indicator system. The `indicator:` is used for most tiers, while the `indicator-half:` is used once the creature has reached the final tier of their health and it begins to wind down to zero.
 |`scale:`  `max:`|These two config options adjust how the Health Indicator looks. The `max:` represents how many of the `indicator:` are present in the bar, while the `scale:` represents how many health points each `indicator:` represents. This is also used to determine what tier it is in.
