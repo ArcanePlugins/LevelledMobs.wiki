@@ -31,7 +31,7 @@ conditions:
   stop-processing: true
   worlds:
   world-time-tick:
-apply-plugins:
+
   level-plugins:
     DANGEROUS_CAVES: false
     ECO_BOSSES: false
@@ -43,8 +43,6 @@ apply-plugins:
     CITIZENS: false
     SHOPKEEPERS: false
     SIMPLE_PETS: false
-  spawner-names:
-  permission:
 ```
 
 |Config Line Option|Description
@@ -243,14 +241,31 @@ These represent the many various settings and qualities which are applied utiliz
 
 ```yml
 apply-settings:
-  minLevel: 1
-  maxLevel: 25
-  nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded% %tiered%%heart_symbol% &r%health-indicator% &8&l༻'
+  baby-mobs-inherit-adult-setting: true
   creature-death-nametag: '%tiered%Lvl %mob-lvl%&8 | &f%entity-name%'
+  creeper-max-damage-radius: 3
+  level-inheritance: true
+  maxLevel: 25
+  minLevel: 1
+  nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded% %tiered%%heart_symbol% &r%health-indicator% &8&l༻'
   nametag-always-visible-time: 4000
-  nametag-visibility-method: ['TARGETED', 'TRACKING', 'ATTACKED']
   nametag-placeholder-unlevelled: ''
   nametag-placeholder-levelled: ''
+  nametag-visibility-method: ['TARGETED', 'TRACKING', 'ATTACKED']
+  nbt-data: ''
+  sunlight-intensity: 5
+  passenger-match-level: true
+  use-custom-item-drops-for-mobs: false
+  use-droptable-id: ''
+
+  entity-name-override:
+    SKELETON: 'Jack Skellington'
+    all_entities: 'Spawner %displayname%'
+
+  entity-name-override:
+    LVL-LVL:
+      SKELETON: ['Verta Brae', 'Billy Bones']
+
   health-indicator:
     indicator: '█'
     indicator-half: '▌'
@@ -266,6 +281,7 @@ apply-settings:
       tier-#: 'color'
       default: '&#FFFFFF' #White
     merge: true
+
     multipliers:
 #     All Entities/Default Attributes
       max-health: 5.0
@@ -292,7 +308,6 @@ apply-settings:
           creeper-blast-damage: 1.0
           item-drop: 3
           xp-drop: 5
-    creeper-max-damage-radius: 3
     tiered-coloring:
       1-5: '&#22E76B' #Green
       6-10: '&#528CFF' #Blue
@@ -301,19 +316,6 @@ apply-settings:
       21-25: '&#B447FF' #Purple
       LVL-LVL: 'color'
       default: '&#FFFFFF' #White
-  sunlight-intensity: 5
-  baby-mobs-inherit-adult-setting: true
-  level-inheritance: true
-  passenger-match-level: true
-  use-custom-item-drops-for-mobs: false
-  entity-name-override:
-    SKELETON: 'Jack Skellington'
-    all_entities: 'Spawner %displayname%'
-  entity-name-override:
-    LVL-LVL:
-      SKELETON: ['Verta Brae', 'Billy Bones']
-  nbt-data: ''
-  use-droptable-id: ''
 ```
 
 > ### Here is the formula used when calculating the Default Multipliers.<br />
