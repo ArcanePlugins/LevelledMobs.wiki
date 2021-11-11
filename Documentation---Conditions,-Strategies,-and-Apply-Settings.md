@@ -10,25 +10,28 @@ These represent the many various checks available against an entity before any *
 
 ```yml
 conditions:
-  minLevel: 1
-  maxLevel: 50
-  chance: 1.0
-  stop-processing: true
-  mob-customname-status: EITHER
-  mob-tamed-status: EITHER
-  worlds:
-  apply-above-y: 62
-  apply-below-y: 62
-  min-distance-from-spawn: 100
-  max-distance-from-spawn: 100
-  world-time-tick:
   allowed-worldguard-regions:
   allowed-spawn-reasons:
-  custom-names:
-  entities:
-  biomes:
-  mythicmobs-internal-names:
+  apply-above-y: 62
+  apply-below-y: 62
   apply-plugins:
+  biomes:
+  custom-names:
+  chance: 1.0
+  entities:
+  mob-customname-status: EITHER
+  mob-tamed-status: EITHER
+  maxLevel: 50
+  minLevel: 1
+  max-distance-from-spawn: 100
+  min-distance-from-spawn: 100
+  mythicmobs-internal-names:
+  permission:
+  spawner-names:
+  stop-processing: true
+  worlds:
+  world-time-tick:
+apply-plugins:
   level-plugins:
     DANGEROUS_CAVES: false
     ECO_BOSSES: false
