@@ -19,6 +19,8 @@ conditions:
   worlds:
   apply-above-y: 62
   apply-below-y: 62
+  min-distance-from-spawn: 100
+  max-distance-from-spawn: 100
   world-time-tick:
   allowed-worldguard-regions:
   allowed-spawn-reasons:
