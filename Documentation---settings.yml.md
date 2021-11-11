@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b525
+This page was last updated for LevelledMobs 3.3.0 b561
 ```
 
 ---
@@ -180,6 +180,16 @@ player-levelling-relevel-min-time: 5000
 `player-levelling-relevel-min-time:` represents the time, in milliseconds, before an entity is updated against the nearest player. Setting this to `0` will prevent any relevelling. 
 
 These settings revolve around the levelling strategy known as **Player Levelling**.
+
+<br /><br />
+
+# Nametag Placeholder Distance
+
+```yaml
+nametag-placeholder-maxblocks: 30
+```
+
+`nametag-placeholder-maxblocks:` represents the the maximum distance from the player an entity can be to be registered under `%levelledmobs_mob-target%`.
 
 <br /><br />
 
