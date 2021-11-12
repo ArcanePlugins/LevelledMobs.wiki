@@ -19,12 +19,12 @@ conditions:
   custom-names:
   chance: 1.0
   entities:
-  mob-customname-status: EITHER
-  mob-tamed-status: EITHER
   maxLevel: 50
   minLevel: 1
   max-distance-from-spawn: 100
   min-distance-from-spawn: 100
+  mob-customname-status: EITHER
+  mob-tamed-status: EITHER
   mythicmobs-internal-names:
   permission:
   spawner-names:
