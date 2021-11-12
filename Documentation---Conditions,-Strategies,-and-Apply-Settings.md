@@ -10,8 +10,8 @@ These represent the many various checks available against an entity before any *
 
 ```yml
 conditions:
-  allowed-worldguard-regions:
   allowed-spawn-reasons:
+  allowed-worldguard-regions:
   apply-above-y: 62
   apply-below-y: 62
   apply-plugins:
