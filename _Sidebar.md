@@ -9,6 +9,7 @@
 *   [👉 Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
 *   [👩‍⚖️ Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
 *   [🙋‍♂️ Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
+*   [💨 Frequently Reported Issues](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Reported-Issues)
 
 # 📖 Configuration
 
