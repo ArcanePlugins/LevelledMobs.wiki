@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.2 b538
+This page was last updated for LevelledMobs 3.2.5 b564
 ```
 
 ***
@@ -12,6 +12,23 @@ If you have translated any LevelledMobs files, feel free to contact an ArcanePlu
 
 # Up-to-date translations:
 Note: check the 'this page was last updated for' comment at the top of this page. If it is outdated then please let us know and we can validate that these translations are still 'up-to-date'.
+
+## Russian ()
+
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+    </tr>
+    <tr>
+        <td><a href="#">Тимур</a></td>
+        <td>messages.yml</td>
+        <td>6</td>
+        <td><a href="https://pastebin.com/UPfxAC7V">Attachment</a></td>
+    </tr>
+</table>
 
 ## Chinese (汉语)
 
