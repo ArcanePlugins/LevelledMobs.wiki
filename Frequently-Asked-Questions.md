@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b531
+This page was last updated for LevelledMobs 3.3.0 b572
 ```
 
 ***
@@ -71,7 +71,7 @@ default-rule:
 
 Comment out the levelling system you don't want to use and uncomment the one you want to use. Then run `/lm reload` or restart your server so the changes apply.
 
-Note that existing mobs will not have their levels changed. You can run `/lm kill all *` to regenerate all levelled mobs. Unfortunately this command does not kill unloaded mobs, we are working on a different solution that re-levels mobs instead of having to kill them.
+Note that existing mobs will not have their levels changed. You can run `/lm rules force_all` to force a rules evaluation for all entities in all worlds, taking any changes that have been made into account. You may also choose to run `/lm kill all * /nodrops` in order to kill all levelled entities in all worlds without drops, allowing new ones to spawn into the world naturally.
 
 > [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
