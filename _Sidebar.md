@@ -26,7 +26,6 @@
 
 # 🧩 Integrations
 
-*   [🚩 WorldGuard Flags](https://github.com/lokka30/LevelledMobs/wiki/WorldGuard-Flags) (Deprecated)
 *   [🔖 Placeholders](https://github.com/lokka30/LevelledMobs/wiki/Placeholders)
 
 # 👩‍💻 For Developers
