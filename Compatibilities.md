@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.7 b508
+This page was last updated for LevelledMobs v3.2.6 b576
 ```
 
 ***
@@ -26,11 +26,18 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
       <th>Comment</th>
     </tr>
     <tr>
+      <td>1.18</td>
+      <td>🟢 High</td>
+      <td>🟢 High</td>
+      <td>17</td>
+      <td></td>
+    </tr>
+    <tr>
       <td>1.17</td>
       <td>🟢 High</td>
       <td>🟢 High</td>
       <td>16</td>
-      <td>Highly recommended.</td>
+      <td></td>
     </tr>
     <tr>
         <td>1.16</td>
@@ -40,18 +47,11 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>Likely to be supported for quite a long time.</td>
     </tr>
     <tr>
-        <td>1.14 and 1.15</td>
-        <td>🟡 Medium</td>
-        <td>🔴 None</td>
-        <td>11</td>
-        <td>Replace all hex color codes in the rules.yml file with standard color codes (&a, &b, &c, ...).</td>
-    </tr>
-    <tr>
-        <td>1.13 and older</td>
+        <td>1.15 and older</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
         <td>11</td>
-        <td>These versions lack the PersistentDataContainer for mobs, making it impossible to run the plugin.</td>
+        <td>These versions don't have specific features in Minecraft that LevelledMobs uses to function. Please update your server, these versions are very old.</td>
     </tr>
   </table>
 
