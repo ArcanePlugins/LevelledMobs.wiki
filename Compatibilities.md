@@ -30,21 +30,21 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
       <td>🟢 High</td>
       <td>🟢 High</td>
       <td>17</td>
-      <td></td>
+      <td>Long term support available.</td>
     </tr>
     <tr>
       <td>1.17</td>
       <td>🟢 High</td>
       <td>🟢 High</td>
       <td>16</td>
-      <td></td>
+      <td>Long term support available.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
         <td>11</td>
-        <td>Likely to be supported for quite a long time.</td>
+        <td>Will eventually be unsupported.</td>
     </tr>
     <tr>
         <td>1.15 and older</td>
@@ -68,40 +68,40 @@ We support users running mainstream server software, as indicated below.
         <td>PaperMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Highly recommended</td>
+        <td>Highly recommended software.</td>
     </tr>
     <tr>
         <td>Airplane</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Highly recommended</td>
+        <td>Highly recommended software.</td>
     </tr>
     <tr>
         <td>Purpur</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>No comment</td>
+        <td>No comment.</td>
     </tr>
     <tr>
         <td>Tuinity</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a></td>
+        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>.</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
         <td>🟢 High</td>
         <td>🟢 High</td>
-        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a></td>
+        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's far better.</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
         <td>🟡 Medium</td>
         <td>🟢 High</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's far better software. Additionally, it is probable that LevelledMobs will eventually cease compatibility with CraftBukkit servers entirely.</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's far better software ... or at least Spigot.</td>
     </tr>
     <tr>
-        <td>Sponge and other non-bukkit software</td>
+        <td>Sponge, and other non-bukkit software</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
         <td>LevelledMobs requires a Bukkit-based server to run - e.g. SpigotMC, CraftBukkit, Paper and so on.</td>
@@ -110,7 +110,7 @@ We support users running mainstream server software, as indicated below.
         <td>Other unlisted Bukkit/Spigot-based servers</td>
         <td>❓ High, is very likely.</td>
         <td>🟡 Medium</td>
-        <td>We only test LM and resolve bugs for the 'full support' software above. We will answer questions although unusual bug reports may be disregarded.</td>
+        <td>We only test LM and resolve bugs for the 'full support' software above. We will answer questions although unusual bug reports may be discarded.</td>
     </tr>
 </table>
 
@@ -133,23 +133,18 @@ This does not mean that they are **fully** incompatible - please read the descri
         <th>Description</th>
     </tr>
     <tr>
-        <td>ViaVersion</td>
-        <td>🔵 Resolved</td>
-        <td>If you are getting <a href="https://cdn.discordapp.com/attachments/760051505067458590/827936457493577788/Screen_Shot_2021-04-03_at_1.03.37_PM.png">spam in your console</a> from this plugin relating to LevelledMobs' nametags, set `suppress-metadata-errors` to `true` in the <b>ViaVersion</b> config. Haven't heard any reports of this in a long time so it may have been resolved.</td>
-    </tr>
-    <tr>
         <td>'Health bar in nametag' plugins</td>
         <td>🟡 Medium</td>
         <td>Plugins that mess with nametags such as health bar plugins conflict with LevelledMobs. Either disable their feature(s) or disable our nametags. Consider using boss-bar or action-bar health indication plugins instead.</td>
     </tr>
     <tr>
         <td>mcMMO</td>
-        <td>🟢 Low</td>
+        <td>🟡 Medium</td>
         <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag - since both plugins use packet-based nametags, mcMMO doesn't know that LevelledMobs has even put a nametag on the mob (vice-versa)</td>
     </tr>
     <tr>
         <td>'Mob attribute modification' plugins</td>
-        <td>🟡 Medium</td>
+        <td>🟠 High</td>
         <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer).</td>
     </tr>
     <tr>
@@ -160,7 +155,7 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>PerWorldPlugins</td>
         <td>🔴 Very High</td>
-        <td>Manages other plugins very poorly. LevelledMobs has per-world functionality anyways, don't manage it using PWP.</td>
+        <td>PerWorldPlugins breaks a lot of things, both in LevelledMobs and many, many other plugins. LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PWP for LevelledMobs.</td>
     </tr>
 </table>
 
