@@ -53,6 +53,17 @@ To view the permissions in more depth, please see the Permissions page of this w
     * `on`  - enables spawner copy mode
     * `off` - disables spawner copy mode
 
+# /levelledmobs eggs
+  * Arguments.  minlevel, maxlevel and spawntype are required.  The rest are optional.
+    * `/minlevel <number>`           - mobs will be spawned with this level as the minimum
+    * `/maxlevel <number>`           - mobs will be spawned with this level as the maximum
+    * `/name <name>`                 - gives the spawner the specified custom name
+    * `/lore <lore>`                 - sets the specified lore. use `\n` for multiple lines
+    * `/nolore`                      - removes the default lore
+    * `/customdropid <id>`           - will use the specified droptableid in customdrops.yml for any mobs spawned from this spawner
+    * `/spawntype <type>`            - sets the spawner's creature type.
+    * `/giveplayer <player>`          - gives the spawner to the specified player
+
 # /levelledmobs summon
   * Similar to Minecraft's `/summon` command, this spawns in a levelled mob of your specification. For example, you can spawn a **Level 1 Zombie** at **Notch**'s location, or 5 blocks above your head.
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.summon`
