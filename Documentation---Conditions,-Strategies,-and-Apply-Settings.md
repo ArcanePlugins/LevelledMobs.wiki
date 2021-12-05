@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.3.0 b561
+This page was last updated for LevelledMobs 3.3.0 b579
 ```
 
 ***
@@ -218,7 +218,7 @@ Some `MODALLIST` config options cannot utilize the '-groups' line, as those are 
 |`level-cap:`|This sets a hard limit on how high an entity can achieve using this levelling strategy. This is useful to prevent entities outside of an approved range.
 |`decrease-level:`|This setting, when set to `false`, will prevent entities from receiving a level lower than any previously applied by Player Levelling. The entity will continue to potentially be relevelled, however if the newly generated level is lower than the current level, then it is dropped.
 |`tiers:`|This represents the logic behind how this system applies levels to entities. The values on the left, marked as `v1` and `v2` in the config above, represent the min and max range of whatever value is listed in the `variable:` config.<br />**Example:** Using the config example above, since the variable checks the players' level; if the players level was 10, then it would fit within the first variable range of `1-15`, which means it will then apply a random level between the values on the right, marked as `lvl-lvl`.
-|`variable:`|This can be one of LevelledMob's built-in variables or represents any dynamic [**PAPI (PlaceholderAPI)**](https://www.spigotmc.org/resources/placeholderapi.6245/) tag, plus a few built in, which will be the variable used when constructing the levels of entities. There should be no limits to this system, so long as the final result of the `variable:` is numeric.<br />Through **PAPI**, you can use a specialized **MATH** feature to even further expand on this system. Simply perform `/papi ecloud download Math` from the console or in-game and it will download the necessary add-on for **PAPI**. To learn how to use this unique system, [click here for the developer's github regarding the add-on and how to use it](https://github.com/Andre601/Math-Expansion).<br>Built-in variables provided by LevelledMobs: %level%, %exp%, %exp-to-level%, %total-exp%, %world_time_ticks%
+|`variable:`|This can be one of LevelledMob's built-in variables or represents any dynamic [**PAPI (PlaceholderAPI)**](https://www.spigotmc.org/resources/placeholderapi.6245/) tag, plus a few built in, which will be the variable used when constructing the levels of entities. There should be no limits to this system, so long as the final result of the `variable:` is numeric.<br />Through **PAPI**, you can use a specialized **MATH** feature to even further expand on this system. Simply perform `/papi ecloud download Math` from the console or in-game and it will download the necessary add-on for **PAPI**. To learn how to use this unique system, [click here for the developer's github regarding the add-on and how to use it](https://github.com/Andre601/Math-Expansion).<br>Built-in variables provided by LevelledMobs: %level%, %exp%, %exp-to-level%, %total-exp%, %world_time_ticks%, %bed_distance%, %home_distance%, %home_distance_with_bed%
 
 ***
 
