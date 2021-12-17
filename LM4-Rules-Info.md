@@ -24,6 +24,25 @@ Each listener can 'listen' to multiple events at once so you don't have to dupli
 ## Not backwards compatible
 LM3's rules files are incompatible with LM4's rules parser as so much has changed, down to the core of LevelledMobs. We can't feasibly add backwards compatibility.
 
+## Various renaming of things
+Too much to list here. For example: `apply-settings` ➡️ `actions`
+
+## Fully customisable formulas
+LM will use [Crunch](https://github.com/Redempt/Crunch) to process custom formulas for levelling and individual attribute multipliers. See the `rule-presets.yml` file for a demonstration of both being used. The custom formulas will replace an assortment of placeholders available to server owners. You can use a combination of levelling systems to generate values and use them in your equation. It's extremely powerful now.
+
+## Increased control over LevelledMobs' core
+Besides from customisable attribute calculation, we have also shifted the nametag updating functionality all to the rules system, except for packet management which will remain hard-coded for obvious reasons.
+
+## Rule groups
+* Rules can now be grouped into 'rule groups'
+* Rule groups can be nested
+* Each rule group has an `enabled` boolean which allows you to switch off an entire branch of your rules file without disabling each individual rule.
+
+## Other smaller scale changes
+* We are experimenting with changing the default max level to `100` for all difficulties.
+* The `TARGETING` nametag visibility method is no longer included in the Rules file by default.
+* The nametag `visibility-duration` has changed units - from milliseconds to seconds.
+
 ***
 
 This page is work in progress.
