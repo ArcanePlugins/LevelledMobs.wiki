@@ -5,6 +5,9 @@ In LevelledMobs 4, I have decided that we need to make changes to the Rules syst
 Sure, you can access the latest version of our rules system prototype files here: https://github.com/lokka30/LevelledMobs/tree/4.0-dev/src/main/resources/external/rules
 (This is in the 4.0-dev branch on our GitHub, not master. The changes it for you, just a heads up.)
 
+# Any way I can pitch in on the changes?
+Please do, [here](https://discord.gg/CdC2fv6WVg) links to the Discord text channel.
+
 # Anything major I should consider?
 Absolutely. A lot has changed.
 
