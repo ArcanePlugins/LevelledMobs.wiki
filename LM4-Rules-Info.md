@@ -12,7 +12,7 @@ Please do, [here](https://discord.gg/CdC2fv6WVg) links to the Discord text chann
 Absolutely. A lot has changed.
 
 ## Split into three
-- The rules file has been split into three files: `rule-presets.yml`, `rule-groups`, and most importantly, `rule-listeners.yml`.
+- The rules file has been split into three files: `presets.yml`, `groups`, and most importantly, `listeners.yml`.
 - The presets file will shift all the presets out of `rules.yml` and put them in its own file. Makes it easier to edit the rest of the files and you can have it open in another window whilst you edit your actual rules.
 - The groups file shifts all of the `mob-groups`, `biome-groups` and so on to its own file for the exact same reason. Just de-clutters the main file so it's easier for you to edit.
 - The `listeners` file is where the gold is. I'll talk about the listeners below. This is pretty much the successor to the old `rules.yml` file, all the rules are stored in here.
@@ -20,9 +20,9 @@ Absolutely. A lot has changed.
 ## Listeners
 The Rules system is now based on Listeners. Each Listener processes its own set of rules when an event happens on your server. An event is something like `entity-spawn`, when an entity spawns in, or `player-join`, when a player joins the server.
 
-This means you can make separate rules process for different things. For example, you can make the mob's nametag change when they are damaged. And, you can make endermen change their level each time they teleport. There are a lot of new possibilities with this system.
+This means you can make separate rules process for different things. For example, you can make the mob's name tag change when they are damaged. And, you can make Endermen change their level each time they teleport. There are a lot of new possibilities with this system.
 
-Each listener can 'listen' to multiple events at once so you don't have to duplicate your rules for each event. For example, LevelledMobs will include a listener in the default rules file that will update the nametag of a mob when its health changes and when players teleport or join the server, for example.
+Each listener can 'listen' to multiple events at once so you don't have to duplicate your rules for each event. For example, LevelledMobs will include a listener in the default rules file that will update the name tag of a mob when its health changes and when players teleport or join the server, for example.
 
 ## Not backwards compatible
 LM3's rules files are incompatible with LM4's rules parser as so much has changed, down to the core of LevelledMobs. We can't feasibly add backwards compatibility.
@@ -30,11 +30,11 @@ LM3's rules files are incompatible with LM4's rules parser as so much has change
 ## Various renaming of things
 Too much to list here. For example: `apply-settings` ➡️ `actions`
 
-## Fully customisable formulas
-LM will use [Crunch](https://github.com/Redempt/Crunch) to process custom formulas for levelling and individual attribute multipliers. See the `rule-presets.yml` file for a demonstration of both being used. The custom formulas will replace an assortment of placeholders available to server owners. You can use a combination of levelling systems to generate values and use them in your equation. It's extremely powerful now.
+## Fully customizable formulas
+LM will use [Crunch](https://github.com/Redempt/Crunch) to process custom formulas for levelling and individual attribute multipliers. See the `presets.yml` file for a demonstration of both being used. The custom formulas will replace an assortment of placeholders available to server owners. You can use a combination of levelling systems to generate values and use them in your equation. It's extremely powerful now.
 
 ## Increased control over LevelledMobs' core
-Besides from customisable attribute calculation, we have also shifted the nametag updating functionality all to the rules system, except for packet management which will remain hard-coded for obvious reasons.
+Besides from customizable attribute calculation, we have also shifted the name tag updating functionality all to the rules system, except for packet management which will remain hard-coded for obvious reasons.
 
 ## Rule groups
 * Rules can now be grouped into 'rule groups'
