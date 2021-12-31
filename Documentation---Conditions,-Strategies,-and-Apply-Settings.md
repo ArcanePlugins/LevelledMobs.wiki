@@ -148,7 +148,7 @@ Some `MODALLIST` config options cannot utilize the '-groups' line, as those are 
 |`y-coordinate:`|This enables the levelling system.
 |`start:`|This represents the starting Y-Coordinate; where entities are the lowest level.
 |`end:`|This represents the ending Y-Coordinate; where entities are the highest level.
-|`period:`|Any value in this position other than `0` will override the 'end:' config option, instead counting the number of blocks in increments of this value starting from the 'start:' Y-Coordinate, increasing the level every 'period:' in blocks towards `0`.
+|`period:`|Any value in this position other than `0` will override the 'end:' config option. It will instead count the number of blocks in increments of this value beginning from the 'start:' Y-Coordinate, increasing the mobs' level every 'period:' of blocks in the direction of the void.
 
 ***
 
