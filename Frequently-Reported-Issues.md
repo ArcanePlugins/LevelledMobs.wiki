@@ -4,6 +4,23 @@ This page was last updated for LevelledMobs 3.3.0 b561
 
 ---
 
+## "Nametags don't work on 1.18.x"
+If you see console errors similar to this:
+```
+    03.01 16:57:38 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on ZOMBIE
+    03.01 16:57:38 [Server] WARN java.lang.NullPointerException
+    03.01 16:57:39 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
+    03.01 16:57:39 [Server] WARN java.lang.NullPointerException
+    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
+    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
+    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on CREEPER
+    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
+    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on ZOMBIE
+    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
+    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on CREEPER
+```
+it means that you are running the wrong ProtocolLib version. Check the top of ProtocolLib's SpigotMC page to get the correct version for your server. For example, you might need to use the latest development build instead of just pressing the download button.
+
 ## "Does LevelledMobs Alter Entity Spawn Rates?"
 
 **The short answer:** We have not in the past, we do not currently, and we will not in the future.
