@@ -11,12 +11,12 @@ This page was last updated for LevelledMobs 3.3.3 b601
 [Server] WARN java.lang.NullPointerException
 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
 [Server] WARN java.lang.NullPointerException
-[Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
+[Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on CREEPER
 [Server] WARN java.lang.NullPointerException
 ```
 
-This console error means that you are not running the correct version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for a 1.18 server.  
-  
+This console error means that you are not running the correct version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for a 1.18 server.
+
 **The Solution:** Visit the [Official ProtocolLib SpigotMC page](https://www.spigotmc.org/resources/protocollib.1997/) and ensure that you are using the correct version for your server. This might mean that you need to download a developer build instead of the latest release. This will be explained in detail on their page.
 
 ## "Does LevelledMobs Alter Entity Spawn Rates?"
