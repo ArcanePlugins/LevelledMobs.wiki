@@ -1,25 +1,22 @@
 ```
-This page was last updated for LevelledMobs 3.3.0 b561
+This page was last updated for LevelledMobs 3.3.3 b601
 ```
 
 ---
 
-## "Nametags don't work on 1.18.x"
-If you see console errors similar to this:
+## "MC 1.18 | Nametags Missing / Console Spam"
+
 ```
-    03.01 16:57:38 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on ZOMBIE
-    03.01 16:57:38 [Server] WARN java.lang.NullPointerException
-    03.01 16:57:39 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
-    03.01 16:57:39 [Server] WARN java.lang.NullPointerException
-    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
-    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
-    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on CREEPER
-    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
-    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on ZOMBIE
-    03.01 16:57:40 [Server] WARN java.lang.NullPointerException
-    03.01 16:57:40 [Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on CREEPER
+[Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on ZOMBIE
+[Server] WARN java.lang.NullPointerException
+[Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
+[Server] WARN java.lang.NullPointerException
+[Server] INFO [ERROR] LevelledMobs: Got exception while processing nametag updates on SPIDER
+[Server] WARN java.lang.NullPointerException
 ```
-it means that you are running the wrong ProtocolLib version. Check the top of ProtocolLib's SpigotMC page to get the correct version for your server. For example, you might need to use the latest development build instead of just pressing the download button.
+
+This console error means that you are not running the correct version of [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) for a 1.18 server.   
+**The Solution:** Visit the [Official ProtocolLib SpigotMC page](https://www.spigotmc.org/resources/protocollib.1997/) and ensure that you are using the correct version for your server. This might mean that you need to download a developer build instead of the latest release. This will be explained in detail on their page.
 
 ## "Does LevelledMobs Alter Entity Spawn Rates?"
 
