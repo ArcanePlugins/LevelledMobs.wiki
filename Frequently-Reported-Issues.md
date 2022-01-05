@@ -29,7 +29,9 @@ With that being said, we have always considered the Spawning Mechanic to be a no
 
 ## "How Does LevelledMobs Work?"
 
-LevelledMobs starts by actively listening for completed entity spawns. Once an entity has spawned into the world, LevelledMobs' Entity Listener takes note of the entity and determines whether it should or should not receive a level. If an entity should NOT receive a level, LevelledMobs will ignore that entity. If an entity should receive a level, LevelledMobs will process the Rules system and determine a final level and attribute modification to apply.
+**The short answer:** After an entity has finished spawning in, LM detects the entity and applies a level. When an entity dies, it can adjust the entity's drops.  
+  
+**The longer answer:** LevelledMobs starts by actively listening for completed entity spawns. Once an entity has spawned into the world, LevelledMobs' Entity Listener takes note of the entity and determines whether it should or should not receive a level. If an entity should NOT receive a level, LevelledMobs will ignore that entity. If an entity should receive a level, LevelledMobs will process the Rules system and determine a final level and attribute modification to apply.
 
 After allowing any other plugin to interact with the entity first, LevelledMobs then applies those attribute modifications and level through Bukkit's Persistent Data Container (PDC) system, storing this information on the entity itself.
 
