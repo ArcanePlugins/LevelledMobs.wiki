@@ -1,21 +1,18 @@
 ```
-This page was last updated for LevelledMobs v3.2.6 b576
+This page was last updated for LevelledMobs v3.3.2 b596
 ```
 
 ***
 
 In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
 
-> (Note: There are very few plugins that are incompatible with LevelledMobs. If a plugin of concern is not listed below as compatible or incompatible, feel free to [contact us](https://www.discord.io/arcaneplugins) if you are unsure about its intercompatibility with LevelledMobs.)
+> There are very few plugins that are incompatible with LevelledMobs. If a plugin of concern is not listed below as compatible or incompatible, feel free to [contact us](https://www.discord.io/arcaneplugins) if you are unsure about its intercompatibility with LevelledMobs.
 
 ***
 
 # Minecraft versions
-The LevelledMobs team only guarantees functionality & provides support for servers running Minecraft **1.16.x or 1.17.x**.
 
-The plugin could possibly work to a limited capacity on versions as old as 1.14. Versions older than 1.14 lack the required Minecraft code that makes LevelledMobs possible, so don't try your luck that far.
-
-**To reiterate, we will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported versions.**
+We will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported Minecraft versions.
 
 <table>
     <tr>
@@ -44,10 +41,17 @@ The plugin could possibly work to a limited capacity on versions as old as 1.14.
         <td>🟢 High</td>
         <td>🟢 High</td>
         <td>11</td>
-        <td>Will eventually be unsupported.</td>
+        <td>Will be unsupported in LevelledMobs 4 (but still compatible). Please update your server to the latest version.</td>
     </tr>
     <tr>
-        <td>1.15 and older</td>
+        <td>1.14 - 1.15</td>
+        <td>🟠 Limited</td>
+        <td>🔴 None</td>
+        <td>11</td>
+        <td>LevelledMobs can run on these versions, so long you replace the hex color codes in the nametags. Do not expect support. Please update your server to the latest version.</td>
+    </tr>
+    <tr>
+        <td>1.13 and older</td>
         <td>🔴 None</td>
         <td>🔴 None</td>
         <td>11</td>
@@ -63,6 +67,9 @@ We support users running mainstream server software, as indicated below.
         <th width="15%">Compatibility</th>
         <th width="15%">Support</th>
         <th>Comment</th>
+    </tr>
+    <tr>
+        <td col="4">Bukkit servers</td>
     </tr>
     <tr>
         <td>PaperMC</td>
@@ -98,7 +105,7 @@ We support users running mainstream server software, as indicated below.
         <td>CraftBukkit</td>
         <td>🟡 Medium</td>
         <td>🟢 High</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's far better software ... or at least Spigot.</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software.</td>
     </tr>
     <tr>
         <td>Sponge, and other non-bukkit software</td>
