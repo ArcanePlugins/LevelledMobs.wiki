@@ -14,46 +14,46 @@ In this Wiki page, we aim to inform server owners of which server configurations
 
 We will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported Minecraft versions.
 
-<table>
+<table width="100%">
     <tr>
-      <th width="15%">MC Version</th>
-      <th width="15%">Compatibility</th>
-      <th width="15%">Support</th>
-      <th width="15%">Minimum Java Ver</th>
+      <th>MC Version</th>
+      <th>Compatibility</th>
+      <th>Support</th>
+      <th>Minimum Java Ver</th>
       <th>Comment</th>
     </tr>
     <tr>
       <td>1.18</td>
-      <td>🟢 High</td>
-      <td>🟢 High</td>
+      <td>🟢</td>
+      <td>🟢</td>
       <td>17</td>
       <td>Long term support available.</td>
     </tr>
     <tr>
       <td>1.17</td>
-      <td>🟢 High</td>
-      <td>🟢 High</td>
+      <td>🟢</td>
+      <td>🟢</td>
       <td>16</td>
       <td>Long term support available.</td>
     </tr>
     <tr>
         <td>1.16</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>11</td>
         <td>Will be unsupported in LevelledMobs 4 (but still compatible). Please update your server to the latest version.</td>
     </tr>
     <tr>
         <td>1.14 - 1.15</td>
-        <td>🟠 Limited</td>
-        <td>🔴 None</td>
+        <td>🟠</td>
+        <td>🔴</td>
         <td>11</td>
         <td>LevelledMobs can run on these versions, so long you replace the hex color codes in the nametags. Do not expect support. Please update your server to the latest version.</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
-        <td>🔴 None</td>
-        <td>🔴 None</td>
+        <td>🔴</td>
+        <td>🔴</td>
         <td>11</td>
         <td>These versions don't have specific features in Minecraft that LevelledMobs uses to function. Please update your server, these versions are very old.</td>
     </tr>
@@ -61,68 +61,76 @@ We will not support or guarantee stability for any server owners who choose to r
 
 # Server software
 We support users running mainstream server software, as indicated below.
-<table>
+<table width="100%">
     <tr>
         <th>Server Software</th>
-        <th width="15%">Compatibility</th>
-        <th width="15%">Support</th>
+        <th>Compatibility</th>
+        <th>Support</th>
         <th>Comment</th>
     </tr>
     <tr>
-        <td col="4">Bukkit servers</td>
+        <td colspan="4">Bukkit-based server software</td>
     </tr>
     <tr>
         <td>PaperMC</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>Highly recommended software.</td>
     </tr>
     <tr>
         <td>Airplane</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>Highly recommended software.</td>
     </tr>
     <tr>
         <td>Purpur</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>No comment.</td>
     </tr>
     <tr>
         <td>Tuinity</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>.</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
-        <td>🟢 High</td>
-        <td>🟢 High</td>
+        <td>🟢</td>
+        <td>🟢</td>
         <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's far better.</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
-        <td>🟡 Medium</td>
-        <td>🟢 High</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software.</td>
+        <td>🟡</td>
+        <td>🟢</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software. We may drop CraftBukkit compatibility in the future.</td>
     </tr>
     <tr>
-        <td>Sponge, and other non-bukkit software</td>
-        <td>🔴 None</td>
-        <td>🔴 None</td>
+        <td>'Forge and Bukkit' merging software</td>
+        <td>❓</td>
+        <td>🔴</td>
+        <td>Most 'Forge x Bukkit' implementations cause issues for many plugins. We will not support these configurations.</td>
+    </tr>
+    <tr>
+        <td>Other Bukkit-based software</td>
+        <td>❓</td>
+        <td>🟡</td>
+        <td>We will answer questions although unusual bug reports may be discarded. LM works on most Bukkit servers. We will support software that is popular.</td>
+    </tr>
+    <tr>
+        <td colspan="4">Non-Bukkit-based server software</td>
+    </tr>
+    <tr>
+        <td>Sponge, Minestom, Krypton and other non-bukkit-based software</td>
+        <td>🔴</td>
+        <td>🔴</td>
         <td>LevelledMobs requires a Bukkit-based server to run - e.g. SpigotMC, CraftBukkit, Paper and so on.</td>
-    </tr>
-    <tr>
-        <td>Other unlisted Bukkit/Spigot-based servers</td>
-        <td>❓ High, is very likely.</td>
-        <td>🟡 Medium</td>
-        <td>We only test LM and resolve bugs for the 'full support' software above. We will answer questions although unusual bug reports may be discarded.</td>
     </tr>
 </table>
 
 # Java versions
-Any Minecraft server using a version older than 1.17 must use **Java 11** on their server.
 
 * If you're with a hosting provider, ask them how to update.
 * If you're self-hosting, shut down any processes using Java (i.e., your servers), install Java 11 and restart your machine.
@@ -147,7 +155,7 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>mcMMO</td>
         <td>🟡 Medium</td>
-        <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag - since both plugins use packet-based nametags, mcMMO doesn't know that LevelledMobs has even put a nametag on the mob (vice-versa)</td>
+        <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag - since both plugins use packet-based nametags, mcMMO doesn't know that LevelledMobs has even put a nametag on the mob (and vice-versa).</td>
     </tr>
     <tr>
         <td>'Mob attribute modification' plugins</td>
