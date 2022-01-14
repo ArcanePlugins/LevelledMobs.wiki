@@ -140,9 +140,8 @@ LM has listed all vanilla entities as of Minecraft 1.17 within the CD file. You 
 CD includes the Drop Table system, which allows you to construct groups of materials or custom commands which can be attached to any EntityType as a single line item utilizing `usedroptable: tableName`, helping to reduce any instances of duplicate drops covering multiple entities. This can also be used to craft 'tiered' drops.
 
 ```yml
-EntityType:
-  - MATERIAL:
-      usedroptable: tableName
+PUT_ENTITY_TYPE_HERE:
+  usedroptable: 'putTableNameHere'
 ```
 
 When constructing drops with the Drop Table, you can replicate the same formatting used for any other drop, replacing the EntityType with the tableName.
