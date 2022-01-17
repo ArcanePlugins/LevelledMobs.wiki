@@ -27,21 +27,21 @@ We will not support or guarantee stability for any server owners who choose to r
       <td>🟢</td>
       <td>🟢</td>
       <td>17</td>
-      <td>Long term support available.</td>
+      <td>Long term support guaranteed.</td>
     </tr>
     <tr>
       <td>1.17</td>
       <td>🟢</td>
       <td>🟢</td>
       <td>16</td>
-      <td>Long term support available.</td>
+      <td>Long term support is likely.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>11</td>
-        <td>Will be unsupported in LevelledMobs 4 (but still compatible). Please update your server to the latest version.</td>
+        <td>Will be unsupported and completely incompatible with LevelledMobs 4. Please update your server to the latest version.</td>
     </tr>
     <tr>
         <td>1.14 - 1.15</td>
