@@ -20,6 +20,7 @@ To update the plugin, simply delete the older version's file and follow the inst
 
 1. [Download LevelledMobs](https://www.spigotmc.org/resources/levelledmobs.74304/).
 2. [Download ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) if you wish to have special name tags appear above levelled mobs' heads.
+  * Make sure you check the top of their page, it should say where to download ProtocolLib for your server version. If you're running 1.18, it might say you need to download their latest dev build. Check the top of the ProtocolLib page to make sure.
 3. Move the downloaded file(s) into your server's `/plugins/` directory.
 4. Stop your server if it is already running. Afterwards, start it back up to let LevelledMobs generate its configuration files.
 5. Go to your server's `/plugins/LevelledMobs/` folder and edit the configuration files to your liking.
