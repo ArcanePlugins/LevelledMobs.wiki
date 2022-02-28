@@ -15,7 +15,7 @@ Here are some questions which we are frequently asked - and of course, our answe
 * [Is LevelledMobs compatible with (resource)?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#is-levelledmobs-compatible-with-resource)
 * [How are attribute values calculated?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-are-attribute-values-calculated)
 * [Will LM make my server lag?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#will-lm-make-my-server-lag)
-* [How do I use Player Levelling?](#)
+* [How do I use Player Levelling?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-do-i-use-player-levelling)
 
 ***
 
