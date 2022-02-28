@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.3.0 b572
+This page was last updated for LevelledMobs 3.3.3 b604
 ```
 
 ***
@@ -15,6 +15,7 @@ Here are some questions which we are frequently asked - and of course, our answe
 * [Is LevelledMobs compatible with (resource)?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#is-levelledmobs-compatible-with-resource)
 * [How are attribute values calculated?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#how-are-attribute-values-calculated)
 * [Will LM make my server lag?](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#will-lm-make-my-server-lag)
+* [How do I use Player Levelling?](#)
 
 ***
 
@@ -88,6 +89,57 @@ The formula for each attribute value is `newValue = defaultValue + ((defaultValu
 
 ## Will LM make my server lag?
 No. Only few performance issues have ever been confirmed in LevelledMobs and we address these promptly.
+
+> [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
+
+## How do I use Player Levelling?
+Player Levelling is an add-on system, which modifies the level of an entity based on a variable provided by the nearest player. It requires an actual levelling strategy to be enabled alongside this to function properly (for example, Weighted Random or Spawn-Distance Levelling plus Player Levelling). The default `variable:` used for Player Levelling is the Minecraft level of the player, though any placeholder through PlaceholderAPI (PAPI) can be used (for example, AureliumSkills, MCMMO, etc.).
+
+Below is the default preset used for Player Levelling, located in `rules.yml`.
+
+```yaml
+  player_Levelling:
+#   This Strategy Preset controls the player-stat based levelling system.
+    name: 'LVLling Strategy - Player Based NORMAL DIFFIULTY'
+    strategies:
+      player-levelling:
+        match-level: true
+        use-player-max-level: false
+        decrease-level: true
+        player-level-scale: 1.0
+        level-cap: 30
+        tiers:
+          1-15: 1-10
+          16-30: 11-20
+          31-45: 21-25
+        variable: '%level%'
+```
+
+If you are going to use any other `variable:`, you will want to set `match-level:` and `use-player-max-level:` to `false`, as they will override the `variable:` settings. Refer to the [wiki for Player Levelling](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#player-levelling) regarding the various settings and their descriptions.
+
+When you change the variable, you will need to understand what range of possible values that variable can produce. Your variable might only provide numbers as high as 50-100, or as high as 100,000 or more. If you're unsure of the value, you can use `/papi parse me <placeholder>`, replacing `<placeholder>` with the variable of your choosing. Once you understand the range of your `variable:`, then you can adjust the possible `tiers:`, which determine the potential levels that an entity will be adjusted to when near a player, based on the possible values of the `variable:`. The values on the left side of `tiers:` represent the potential values of the `variable:`, while the values on the right side of `tiers:` represent the potential level that LevelledMobs will adjust the entity to.
+
+By default, LevelledMobs includes this preset within your `rules.yml` file in a disabled state. To enable this feature, you can locate the below section and enable the `- player_Levelling` preset by removing the `#` before the line (uncommenting it). 
+
+```yaml
+default-rule:
+  use-preset:
+    - allowed_worlds
+    - nametag_using_numbers
+#    - nametag_using_indicator
+#    - hard_difficulty
+    - normal_difficulty
+#    - easy_difficulty
+#    - apply_LevellingVariance
+#    - weighted_random_hard
+    - weighted_random_normal
+#    - weighted_random_easy
+#    - spawn_Levelling
+#    - blended_Levelling
+#    - ycoord_Levelling
+#    - random_Levelling
+    - player_Levelling
+```
 
 > [Back to Top](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions#navigation)
 
