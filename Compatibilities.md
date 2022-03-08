@@ -34,28 +34,28 @@ We will not support or guarantee stability for any server owners who choose to r
       <td>🟢</td>
       <td>🟢</td>
       <td>16</td>
-      <td>Long term support is likely.</td>
+      <td>Long term support guaranteed.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>11</td>
-        <td>Will be unsupported and completely incompatible with LevelledMobs 4. Please update your server to the latest version.</td>
+        <td>You should update to 1.18. Fully compatible with LevelledMobs 3. Will be unsupported (but still compatible) in LevelledMobs 4.</td>
     </tr>
     <tr>
-        <td>1.14 - 1.15</td>
+        <td>1.14 and 1.15</td>
         <td>🟠</td>
         <td>🔴</td>
         <td>11</td>
-        <td>LevelledMobs can run on these versions, so long you replace the hex color codes in the nametags. Do not expect support. Please update your server to the latest version.</td>
+        <td>You should update to 1.18. LevelledMobs can run on these versions, so long you replace the hex color codes in the name-tags. Do not expect support.</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>11</td>
-        <td>These versions don't have specific features in Minecraft that LevelledMobs uses to function. Please update your server, these versions are very old.</td>
+        <td>You should update to 1.18. Impossible to run LM on these versions as they lack Minecraft technologies such as the PersistentDataContainer which LevelledMobs depends on.</td>
     </tr>
   </table>
 
