@@ -87,56 +87,65 @@ We support users running mainstream server software, as indicated below.
         <td>Purpur</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>No comment.</td>
+        <td>N/A</td>
     </tr>
     <tr>
         <td>Tuinity</td>
         <td>🟢</td>
-        <td>🟢</td>
-        <td>Tuinity is being <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>.</td>
+        <td>🔴</td>
+        <td>Tuinity has been <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>. Thus, we no longer support Tuinity servers.</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's far better.</td>
+        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's <b><i>far</i></b> better software.</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
         <td>🟡</td>
         <td>🟢</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software. We may drop CraftBukkit compatibility in the future.</td>
+        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software. We may drop CraftBukkit compatibility in the future if it ever poses problems.</td>
     </tr>
     <tr>
-        <td>'Forge and Bukkit' merging software</td>
+        <td>'Forge with Bukkit' merging software</td>
         <td>❓</td>
         <td>🔴</td>
-        <td>Most 'Forge x Bukkit' implementations cause issues for many plugins. We will not support these configurations.</td>
+        <td>Most 'Forge with Bukkit' implementations (Cauldron, Mohist, etc) cause issues for many plugins. We will not support these configurations because they are so unstable.</td>
     </tr>
     <tr>
         <td>Other Bukkit-based software</td>
         <td>❓</td>
         <td>🟡</td>
-        <td>We will answer questions although unusual bug reports may be discarded. LM works on most Bukkit servers. We will support software that is popular.</td>
+        <td>We will answer questions although unusual bug reports may be discarded. LM works on almost all Bukkit servers. We will support software that is popular.</td>
     </tr>
     <tr>
         <td colspan="4">Non-Bukkit-based server software</td>
     </tr>
     <tr>
-        <td>Sponge, Minestom, Krypton and other non-bukkit-based software</td>
+        <td>Sponge, Minestom, KryptonMC and other non-bukkit-based software</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>LevelledMobs requires a Bukkit-based server to run - e.g. SpigotMC, CraftBukkit, Paper and so on.</td>
+        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC or SpigotMC.</td>
     </tr>
 </table>
 
 # Java versions
 
-* If you're with a hosting provider, ask them how to update.
-* If you're self-hosting, shut down any processes using Java (i.e., your servers), install Java 11 and restart your machine.
+* LevelledMobs 3 requires **at least** Java 11.
+  * We highly recommend you use the latest compatible version of Java - hopefully Java 17 works well for you.
+  * All 1.17+ servers have at least Java 16 installed, so 1.17+ servers don't need to worry about this at all.
+
+* LevelledMobs 4 will require **at least** Java 17.
+  * All 1.18+ servers have at least Java 17 installed, so 1.18+ servers don't need to worry about this at all.
+
+* Having trouble updating?
+  * If you're with a hosting provider, kindly ask them for assistance.
+  * If you're self-hosting, shut down any processes using Java (i.e., your servers), uninstall the old Java version, then install the new Java, and finally restart your machine. Run `java -version` to check that you are running the new version.
+    * If this doesn't work out, try to find answers on the internet. LevelledMobs support can't help you with Java installations.
 
 # LevelledMobs versions
-We will **only** support users running the **latest** version of LevelledMobs. By running an outdated version you are not only missing out on features but general enhancements and bug fixes. If you need help getting updated or are facing any issues please contact our team.
+We will **only** support users running the **latest** version of LevelledMobs. By running an outdated version you are not only missing out on features but also various enhancements and bug fixes. If you need help getting updated or are facing any issues please contact our team, we are happy to help you get updated.
 
 # **Incompatible** plugins
 This does not mean that they are **fully** incompatible - please read the descriptions.
@@ -154,8 +163,8 @@ This does not mean that they are **fully** incompatible - please read the descri
     </tr>
     <tr>
         <td>mcMMO</td>
-        <td>🟡 Medium</td>
-        <td>mcMMO has a health bar function you'll need to disable, otherwise it will override LevelledMobs' nametag - since both plugins use packet-based nametags, mcMMO doesn't know that LevelledMobs has even put a nametag on the mob (and vice-versa).</td>
+        <td>🟢 Low</td>
+        <td>mcMMO has a health bar function you'll need to disable, it causes visual issues with LM's name-tags.</td>
     </tr>
     <tr>
         <td>'Mob attribute modification' plugins</td>
@@ -163,9 +172,9 @@ This does not mean that they are **fully** incompatible - please read the descri
         <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer).</td>
     </tr>
     <tr>
-        <td>'Mob Stacker' plugins</td>
+        <td>'(Mob) Stacker' plugins</td>
         <td>🟠 High</td>
-        <td>Lots of them cause issues with our drop multiplication and also with our nametag system. In our opinion, these plugins are quite useless anyways. Either disable their conflicting systems or our conflicting systems. Mob stacker plugins tend to cause lots of issues...</td>
+        <td>Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b> in your stacker plugin as these can break LM's name-tags and custom drop system. RoseStacker is recommended if you need stacking because it is performant and very configurable.</td>
     </tr>
     <tr>
         <td>PerWorldPlugins</td>
