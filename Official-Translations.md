@@ -26,7 +26,7 @@ In the meantime, the files will be available here for download!
 * `messages.yml`
   * [3.4.1 b625]-[8] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-GER.yml)
 * `EntityType` List / Liste Der Entitäten
-  * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml)
+  * [1.18.2] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml) | [Herunterladen](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-GER.yml)
 
 *** 
 
@@ -40,7 +40,7 @@ In the meantime, the files will be available here for download!
 * `messages.yml`
   * [3.4.1 b625]-[8] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-FRE.yml)
 * `EntityType` List / Liste Des Entités
-  * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml)
+  * [1.18.2] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml) | [Télécharger](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-FRE.yml)
 
 *** 
 
@@ -54,6 +54,6 @@ In the meantime, the files will be available here for download!
 * `messages.yml`
   * [3.4.1 b625]-[8] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/messages-SPA.yml)
 * `EntityType` List / Lista De Entidades
-  * [1.17.1] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml)
+  * [1.18.2] [Download](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml) | [Descargar](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/entitytype-SPA.yml)
 
 *** 
