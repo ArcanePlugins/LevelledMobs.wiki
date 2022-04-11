@@ -6,7 +6,8 @@ This page was last updated for LevelledMobs 3.4.1 b625
 
 # Conditions:
 
-These represent the many various checks available against an entity before any **Strategies** or **Apply-Settings** are applied. **NOTICE** Your default `rules.yml` file may not include every potential `condition`, `strategy`, or `apply-settings`, so check the wiki regularly for any new updates!
+These represent the many various checks available against an entity before any **Strategies** or **Apply-Settings** are applied.
+**NOTICE**: Your default `rules.yml` file may not include every potential `condition`, `strategy`, or `apply-settings`, so check the wiki regularly for any new updates!
 
 You can refer to the 'last updated' message above to know when this page was last altered. 
 
