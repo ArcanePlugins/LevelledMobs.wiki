@@ -1,6 +1,3 @@
-# LevelledMobs x EcoSkills
-
-
 LevelledMobs allows you to level mobs based upon nearby players' statistics.
 These statistics are gathered by using any PlaceholderAPI placeholder of your choice.
 
