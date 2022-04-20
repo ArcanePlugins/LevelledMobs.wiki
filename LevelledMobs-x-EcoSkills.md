@@ -77,7 +77,7 @@ default-rule:
 #    - extreme_challenge
 #    - apply_LevellingVariance
 #    - weighted_random_basic
-#    - weighted_random_average
+    - weighted_random_average
 #    - weighted_random_advanced
 #    - weighted_random_extreme
 #    - spawn_Levelling
