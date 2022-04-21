@@ -24,6 +24,8 @@
 *   [🎌 Official Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
 *   [🎌 Unofficial Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Unofficial-Translations)
 
+# 👀 [How-to Videos](https://github.com/lokka30/LevelledMobs/wiki/How-to-Videos)
+
 # 🧩 Integrations
 
 *   [🔖 Placeholders](https://github.com/lokka30/LevelledMobs/wiki/Placeholders)
