@@ -14,7 +14,7 @@ Below are examples of different custom rules which you can apply to your own fil
 > ```yaml
 >   - enabled: false
 >     name: 'CR - Ender Dragon Fight'
->     use-preset: normal_difficulty
+>     use-preset: average_challenge
 >     conditions:
 >       worlds:
 >         allowed-list: ['world_the_end']
@@ -28,7 +28,7 @@ Below are examples of different custom rules which you can apply to your own fil
 >             max-health: 3.0
 >             attack-damage: 1.0
 > ```
-> Once enabled, utilizing the preset `normal_diffculty`, limiting the rule to both the `world_the_end` and the `ENDER_DRAGON` itself. This tells the Ender Dragon to use a `minLevel: 25`, which when using the `normal_difficulty`, is considered the `maxLevel:` as well. Then we apply custom multipliers specifically for the `ENDER_DRAGON`, adjusting it's `max-health:` and `attack-damage:`, while still utilizing the default multipliers set in the `normal_difficulty` preset, along with any potential tiered coloring required.
+> Once enabled, utilizing the preset `average_challenge`, limiting the rule to both the `world_the_end` and the `ENDER_DRAGON` itself. This tells the Ender Dragon to use a `minLevel: 25`, which when using the `average_challenge`, is considered the `maxLevel:` as well. Then we apply custom multipliers specifically for the `ENDER_DRAGON`, adjusting it's `max-health:` and `attack-damage:`, while still utilizing the default multipliers set in the `average_challenge` preset, along with any potential tiered coloring required.
 
 ***
 
@@ -43,7 +43,7 @@ Below are examples of different custom rules which you can apply to your own fil
 >         max: 10
 >       nametag: '%health-indicator%'
 > ```
-> Once enabled, this will alter the `nametag:` of an entity to display only the `health-indicator:` style. This custom rule uses the presets to specify both the `allowed_worlds` and collect the coloring and indicator details from `nametag_using_indicator`. This rule will work with any difficulty setting, however it does assume that you are using the `normal_difficulty` when setting the `scale:`. Using LM's default difficulty settings, it would be recommended to use a `scale: 1` for `easy_difficulty` and `scale: 4` for `hard_difficulty`.
+> Once enabled, this will alter the `nametag:` of an entity to display only the `health-indicator:` style. This custom rule uses the presets to specify both the `allowed_worlds` and collect the coloring and indicator details from `nametag_using_indicator`. This rule will work with any difficulty setting, however it does assume that you are using the `average_challenge` when setting the `scale:`. Using LM's default difficulty settings, it would be recommended to use a `scale: 1` for `basic_challenge` and `scale: 4` for `advanced_challenge`.
 
 ***
 
@@ -95,7 +95,7 @@ Below are examples of different custom rules which you can apply to your own fil
 >           ZOMBIE: ['Hunting %displayname%']
 >         BABY_ZOMBIE: ['Baby Undead']
 > ```
-> Once enabled, this custom rules uses a special feature of the `entity-name-override:` which allows you to specify the level range which a custom name would apply. This scale presumes you are using the `normal_difficulty` preset, but all can be adjusted! You can also add conditions, such as biome limitations, which would allow you to further customize!
+> Once enabled, this custom rules uses a special feature of the `entity-name-override:` which allows you to specify the level range which a custom name would apply. This scale presumes you are using the `average_challenge` preset, but all can be adjusted! You can also add conditions, such as biome limitations, which would allow you to further customize!
 
 *** 
 
