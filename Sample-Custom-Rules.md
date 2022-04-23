@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b528
+This page was last updated for LevelledMobs 3.4.1 b625
 ```
 
 ***
@@ -44,6 +44,22 @@ Below are examples of different custom rules which you can apply to your own fil
 >       nametag: '%health-indicator%'
 > ```
 > Once enabled, this will alter the `nametag:` of an entity to display only the `health-indicator:` style. This custom rule uses the presets to specify both the `allowed_worlds` and collect the coloring and indicator details from `nametag_using_indicator`. This rule will work with any difficulty setting, however it does assume that you are using the `normal_difficulty` when setting the `scale:`. Using LM's default difficulty settings, it would be recommended to use a `scale: 1` for `easy_difficulty` and `scale: 4` for `hard_difficulty`.
+
+***
+
+> ### Night Time Difficulty Increase
+> ```yml
+>   - enabled: false
+>     name: 'CR - Difficulty Increase at Night'
+>     use-preset: allowed_worlds, advanced_challenge
+>     conditions:
+>       apply-above-y: 62
+>       world-time-tick: ['13000-24000']
+>     apply-settings:
+>       minLevel: 25
+>       
+> ```
+> Once enabled, this will increase the difficulty of the entities spawned at night, from the onset of night to the cusp of dawn. This also only applies to the entities above `y=62` so that those entities might die when the sun comes up. This also restricts those entities to a level between `25-50`, based on the default settings for the `advanced_challenge` preset.
 
 ***
 
