@@ -1,60 +1,79 @@
 ```
-This page was last updated for LevelledMobs 3.1.7 b508
+This page was last updated for LevelledMobs 3.4.1 b625
 ```
 
 ***
 
-Welcome to LevelledMobs! Here's how to install & update the plugin.
+# ⚠️ Read before you install LevelledMobs ⚠️ 
+
+**Make sure your server is [compatible](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).** We have explained compatibility for Minecraft versions, Java versions, server software, plugins, and so on - read the [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities) Wiki page, *before* you install LevelledMobs.
+
+<details>
+<summary>Summary for lazy server owners. 😛</summary>
+
+> Make sure you have...
+>
+> - `Minecraft 1.16` or newer
+> - `Java 11` or newer
+> - [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) installed
+
+</details>
 
 ***
 
-# ⚠️ Make sure your server is compatible! ⚠️ 
-In the [Compatibilities](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities) Wiki page, we outline which Minecraft versions are able to run LevelledMobs, and what minimum Java version you must use. **Please read this page before trying to install LevelledMobs to ensure your server is compatible!**
+# 📖 Installation Instructions
+
+Here's how to install LevelledMobs! 😁
+
+These instructions are akin to most other plugins - remember to download any dependencies.
+
+- Download [`LevelledMobs`](https://www.spigotmc.org/resources/levelledmobs.74304/).
+- Download [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/).
+- Copy the downloaded file(s) into your server's `plugins/` directory.
+- If your server is running, shut it down using the `/stop` command.
+- Start your server. This allows LevelledMobs to generate its default configuration files.
+  - Feel free to edit these configuration files in the `plugins/LevelledMobs/` directory to your liking.
+  - If you make any edits, save the file(s) and run `/lm reload` (or restart your server) to apply the changes.
+- All done! We hope you enjoy LevelledMobs! :)
 
 ***
 
-# Installation Instructions
-Once you've sorted out the plugin's requirements of your server and what dependencies you may want to install alongside it, here is how to install LevelledMobs!
+# 🧩 Optional Dependencies
 
-To update the plugin, simply delete the older version's file and follow the installation steps below. If you're downloading for the first time, follow the installation steps below.
-
-1. [Download LevelledMobs](https://www.spigotmc.org/resources/levelledmobs.74304/).
-2. [Download ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) if you wish to have special name tags appear above levelled mobs' heads.
-  * Make sure you check the top of their page, it should say where to download ProtocolLib for your server version. If you're running 1.18, it might say you need to download their latest dev build. Check the top of the ProtocolLib page to make sure.
-3. Move the downloaded file(s) into your server's `/plugins/` directory.
-4. Stop your server if it is already running. Afterwards, start it back up to let LevelledMobs generate its configuration files.
-5. Go to your server's `/plugins/LevelledMobs/` folder and edit the configuration files to your liking.
-6. Save your edits and run `/lm reload` to apply your changes to the configuration files.
-7. Done, we hope you enjoy LevelledMobs! :)
-
-***
-
-# Optional Dependencies
 The following plugins can be installed at your choice to improve LevelledMobs' functionality. Ensure you get the correct plugin version for your Minecraft version, as the latest versions of some of these plugins don't work with older versions.
 
-* [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) allows LM to display custom nametags above the levelled mobs' heads. Most server owners would want this. **Highly recommended.**
-* [WorldGuard](https://dev.bukkit.org/projects/worldguard/) allows you to restrict if levelled mobs can spawn in defined regions of your worlds, and optionally what min/max level they are allowed to have there. Perfect for creating dungeons or special zones in your worlds!
-* [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) will allow you to use LM placeholders in other PAPI-enabled plugins and will also allow you to use PAPI-enabled plugins in LevelledMobs 3.1+'s player-levelling system.
-* [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) will allow you to specify NBT data in the custom drops system.
+- [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) gives LevelledMobs access to some code which is required to be able to display the custom labels above levelled mobs' heads. **Highly recommended** - 99% of server owners will want to have this installed.
+- [WorldGuard](https://dev.bukkit.org/projects/worldguard/) allows you to restrict if levelled mobs can spawn in defined regions of your worlds, and optionally what min/max level they are allowed to have there. Perfect for creating dungeons or special zones in your worlds!
+- [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) will allow you to use LM placeholders in other PAPI-enabled plugins and will also allow you to use PAPI-enabled plugins in LevelledMobs 3.1+'s player-levelling system.
+- [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) will allow you to specify NBT data in the custom drops system.
 
 ***
 
-# Updating LevelledMobs
+# ⬆️ Updating LevelledMobs
 
-## How do I check for updates?
-We recommend checking your Spigot alerts every week (less is better, a little over a week is fine), as LevelledMobs receives updates around every one to three weeks.
+## 🔎 How do I check for updates?
 
-Ensure that once you have downloaded LevelledMobs, you are 'watching' the resource (should be below the download button). This means you will receive alerts every time an update is released.
+LevelledMobs usually updates around a week or two after the previous update. However, as LevelledMobs 3 has become a mature plugin, updates may take a month simply as there is no need to release any sooner.
 
-## I see an update was released!
-*Prior* to hitting the **Download** button on the update, please read the 'important notes' part of the changelog, if it is specified. Small updates are unlikely to include this. We also recommend you read the rest of the changelog so you are aware of what we have adjusted, although this is not required.
+We recommend checking the Spigot page at least once a week for any updates and announcements, unless you have a Spigot account which is 'watching' the resource (it's a link below the download button; it is enabled automatically when you download any plugin).
 
-## I have downloaded an update - how do I install it?
-1. [Download](https://www.spigotmc.org/resources/levelledmobs.74304/) the latest stable version of the plugin from the SpigotMC resource page.
-2. Stop your server if it is already running. If your server is not running, proceed to Step 3.
-3. Remove the old version of the LevelledMobs plugin (the `.jar` file, **NOT the LevelledMobs folder**), which is in your `/plugins/` folder.
-4. Move the new version of the plugin into your server's `/plugins/` directory.
-5. Start the server back up when you are ready. LevelledMobs will automatically update any of your old config files if the new version has changed them.
-6. If any new settings were stated in the update notes, you can edit them in the configuration files in the `/plugins/LevelledMobs/` folder.
-  * If you make any edits, you should *save* the files, and then run `/lm reload` to make LevelledMobs apply the new changes (or re-start your server).
-7. You're all updated! :smile:
+If you do not update LevelledMobs, then as with all software, you will miss out on new features, improvements and bug fixes. If you have any concerns about updating, please contact our support staff and we will listen to your concerns and advise you accordingly.
+
+## 📖 How do I update LevelledMobs?
+
+> ### Notice: *Before* you update!
+> **Read most of the changelog.** Non-patch updates will almost certainly have important information that you need to understand prior to downloading and installing the updated version. 
+
+> ### Notice: Automatic config migration
+> Unless clearly clarified in the changelog of a particular version, LevelledMobs will automatically make any edits to your configuration to ensure it works with the updated version. Regardless, we rarely make changes to the configuration.
+
+Updating LevelledMobs is identical to updating any other plugin on the platform. Remove the old version, pop in the new, restart. 😉
+
+- Download the latest version of [`LevelledMobs`](https://www.spigotmc.org/resources/levelledmobs.74304/).
+- If your server is running, shut it down using the `/stop` command.
+- Delete the existing `.jar` file for LevelledMobs in your server's `plugins/` directory.
+  - This file is named in a similar format to `LevelledMobs-3.4.1_b625.jar`, **ending with `.jar`**.
+  - Do not delete the `plugins/LevelledMobs/` directory, unless you want to reset your configuration entirely.
+- Copy the downloaded file(s) into your server's `plugins/` directory.
+- Start your server.
+- You have now updated LevelledMobs! :)
