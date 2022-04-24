@@ -57,7 +57,7 @@ LevelledMobs usually updates around a week or two after the previous update. How
 
 We recommend checking the Spigot page at least once a week for any updates and announcements, unless you have a Spigot account which is 'watching' the resource (it's a link below the download button; it is enabled automatically when you download any plugin).
 
-If you do not update LevelledMobs, then as with all software, you will miss out on new features, improvements and bug fixes. If you have any concerns about updating, please contact our support staff and we will listen to your concerns and advise you accordingly.
+If you do not update LevelledMobs, then as with all software, you will miss out on new features, improvements and bug fixes. In addition, no support is provided to users who choose to use an outdated version. If you have any concerns about updating, please contact our support staff and we will listen to your concerns and advise you accordingly.
 
 ## 📖 How do I update LevelledMobs?
 
