@@ -141,7 +141,7 @@ CD includes the Drop Table system, which allows you to construct groups of mater
 
 ```yml
 PUT_ENTITY_TYPE_HERE:
-  usedroptable: 'putTableNameHere'
+  - usedroptable: 'putTableNameHere'
 ```
 
 When constructing drops with the Drop Table, you can replicate the same formatting used for any other drop, replacing the EntityType with the tableName.
