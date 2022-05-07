@@ -381,7 +381,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`use-custom-item-drops-for-mobs:`|When set to `true`, this will enable the LM CustomDrops system.<br />When set to `false`, LM will ignore the CustomDrops entirely.
 |`entity-name-override:`  `LVL-LVL:`|This config option has multiple methods to implement it. You can use the single line item method, such as `SKELETON: 'Jack'`; multiple randomly selected options, such as `SKELETON: ['Jack', 'Sally', 'Sandy Claws']`; or checking levels of the entity prior to application, as demonstrated in the code above (if specified level, then use specific custom name).<br />You can also make use of the tag `%displayname%`, which will insert the entity's name into the newly applied name. This would be useful when applying one rule to multiple EntityTypes.
 |`nbt-data:`|This config option requires the soft-dependency [**NBT-API**](https://www.spigotmc.org/resources/nbt-api.7939/) to function. This allows you to apply NBT tags to entities which have spawned. This *adds* the NBT tag to whatever list of NBT tags the mob already has (nothing is reset/overriden).<br />A useful toolset for crafting even more unique styles of entities.
-|`use-droptable-id:`|This config option requires the LM CustomDrops system to be enabled.<br />It allows you to select a singular drop table from the CD to apply to entities selected through LM's Rules system, allowing for highly dynamic drop conditions.
+|`use-droptable-id:`|This config option requires the LM CustomDrops system to be enabled.<br />It allows you to select a singular drop table from the CD to apply to entities selected through LM's Rules system, allowing for highly dynamic drop conditions. Can reference multiple drop table ids.
 
 
 ***
