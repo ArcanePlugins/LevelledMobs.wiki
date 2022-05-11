@@ -326,6 +326,9 @@ apply-settings:
     max-adjacent-chunks: 3
     chunk-max-cooldown-seconds: 300
     disable-vanilla-drops-on-chunk-max: false
+
+    spawner-particles: 'SOUL'
+    spawner-particles-count: 10
 ```
 
 > ### Here is the formula used when calculating the Default Multipliers.<br />
@@ -391,5 +394,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`max-adjacent-chunks:`|The number of chunks adjacent to the chunk that an entity died in will be considered for meeting the `maximum-death-in-chunk-threshold` criteria.
 |`chunk-max-cooldown-seconds:`|When a chunk kill max is reached, a timer is activated based on this setting until drops are enabled again
 |`disable-vanilla-drops-on-chunk-max:`|When the chunk kill threshold is reached, this setting will determine if vanilla drops are disabled or not.
+|`spawner-particles`|This applies only to LM spawners, it is the particle effect used when a mob is spawned. Can be any value from: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+|`spawner-particles-count`|How many particles will be spawned when a mob spawns from a LM spawner.
 
 ***
