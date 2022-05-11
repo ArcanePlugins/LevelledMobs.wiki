@@ -21,23 +21,16 @@ These config options will apply to all drops constructed within CustomDrops _unl
 ```yml
 defaults:
   chance: 0.2
+  use-chunk-kill-max: true
   amount: 1
   minLevel: -1
   maxLevel: -1
+  custommodeldata: -1
   min-player-level: -1
   max-player-level: -1
-  player-level-variable: ''
-  custommodeldata: -1
   nomultiplier: false
   nospawner: false
   equipped: 1.0
-  only-drop-if-equipped: false
-  name: ''
-  lore:
-    - ''
-    - ''
-  enchantments:
-    ENCHANTMENT: X
   override: false
   maxdropgroup: 1
   priority: 0
@@ -46,6 +39,14 @@ defaults:
   groupid: ''
   overall_chance: 0.0
   nbt-data: ''
+  only-drop-if-equipped: false
+  player-level-variable: ''
+  name: ''
+  lore:
+    - ''
+    - ''
+  enchantments:
+    ENCHANTMENT: X
   overall_permission: ['']
   permission: ['']
   cause-of-death: ['']
@@ -54,15 +55,13 @@ defaults:
 |Config Line Option|Description
 |:-:|:---
 |`chance:`|This represents the percent chance of an individual CD being dropped.
+|`use-chunk-kill-max:`|If the chunk kill count system is enabled in rules.yml, then setting this to true will cause the custom drop to not drop once the threshold has been met, until the cooldown time expires.
 |`amount:`|This represents the number of individual CD being dropped. This may be ranged, such as `1-3`, where a value is randomly selected from between the two min/max values.
 |`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required of the entity before an individual CD will drop.<br />Replace with `-1` to disable the particular level check.
-|`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
-|`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
 |`custommodeldata:`|This is an advanced config option; This represents a custom model to apply to the material CD.
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
 |`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
-|`only-drop-if-equipped:`|This represents a check, if an Entity has `equipped:` the item successfully, whether the `chance:` to drop will apply. If set to `true`, then only if the item was successfully equipped will the `chance:` be attempted in the drop. If set to `false`, then the item will attempt to drop regardless of it's equipped status.
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`lore:`|This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`enchantments:`  `ENCHANTMENT:`  `X`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.
@@ -73,8 +72,12 @@ defaults:
 |`overall_chance:`|This represents a percent chance of any of the EntityType's CD being processed at all. This only needs to be placed once for an EntityType, and if the chance fails, none of the CD for that EntityType will process.
 |`nbt-data:`|This allows you to specify any NBT data to apply to a material drop.<br />**NOTE:** This requires the soft-dependency **[NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/)**
 |`item_flags:`|This allows you to specify the various `ITEM_FLAGS` that Minecraft provides to apply to materials.<br />`HIDE_ATTRIBUTES` - Will hide attributes, like damage.<br />`HIDE_DESTROYS` - Will hide what the Item can destroy.<br />`HIDE_DYES` - Will hide the dye color applied to Item.<br />`HIDE_ENCHANTS` - Will hide enchantments on Item.<br />`HIDE_PLACED_ON` - Will hide where the Item can be placed.<br />`HIDE_POTION_EFFECTS` - Will hide potion effects placed on the Item.<br />`HIDE_UNBREAKABLE` - Will hide unbreakable status of Item.
+|`only-drop-if-equipped:`|This represents a check, if an Entity has `equipped:` the item successfully, whether the `chance:` to drop will apply. If set to `true`, then only if the item was successfully equipped will the `chance:` be attempted in the drop. If set to `false`, then the item will attempt to drop regardless of it's equipped status.
 |`overall_permission:` `permission:`|A `MODALLIST` config option; this represents a check against the nearest player to the entity, OR the player who killed an entity, depending on it's implementation. All permissions as registered as `levelledmobs.permission.<node>`, where `<node>` represents the value of this config. For example, if your permission was `levelledmobs.permission.vip`, you would configure it as such: `permission: ['vip']`. Using `overall_permission:` will apply to all items within the set, while `permission:` applies to each singular item.
-|`cause-of-death:`|A `MODALLIST` config option; this represents a check against how the entity was killed. This only takes into account the final blow, and will ignore `player-caused: true`, since the cause of death will not typically involve player interaction ('fire' dealing the damage, versus the player). 
+|`cause-of-death:`|A `MODALLIST` config option; this represents a check against how the entity was killed. This only takes into account the final blow, and will ignore `player-caused: true`, since the cause of death will not typically involve player interaction ('fire' dealing the damage, versus the player).
+|`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
+|`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
+
 
 
 
