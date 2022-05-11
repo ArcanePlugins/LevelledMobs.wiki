@@ -321,6 +321,11 @@ apply-settings:
       21-25: '&#B447FF' #Purple
       LVL-LVL: 'color'
       default: '&#FFFFFF' #White
+
+    maximum-death-in-chunk-threshold: 0
+    max-adjacent-chunks: 3
+    chunk-max-cooldown-seconds: 300
+    disable-vanilla-drops-on-chunk-max: false
 ```
 
 > ### Here is the formula used when calculating the Default Multipliers.<br />
@@ -382,6 +387,9 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`entity-name-override:`  `LVL-LVL:`|This config option has multiple methods to implement it. You can use the single line item method, such as `SKELETON: 'Jack'`; multiple randomly selected options, such as `SKELETON: ['Jack', 'Sally', 'Sandy Claws']`; or checking levels of the entity prior to application, as demonstrated in the code above (if specified level, then use specific custom name).<br />You can also make use of the tag `%displayname%`, which will insert the entity's name into the newly applied name. This would be useful when applying one rule to multiple EntityTypes.
 |`nbt-data:`|This config option requires the soft-dependency [**NBT-API**](https://www.spigotmc.org/resources/nbt-api.7939/) to function. This allows you to apply NBT tags to entities which have spawned. This *adds* the NBT tag to whatever list of NBT tags the mob already has (nothing is reset/overriden).<br />A useful toolset for crafting even more unique styles of entities.
 |`use-droptable-id:`|This config option requires the LM CustomDrops system to be enabled.<br />It allows you to select a singular drop table from the CD to apply to entities selected through LM's Rules system, allowing for highly dynamic drop conditions. Can reference multiple drop table ids.
-
+|`maximum-death-in-chunk-threshold:`|This controls the chunk kill count system. When a number greater than 0 is used then the system is enabled and any custom drops that are configured with `use-chunk-kill-max` will not drop once this threshold is met.
+|`max-adjacent-chunks:`|The number of chunks adjacent to the chunk that an entity died in will be considered for meeting the `maximum-death-in-chunk-threshold` criteria.
+|`chunk-max-cooldown-seconds:`|When a chunk kill max is reached, a timer is activated based on this setting until drops are enabled again
+|`disable-vanilla-drops-on-chunk-max:`|When the chunk kill threshold is reached, this setting will determine if vanilla drops are disabled or not.
 
 ***
