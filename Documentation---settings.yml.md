@@ -180,6 +180,8 @@ exceed-kill-in-chunk-message: true
 * `true` - When the chunk kill count system is enabled and reaches the threshold for max deaths a chunk, a message will be sent to the player that killed the mob.
 * `false` - No messages will be sent to any players for the chunk kill count system.
 
+<br /><br />
+
 # Player Levelling Strategy Settings
 
 ```yaml
