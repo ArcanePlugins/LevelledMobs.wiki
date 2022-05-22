@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs v3.3.2 b596
+This page was last updated for LevelledMobs v3.4.1 b625
 ```
 
 ***
@@ -34,28 +34,28 @@ We will not support or guarantee stability for any server owners who choose to r
       <td>🟢</td>
       <td>🟢</td>
       <td>16</td>
-      <td>Long term support guaranteed.</td>
+      <td>Update to the latest version.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>11</td>
-        <td>You should update to 1.18. Fully compatible with LevelledMobs 3. Will be unsupported (but still compatible) in LevelledMobs 4.</td>
+        <td>Update to the latest version.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
         <td>🟠</td>
         <td>🔴</td>
         <td>11</td>
-        <td>You should update to 1.18. LevelledMobs can run on these versions, so long you replace the hex color codes in the name-tags. Do not expect support.</td>
+        <td>Update to the latest version. LevelledMobs can run on these versions, so long you replace the hex color codes in the name-tags. Do not expect support.</td>
     </tr>
     <tr>
         <td>1.13 and older</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>11</td>
-        <td>You should update to 1.18. Impossible to run LM on these versions as they lack Minecraft technologies such as the PersistentDataContainer which LevelledMobs depends on.</td>
+        <td>Update your server. It is impossible to run LM on these versions as they lack some special Minecraft technologies, such as the NBT PersistentDataContainer, which LevelledMobs depends on.</td>
     </tr>
   </table>
 
@@ -69,7 +69,7 @@ We support users running mainstream server software, as indicated below.
         <th>Comment</th>
     </tr>
     <tr>
-        <td colspan="4">Bukkit-based server software</td>
+        <td colspan="4">Bukkit Server Software</td>
     </tr>
     <tr>
         <td>PaperMC</td>
@@ -104,20 +104,20 @@ We support users running mainstream server software, as indicated below.
     <tr>
         <td>CraftBukkit</td>
         <td>🟡</td>
-        <td>🟢</td>
-        <td>Hex color codes are unable to work on CraftBukkit servers, you will need to edit rules.yml to replace them. Switch to <a href="https://papermc.io/">PaperMC</a>, it's <b><i>far</i></b> better software. We may drop CraftBukkit compatibility in the future if it ever poses problems.</td>
+        <td>🔴</td>
+        <td>CraftBukkit servers are not supported because there is no reason to be running CraftBukkit. Switch to <a href="https://papermc.io/">PaperMC</a>. CraftBukkit compatibility is never guaranteed, it may break at any time. Like with <1.16 servers, you need to replace the hex color codes with standard color codes for the nametags to be formatted correctly.</td>
     </tr>
     <tr>
         <td>'Forge with Bukkit' merging software</td>
-        <td>❓</td>
+        <td>🟡</td>
         <td>🔴</td>
-        <td>Most 'Forge with Bukkit' implementations (Cauldron, Mohist, etc) cause issues for many plugins. We will not support these configurations because they are so unstable.</td>
+        <td>Most of these seem to work with LevelledMobs, though we will offer zero support for these servers. Bukkit was never intended to be used with mods, implementations which try to combine modding platforms with Bukkit are renown for being particularly unstable.</td>
     </tr>
     <tr>
         <td>Other Bukkit-based software</td>
-        <td>❓</td>
-        <td>🟡</td>
-        <td>We will answer questions although unusual bug reports may be discarded. LM works on almost all Bukkit servers. We will support software that is popular.</td>
+        <td>🟢</td>
+        <td>🔴</td>
+        <td>LM will certainly work unless the software has broken something. We only support popular server software - relatively obscure forks such as the ones sold on MC-Market will not be supported.</td>
     </tr>
     <tr>
         <td colspan="4">Non-Bukkit-based server software</td>
@@ -126,20 +126,20 @@ We support users running mainstream server software, as indicated below.
         <td>Sponge, Minestom, KryptonMC and other non-bukkit-based software</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC or SpigotMC.</td>
+        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC (recommended). There are no plans of porting it yet; we first want to address the to-do's of our Bukkit plugin.</td>
     </tr>
 </table>
 
 # Java versions
 
 * LevelledMobs 3 requires **at least** Java 11.
-  * We highly recommend you use the latest compatible version of Java - hopefully Java 17 works well for you.
-  * All 1.17+ servers have at least Java 16 installed, so 1.17+ servers don't need to worry about this at all.
+  * We highly recommend you use the latest compatible version of Java - hopefully Java 17, the latest long-term support version, works well for you.
+  * All 1.17+ servers have at least Java 16 installed, so **1.17+ servers don't need to worry about this at all**.
 
 * LevelledMobs 4 will require **at least** Java 17.
-  * All 1.18+ servers have at least Java 17 installed, so 1.18+ servers don't need to worry about this at all.
+  * All 1.18+ servers have at least Java 17 installed, so **1.18+ servers don't need to worry about this at all**.
 
-* Having trouble updating?
+* Having trouble updating Java?
   * If you're with a hosting provider, kindly ask them for assistance.
   * If you're self-hosting, shut down any processes using Java (i.e., your servers), uninstall the old Java version, then install the new Java, and finally restart your machine. Run `java -version` to check that you are running the new version.
     * If this doesn't work out, try to find answers on the internet. LevelledMobs support can't help you with Java installations.
@@ -167,9 +167,9 @@ This does not mean that they are **fully** incompatible - please read the descri
         <td>mcMMO has a health bar function you'll need to disable, it causes visual issues with LM's name-tags.</td>
     </tr>
     <tr>
-        <td>'Mob attribute modification' plugins</td>
+        <td>Plugins which adjust mob attributes (and don't have an internal/external compatibility layer)</td>
         <td>🟠 High</td>
-        <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer).</td>
+        <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer). We provide a compatibiity layer for MythicMobs, EliteMobs, and some of the other popular plugins (see below).</td>
     </tr>
     <tr>
         <td>'(Mob) Stacker' plugins</td>
@@ -179,7 +179,7 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>PerWorldPlugins</td>
         <td>🔴 Very High</td>
-        <td>PerWorldPlugins breaks a lot of things, both in LevelledMobs and many, many other plugins. LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PWP for LevelledMobs.</td>
+        <td>PerWorldPlugins breaks a lot of things, both in LevelledMobs and many, many other plugins. LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PWP for LevelledMobs. You can run PWP and LM together on a server, just do not use PWP to manage LevelledMobs at all.</td>
     </tr>
 </table>
 
@@ -197,6 +197,8 @@ LM integrates with several plugins which then allow you to stop LevelledMobs fro
 * Citizens
 * DangerousCaves 2
 * EcoBosses
+
+We usually forget to update this list, there may be a few missing plugins. Ask us if you're unsure!
 
 ## The following plugins support and integrate with LevelledMobs:
 * [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
