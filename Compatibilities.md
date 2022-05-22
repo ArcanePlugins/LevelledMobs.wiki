@@ -16,32 +16,32 @@ We will not support or guarantee stability for any server owners who choose to r
 
 <table width="100%">
     <tr>
-      <th>MC Version</th>
-      <th>Compatibility</th>
-      <th>Support</th>
-      <th>Minimum Java Ver</th>
-      <th>Comment</th>
+        <th>MC Version</th>
+        <th>Compatibility</th>
+        <th>Support</th>
+        <th>Minimum Java Ver</th>
+        <th>Comment</th>
     </tr>
     <tr>
-      <td>1.18</td>
-      <td>🟢</td>
-      <td>🟢</td>
-      <td>17</td>
-      <td>Long term support guaranteed.</td>
+        <td>1.18</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>17</td>
+        <td>This version should remain compatible for an extended period.</td>
     </tr>
     <tr>
-      <td>1.17</td>
-      <td>🟢</td>
-      <td>🟢</td>
-      <td>16</td>
-      <td>Update to the latest version.</td>
+        <td>1.17</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>16</td>
+        <td>This version *might* remain compatible for an extended period.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>11</td>
-        <td>Update to the latest version.</td>
+        <td>This version will be unsupported in later versions of LevelledMobs 4.</td>
     </tr>
     <tr>
         <td>1.14 and 1.15</td>
