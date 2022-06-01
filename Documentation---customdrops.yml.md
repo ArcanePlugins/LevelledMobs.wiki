@@ -50,6 +50,8 @@ defaults:
   overall_permission: ['']
   permission: ['']
   cause-of-death: ['']
+  run-on-spawn: false
+  run-on-death: true
 ```
 
 |Config Line Option|Description
@@ -77,7 +79,10 @@ defaults:
 |`cause-of-death:`|A `MODALLIST` config option; this represents a check against how the entity was killed. This only takes into account the final blow, and will ignore `player-caused: true`, since the cause of death will not typically involve player interaction ('fire' dealing the damage, versus the player).
 |`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
 |`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
-
+|`external-amount`|When used with LM_Items, this sets the amount internally to the specified plugin
+|`type`|When used with LM_Items, this sets the item type (currently only supported with MMOItems
+|`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
+|`run-on-death`|Applicable only to custom commands, determines if it will be executed when a mob dies
 
 
 
