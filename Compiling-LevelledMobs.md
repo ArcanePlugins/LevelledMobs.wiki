@@ -15,7 +15,7 @@ At the time of writing, this includes the following versions:
 
 ## Follow these steps to build any remapped version of spigot:
 1. Download buildtools.jar from https://hub.spigotmc.org/jenkins/job/BuildTools/
-2. Run the following command, substituting the version you want to build: `java -jar BuildTools.jar --rev 1.19.0 --remapped`
+2. Run the following command, substituting the version you want to build: `java -jar BuildTools.jar --rev 1.19 --remapped`
 3. Repeat for each desired version. Note that this puts it in your Maven .m2 directory, so it will now be recognized in your development environment
 <br>
 
