@@ -6,8 +6,8 @@ This page was last updated for LevelledMobs 3.6.0 b645
 
 We use **Maven**.
 
-Starting with LevelledMobs 3.6.0, NMS is now used. This means you'll have to build the remapped version of Minecraft
-being targetting in the srouce code.<br>
+Starting with LevelledMobs 3.6.0, NMS is now used. This means you'll have to build the remapped version of spigot
+being targetting in the source code.<br>
 At the time of writing, it is 1.19.
 <br>
 
