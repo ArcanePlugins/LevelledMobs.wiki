@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.4.1 b625
+This page was last updated for LevelledMobs 3.6.0 b645
 ```
 
 ***
@@ -15,7 +15,7 @@ This page was last updated for LevelledMobs 3.4.1 b625
 >
 > - `Minecraft 1.16` or newer
 > - `Java 11` or newer
-> - [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) installed
+> - Servers older than MC 1.18 require [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) to be installed as well
 
 </details>
 
@@ -28,7 +28,7 @@ Here's how to install LevelledMobs! 😁
 These instructions are akin to most other plugins - remember to download any dependencies.
 
 - Download [`LevelledMobs`](https://www.spigotmc.org/resources/levelledmobs.74304/).
-- Download [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/).
+- If your server is older than MC 1.18, then download [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/).
 - Copy the downloaded file(s) into your server's `plugins/` directory.
 - If your server is running, shut it down using the `/stop` command.
 - Start your server. This allows LevelledMobs to generate its default configuration files.
@@ -42,7 +42,7 @@ These instructions are akin to most other plugins - remember to download any dep
 
 The following plugins can be installed at your choice to improve LevelledMobs' functionality. Ensure you get the correct plugin version for your Minecraft version, as the latest versions of some of these plugins don't work with older versions.
 
-- [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) gives LevelledMobs access to some code which is required to be able to display the custom labels above levelled mobs' heads. **Highly recommended** - 99% of server owners will want to have this installed.
+- [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) gives LevelledMobs access to some code which is required to be able to display the custom labels above levelled mobs' heads. Highly recommended - 99% of server owners will want to have this installed. **MC 1.18+ servers do not need ProtocolLib as this feature has been inbuilt to LevelledMobs since v3.6.0.**
 - [WorldGuard](https://dev.bukkit.org/projects/worldguard/) allows you to restrict if levelled mobs can spawn in defined regions of your worlds, and optionally what min/max level they are allowed to have there. Perfect for creating dungeons or special zones in your worlds!
 - [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) will allow you to use LM placeholders in other PAPI-enabled plugins and will also allow you to use PAPI-enabled plugins in LevelledMobs 3.1+'s player-levelling system.
 - [NBT API](https://www.spigotmc.org/resources/nbt-api.7939/) will allow you to specify NBT data in the custom drops system.
