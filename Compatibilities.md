@@ -23,14 +23,14 @@ We will not support or guarantee stability for any server owners who choose to r
         <th>Comment</th>
     </tr>
     <tr>
-        <td>1.18</td>
+        <td>1.19</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
         <td>This version should remain compatible for an extended period.</td>
     </tr>
     <tr>
-        <td>1.19</td>
+        <td>1.18</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
