@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.6.0 b641
+This page was last updated for LevelledMobs 3.6.0 b645
 ```
 
 ***
@@ -35,8 +35,8 @@ conditions:
   stop-processing: true
   worlds:
   world-time-tick:
-  cooldown-time:
-  cooldown-times-to-activation:
+  cooldown-duration:
+  cooldown-limit:
 
   level-plugins:
     DANGEROUS_CAVES: false
@@ -72,8 +72,8 @@ conditions:
 |`scoreboard-tags:`| A `MODALLIST` config option; if a mob contains scoreboard tags, you can use this to include or exclude them.
 |`spawner-names:`| A `MODALLIST` config option; this represents a check against the name of the `LM Spawner` which created the entity.
 |`permission:`|A `MODALLIST` config option; this represents a check against the nearest player to the entity, OR the player who killed an entity, depending on it's implementation. All permissions as registered as `levelledmobs.permission.<node>`, where `<node>` represents the value of this config. For example, if your permission was `levelledmobs.permission.vip`, you would configure it as such: `permission: ['vip']`.
-|`cooldown-time:`| When configured and the rule is utilized, it rule will effectively be disabled until the cooldown time expires
-|`cooldown-times-to-activation:`| When a `cooldown-time` is configured, this is the number of times the rule must be executed before it becomes disabled
+|`cooldown-duration:`| When configured and the rule is utilized, it rule will effectively be disabled until the cooldown time expires
+|`cooldown-limit:`| When a `cooldown-duration` is configured, this is the number of times the rule must be executed before it becomes disabled
 
 *** 
 
