@@ -10,7 +10,7 @@ Starting with LevelledMobs 3.6.0, NMS is now used. This means you'll have to bui
 At the time of writing, this includes the following versions:
 - 1.18.1
 - 1.18.2
-- 1.19.0
+- 1.19
 <br>
 
 ## Follow these steps to build any remapped version of spigot:
