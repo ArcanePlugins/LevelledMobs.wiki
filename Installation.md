@@ -15,7 +15,7 @@ This page was last updated for LevelledMobs 3.6.0 b645
 >
 > - `Minecraft 1.16` or newer
 > - `Java 11` or newer
-> - Servers older than MC 1.18 require [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) to be installed as well
+> - Servers older than MC 1.18 require [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) to be installed as well.
 
 </details>
 
@@ -28,7 +28,7 @@ Here's how to install LevelledMobs! 😁
 These instructions are akin to most other plugins - remember to download any dependencies.
 
 - Download [`LevelledMobs`](https://www.spigotmc.org/resources/levelledmobs.74304/).
-- If your server is older than MC 1.18, then download [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/).
+- If your server is older than MC 1.18, then download [`ProtocolLib`](https://www.spigotmc.org/resources/protocollib.1997/) in addition to LevelledMobs.
 - Copy the downloaded file(s) into your server's `plugins/` directory.
 - If your server is running, shut it down using the `/stop` command.
 - Start your server. This allows LevelledMobs to generate its default configuration files.
