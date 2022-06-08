@@ -30,6 +30,13 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>This version should remain compatible for an extended period.</td>
     </tr>
     <tr>
+        <td>1.19</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td>17</td>
+        <td>This version should remain compatible for an extended period.</td>
+    </tr>
+    <tr>
         <td>1.17</td>
         <td>🟢</td>
         <td>🟢</td>
