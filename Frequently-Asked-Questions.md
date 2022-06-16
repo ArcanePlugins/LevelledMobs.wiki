@@ -219,14 +219,24 @@ See the `entity-name-override` section in `rules.yml`. This is at line `396` of 
 
 </details>
 
-## Does LevelledMobs make higher level mobs drop more/better items?
+## Does LevelledMobs make higher level mobs drop more/better items/XP?
 
 <details>
 <summary>See answer</summary>
 
-By default, LevelledMobs will multiply the drops on levelled mobs, where higher level mobs will drop more items. You can modify the drops using our Custom Drops system.
+By default, LevelledMobs will multiply the item and experience orb drops on levelled mobs, where higher level mobs will drop more of them. You can customise the drops using our Custom Drops system.
 
 </details>
+
+## Answers we would like to add here in the future:
+
+- "How can I make levelled mobs easier/harder?"
+- "How do I make certain worlds have levelled or non-levelled mobs?"
+- "How do I make certain entities levelled or not levelled?"
+- "How can I change the max level?"
+- "How do I allow mobs to drop items from other plugins such as ExecutableItems and EcoItems?"
+- "What formula is used to determine mob attributes and drop amounts?"
+
 
 ## Your question not listed?
 Please ask our staff on the
