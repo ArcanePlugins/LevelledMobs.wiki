@@ -9,7 +9,6 @@
 *   [👉 Commands](https://github.com/lokka30/LevelledMobs/wiki/Commands)
 *   [👩‍⚖️ Permissions](https://github.com/lokka30/LevelledMobs/wiki/Permissions)
 *   [🙋‍♂️ Frequently Asked Questions](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Asked-Questions)
-*   [💨 Frequently Reported Issues](https://github.com/lokka30/LevelledMobs/wiki/Frequently-Reported-Issues)
 
 # 📖 Configuration
 
@@ -42,4 +41,4 @@
 
 *   [💙 Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
 *   [🔗 Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
-*   [📊 bStats Metrics notice](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
+*   [📊 bStats Metrics](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
