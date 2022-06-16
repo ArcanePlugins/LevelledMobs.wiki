@@ -228,6 +228,17 @@ By default, LevelledMobs will multiply the item and experience orb drops on leve
 
 </details>
 
+## How does LevelledMobs work?
+
+<details>
+<summary>See answer</summary>
+
+Here is a short explanation for laymen:
+
+When mobs spawn on your server, LevelledMobs checks if they should be levelled. If they pass this inspection, then LevelledMobs will generate and assign a number to the mob (their 'level'). This level determines various qualities about the mob, such as the increase in strength and speed for higher level mobs. You can customise LevelledMobs to great extents, such as by adding your own custom drops for levelled mobs, and so much more!
+
+</details>
+
 ## Answers we would like to add here in the future:
 
 - "How can I make levelled mobs easier/harder?"
