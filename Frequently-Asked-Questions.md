@@ -13,7 +13,7 @@ Here are some questions which we are frequently asked - and of course, the answe
 <details>
 <summary>See answer</summary>
 
-> **Note:** This information does not pertain to LevelledMobs v3.5 or older. Update!
+> **Note:** This information does not pertain to LevelledMobs v3.5 or older. Keep your plugins and server software up-to-date!
 
 * MC 1.16 and 1.17 servers need [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) installed.
 * MC 1.18+ servers should display the labels natively - if this is not the case, contact support.
