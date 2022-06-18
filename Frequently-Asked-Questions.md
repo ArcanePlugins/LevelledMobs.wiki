@@ -249,13 +249,43 @@ Firstly, let's check which nametag type preset you are using.
 Open up `rules.yml` and scroll down to the `use-presets` section for your `default-rule`.
 As of writing, this is approximately line `348`.
 
+You should see a section that looks similar to this:
+```yaml
+default-rule:
+  use-preset:
+    - allowed_worlds
+    - nametag_using_numbers
+    #- nametag_using_indicator
+    ...
+    ...
+    ...
+```
+
 Now, the nametag preset you are using is either `nametag_using_numbers` or `nametag_using_indicator`,
 whichever one is ***not*** commented out. By default, this is `nametag_using_numbers`.
 
 Now that you know which nametag preset you're using, scroll up to the area where such preset is configured.
 As of writing, this is either line `310` (for `nametag_using_indicator`), or line `328` (for `nametag_using_numbers`).
 
-Simply edit the value of the `nametag` option to customise the format. Then, run `/lm reload`
+You should see a section that looks similar to this:
+```yaml
+nametag_using_indicator:
+    name: 'Nametag - Health Indicator'
+    apply-settings:
+        nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded% %tiered%%heart_symbol% &r%health-indicator% &8&l༻'
+        health-indicator:
+            ...
+            ...
+            ...
+            merge: true
+
+nametag_using_numbers:
+    name: 'Nametag - Health Numerical'
+    apply-settings:
+        nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded%&8/&f%entity-max-health-rounded% %tiered%%heart_symbol% &8&l༻'
+```
+
+Simply edit the value of the relevant `nametag` option to customise the format. Then, run `/lm reload`
 (or restart your server) to apply the changes. 
 
 </details>
