@@ -239,6 +239,27 @@ When mobs spawn on your server, LevelledMobs checks if they should be levelled. 
 
 </details>
 
+## How do I change the label/nametag format?
+
+<details>
+<summary>See answer</summary>
+
+Firstly, let's check which nametag type preset you are using.
+
+Open up `rules.yml` and scroll down to the `use-presets` section for your `default-rule`.
+As of writing, this is approximately line `348`.
+
+Now, the nametag preset you are using is either `nametag_using_numbers` or `nametag_using_indicator`,
+whichever one is ***not*** commented out. By default, this is `nametag_using_numbers`.
+
+Now that you know which nametag preset you're using, scroll up to the area where such preset is configured.
+As of writing, this is either line `310` (for `nametag_using_indicator`), or line `328` (for `nametag_using_numbers`).
+
+Simply edit the value of the `nametag` option to customise the format. Then, run `/lm reload`
+(or restart your server) to apply the changes. 
+
+</details>
+
 ## Answers we would like to add here in the future:
 
 - "How can I make levelled mobs easier/harder?"
