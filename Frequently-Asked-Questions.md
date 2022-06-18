@@ -134,10 +134,7 @@ This formula will be simplified in the upcoming LevelledMobs 4.
 <details>
 <summary>See answer</summary>
 
-Nope. We take performance seriously!
-
-For the few performance issues that have ever been reported, all were promptly solved.
-No. Only few performance issues have ever been confirmed in LevelledMobs and we address these promptly.
+Nope! We take performance seriously – for the few performance issues that have ever been reported and validated, all were promptly solved.
 
 </details>
 
