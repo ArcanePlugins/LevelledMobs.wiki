@@ -60,19 +60,21 @@ default-rule:
   use-preset:
     - allowed_worlds
     - nametag_using_numbers
-#    - nametag_using_indicator
-#    - hard_difficulty
-    - normal_difficulty
-#    - easy_difficulty
-#    - apply_LevellingVariance
-#    - weighted_random_hard
-    - weighted_random_normal
-#    - weighted_random_easy
-#    - spawn_Levelling
-#    - blended_Levelling
-#    - ycoord_Levelling
-#    - random_Levelling
-#    - player_Levelling
+    #- nametag_using_indicator
+    #- basic_challenge
+    - average_challenge
+    #- advanced_challenge
+    #- extreme_challenge
+    #- apply_LevellingVariance
+    #- weighted_random_basic
+    - weighted_random_average
+    #- weighted_random_advanced
+    #- weighted_random_extreme
+    #- spawn_Levelling
+    #- blended_Levelling
+    #- ycoord_Levelling
+    #- random_Levelling
+    #- player_Levelling
 ```
 
 *Comment* out the levelling system you *don't* want to use, and *uncomment* the one you *want* to use.
