@@ -1,15 +1,31 @@
+<div align="center">
+
 <img src="https://i.ibb.co/ySgMPd0/Levelled-Mobs-Banner-v2-0.png" alt="LevelledMobs Banner Graphic" height="300px"></img>
 
-# 🙋‍♂️ Welcome to the LevelledMobs wiki!
+# Welcome to the LM Wiki
 
-## 📜 Navigation
+**Learn how to install and use LevelledMobs! 😀**
 
-Please see the side-bar to the right, this contains all of the pages on the Wiki which are categorised for your convenience :)
+<br /><br />
 
-## 🔧 Need Assistance?
+### About & Download
 
-Join the [ArcanePlugins Discord Server](https://discord.io/arcaneplugins) and make a private request via the `#create-a-ticket` text channel, or the `#help-chat` text channel. You may also [PM lokka30](https://www.spigotmc.org/conversations/add?to=lokka30) if you are unable to use our Discord server.
+Check the
+[SpigotMC resource page](https://spigotmc.org/resources/levelledmobs.74304/)
+instead.
 
-***
+<br /><br />
 
-*(Banner kindly designed by [@jwevans](https://github.com/jwevans1989) and [@UltimaOath](https://github.com/UltimaOath))*
+### Wiki doesn't answer your question?
+
+Feel free to join the
+[ArcanePlugins Discord guild](https://discord.io/arcaneplugins),
+there is a LevelledMobs discussion you can join to ask questions
+which aren't answered here.
+
+
+<br /><br /><br /><br />
+
+Thanks to [@jwevans](https://github.com/jwevans1989) and [@UltimaOath](https://github.com/UltimaOath) for designing the LM banner graphic. 😀
+
+</div>
