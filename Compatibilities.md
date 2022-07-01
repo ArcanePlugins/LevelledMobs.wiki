@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs v3.6.0 b645
+This page was last updated for LevelledMobs v3.6.4 b661
 ```
 
 ***
@@ -75,13 +75,7 @@ We support users running mainstream server software, as indicated below.
         <td>PaperMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Highly recommended software.</td>
-    </tr>
-    <tr>
-        <td>Airplane</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>Highly recommended software.</td>
+        <td>Highly recommended.</td>
     </tr>
     <tr>
         <td>Purpur</td>
@@ -90,10 +84,10 @@ We support users running mainstream server software, as indicated below.
         <td>N/A</td>
     </tr>
     <tr>
-        <td>Tuinity</td>
+        <td>Airplane and Tuinity</td>
         <td>🟢</td>
         <td>🔴</td>
-        <td>Tuinity has been <a href="https://papermc.io/forums/t/what-is-new-with-the-tuinity-merge/8839">merged into PaperMC</a>. Thus, we no longer support Tuinity servers.</td>
+        <td>Works great with LevelledMobs, but they are discontinued, so no support is provided.</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
@@ -103,21 +97,21 @@ We support users running mainstream server software, as indicated below.
     </tr>
     <tr>
         <td>CraftBukkit</td>
-        <td>🟡</td>
         <td>🔴</td>
-        <td>CraftBukkit servers are not supported because there is no reason to be running CraftBukkit. Switch to <a href="https://papermc.io/">PaperMC</a>. CraftBukkit compatibility is never guaranteed, it may break at any time. Like with <1.16 servers, you need to replace the hex color codes with standard color codes for the nametags to be formatted correctly.</td>
+        <td>🔴</td>
+        <td>CraftBukkit servers are not supported (and recently, no longer compatible) as there is no reason to be running CraftBukkit nowadays. Switch to <a href="https://papermc.io/">PaperMC</a>.</td>
     </tr>
     <tr>
         <td>'Forge with Bukkit' merging software</td>
-        <td>🟡</td>
+        <td>❓</td>
         <td>🔴</td>
-        <td>Most of these seem to work with LevelledMobs, though we will offer zero support for these servers. Bukkit was never intended to be used with mods, implementations which try to combine modding platforms with Bukkit are renown for being particularly unstable.</td>
+        <td>Most of these seem to work with LevelledMobs, though we will offer zero support for these servers. Bukkit was never intended to be used with mods, implementations which try to combine modding platforms with Bukkit are renown for being unstable.</td>
     </tr>
     <tr>
         <td>Other Bukkit-based software</td>
-        <td>🟢</td>
+        <td>❓</td>
         <td>🔴</td>
-        <td>LM will certainly work unless the software has broken something. We only support popular server software - relatively obscure forks such as the ones sold on MC-Market will not be supported.</td>
+        <td>LM will certainly work unless the software has broken something in the Bukkit API (which happens all too frequently). However, we will not provide support for other Bukkit-based software as it will be a great burden on our support team to do so.</td>
     </tr>
     <tr>
         <td colspan="4">Non-Bukkit-based server software</td>
@@ -126,14 +120,14 @@ We support users running mainstream server software, as indicated below.
         <td>Sponge, Minestom, KryptonMC and other non-bukkit-based software</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC (recommended). There are no plans of porting it yet; we first want to address the to-do's of our Bukkit plugin.</td>
+        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC (recommended). There are no plans of porting it yet; we first want to "complete" the Bukkit plugin.</td>
     </tr>
 </table>
 
 # Java versions
 
 * LevelledMobs 3 requires **at least** Java 11.
-  * We highly recommend you use the latest compatible version of Java - hopefully Java 17, the latest long-term support version, works well for you.
+  * We highly recommend you use the latest compatible version of Java - hopefully, Java 17 (the latest long-term support version) works well for you.
   * All 1.17+ servers have at least Java 16 installed, so **1.17+ servers don't need to worry about this at all**.
 
 * LevelledMobs 4 will require **at least** Java 17.
@@ -172,7 +166,7 @@ This does not mean that they are **fully** incompatible - please read the descri
         <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer). We provide a compatibiity layer for MythicMobs, EliteMobs, and some of the other popular plugins (see below).</td>
     </tr>
     <tr>
-        <td>'(Mob) Stacker' plugins</td>
+        <td>'Mob Stacker' plugins</td>
         <td>🟠 High</td>
         <td>Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b> in your stacker plugin as these can break LM's name-tags and custom drop system. RoseStacker is recommended if you need stacking because it is performant and very configurable.</td>
     </tr>
