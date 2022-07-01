@@ -191,6 +191,7 @@ LM integrates with several plugins which then allow you to stop LevelledMobs fro
 * Citizens
 * DangerousCaves 2
 * EcoBosses
+* SimplePets
 
 We usually forget to update this list, there may be a few missing plugins. Ask us if you're unsure!
 
