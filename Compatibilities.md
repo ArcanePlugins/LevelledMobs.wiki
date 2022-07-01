@@ -27,42 +27,35 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>This version should remain compatible for an extended period.</td>
+        <td>Recommended version.</td>
     </tr>
     <tr>
         <td>1.18</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>This version should remain compatible for an extended period.</td>
+        <td>-</td>
     </tr>
     <tr>
         <td>1.17</td>
         <td>🟢</td>
-        <td>🟢</td>
+        <td>🟡</td>
         <td>16</td>
-        <td>This version *might* remain compatible for an extended period.</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
-        <td>🟢</td>
+        <td>🟡</td>
         <td>11</td>
-        <td>This version will be unsupported in later versions of LevelledMobs 4.</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0. Make sure to use Java 11 or newer.</td>
     </tr>
     <tr>
-        <td>1.14 and 1.15</td>
-        <td>🟠</td>
-        <td>🔴</td>
-        <td>11</td>
-        <td>Update to the latest version. LevelledMobs can run on these versions, so long you replace the hex color codes in the name-tags. Do not expect support.</td>
-    </tr>
-    <tr>
-        <td>1.13 and older</td>
+        <td>1.15 and older</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>11</td>
-        <td>Update your server. It is impossible to run LM on these versions as they lack some special Minecraft technologies, such as the NBT PersistentDataContainer, which LevelledMobs depends on.</td>
+        <td>Update your server. It is impossible to run LM on old versions as they lack some special Minecraft technologies, such as the NBT PersistentDataContainer, which LevelledMobs depends on.</td>
     </tr>
   </table>
 
