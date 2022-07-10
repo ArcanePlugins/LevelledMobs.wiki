@@ -27,5 +27,6 @@ This page was last updated for LevelledMobs 3.3.0 b560
 |%heart\_symbol%|This represents the symbol \`♥\`.  
 |%tiered%|This represents the effective color as selected by \`tiered-coloring:\`.  
 |%wg\_region%|This represents the WorldGuard region where the entity died.  
-|%world%|This represents the world name where the entity died.  
+|%world%|This represents the world name where the entity died.
+|%player%|This represents the name of the player who killed/final strike the entity.
 |%location%|This represents the three coordinate points for the location of the entity's death. The output is as \`X Y Z\`.
