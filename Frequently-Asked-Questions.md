@@ -289,6 +289,15 @@ Simply edit the value of the relevant `nametag` option to customise the format. 
 
 </details>
 
+## How do I edit mob drops?
+
+<details>
+<summary>See answer</summary>
+
+Check out `customdrops.yml`. That file is documented [here](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml).
+
+</details>
+
 ## Answers we would like to add here in the future:
 
 - "How can I make levelled mobs easier/harder?"
