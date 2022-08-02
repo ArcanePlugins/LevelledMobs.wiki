@@ -52,10 +52,6 @@ defaults:
   cause-of-death: ['']
   run-on-spawn: false
   run-on-death: true
-
-  max-adjacent-chunks: 5
-  maximum-death-in-chunk-threshold: 20
-  chunk-max-cooldown-seconds: 600
 ```
 
 |Config Line Option|Description
@@ -87,9 +83,6 @@ defaults:
 |`type`|When used with LM_Items, this sets the item type (currently only supported with MMOItems
 |`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
 |`run-on-death`|Applicable only to custom commands, determines if it will be executed when a mob dies
-|`maximum-death-in-chunk-threshold`|Sets the threshold to activate the max chunk kill system. When this number is reached then custom drops will be disabled for any mobs in this or adjacent chunks
-|`max-adjacent-chunks`|Used with the max chunk kill system. It sets how many adjacent chunks will be used.
-|`chunk-max-cooldown-seconds`|When the max chunk kill system is activated then this is the number of seconds until drops are enabled again
 
 # Further Drop and Command Attributes
 While both material and command drops can utilize any of the Default config options listed above, there are two instances where special config options are available.
