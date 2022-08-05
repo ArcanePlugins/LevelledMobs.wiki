@@ -153,3 +153,8 @@ PUT_ENTITY_TYPE_HERE:
 When constructing drops with the Drop Table, you can replicate the same formatting used for any other drop, replacing the EntityType with the tableName.
 
 > **Remember:** Any configuration option not specified in the Drop Tables will collect those values from your Defaults.
+
+# External Plugin Support
+If you want to use custom items from external plugins, take a look at LM Items. <br>
+This plugin bridges the gap so you can use third party items natively. <br>
+Download from https://www.spigotmc.org/resources/lm-items.102081/
