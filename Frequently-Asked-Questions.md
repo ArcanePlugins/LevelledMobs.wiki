@@ -341,7 +341,6 @@ Check out `customdrops.yml`. That file is documented [here](https://github.com/l
 ## Answers we would like to add here in the future:
 
 - "How can I make levelled mobs easier/harder?"
-- "How do I make certain worlds have levelled or non-levelled mobs?"
 - "How do I make certain entities levelled or not levelled?"
 - "How can I change the max level?"
 - "How do I allow mobs to drop items from other plugins such as ExecutableItems and EcoItems?"
