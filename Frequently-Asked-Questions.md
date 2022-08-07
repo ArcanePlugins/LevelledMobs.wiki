@@ -8,6 +8,46 @@ Here are some questions which we are frequently asked - and of course, the answe
 
 ***
 
+## How do I enable/disable LevelledMobs in certain worlds?
+
+<details>
+<summary>See answer</summary>
+
+Around line 180 in `rules.yml`, you should see the `allowed_worlds` preset:
+```yaml
+ allowed_worlds:
+    # This controls the allowed worlds to apply levels too.
+    name: 'Excluded Worldlist'
+    conditions:
+      worlds:
+        # allowed-list: ['*']
+        excluded-list: [ 'world_the_end' ]
+```
+
+### Whitelist
+
+If you want to use a *allowed-list*/*whitelist*, i.e., only worlds X, Y and Z are allowed to have levelled mobs, then use the following:
+
+```yaml 
+allowed-list: [ 'X', 'Y', 'Z' ]
+# excluded-list: [ 'world_the_end' ]
+```
+
+Make sure `excluded-list` line has the comment symbol (`#`) so it is disabled.
+
+### Blacklist
+
+If you want to use a *excluded-list*/*blacklist*, i.e., all worlds except X, Y and Z are allowed to have levelled mobs, then use the following:
+
+```yaml
+# allowed-list: ['my_world']
+excluded-list: [ 'X', 'Y', 'Z' ]
+```
+
+Make sure `allowed-list` line has the comment symbol (`#`) so it is disabled.
+ 
+</details>
+
 ## Why are LM's custom mob labels/nametags not being displayed?
 
 <details>
