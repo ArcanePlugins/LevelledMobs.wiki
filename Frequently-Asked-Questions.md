@@ -125,7 +125,7 @@ Note that existing mobs will not have their levels changed. You can run `/lm rul
 
 </details>
 
-## Does LM change how many mobs spawn on my server?
+## Does LM change mob spawning mechanics?
 
 <details>
 <summary>See answer</summary>
