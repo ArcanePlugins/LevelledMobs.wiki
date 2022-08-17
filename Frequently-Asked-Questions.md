@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.6.2 b650
+This page was last updated for LevelledMobs 3.6.6 b669
 ```
 
 ***
@@ -156,7 +156,7 @@ See the
 
 </details>
 
-## How are attribute values calculated?
+## How are attribute values calculated? (Formula)
 
 <details>
 <summary>See answer</summary>
@@ -338,13 +338,210 @@ Check out `customdrops.yml`. That file is documented [here](https://github.com/l
 
 </details>
 
-## Answers we would like to add here in the future:
+## How do I change the difficulty of levelled mobs?
 
-- "How can I make levelled mobs easier/harder?"
-- "How do I make certain entities levelled or not levelled?"
-- "How can I change the max level?"
-- "How do I allow mobs to drop items from other plugins such as ExecutableItems and EcoItems?"
-- "What formula is used to determine mob attributes and drop amounts?"
+#### Also: What are Challenges, and how can they be modified?
+
+<details>
+<summary>See answer</summary>
+
+We have prepared 4 different "challenges" for our users. Challenges are essentially a difficulty level that only affects levelled mobs, being completely independent from your server's difficulty (e.g. 'hard').
+
+By default, the 'Average' challenge is used, which is intended to create levelled mobs as if Minecraft had a 'harder' difficulty. You can use the
+'basic' challenge to create mobs that are easier to fight, or any of the two harder challenges ('advanced' and 'extreme'). You can even create your
+own or modify the ones we have created for you.
+
+Around line `350` in the `rules.yml` file, you can select which "challenge" preset you would like to use. It looks like this by default:
+
+```yaml
+#- basic_challenge
+- average_challenge
+#- advanced_challenge
+#- extreme_challenge
+```
+
+Changing the one you want to use is akin to selecting a different levelling system. Make sure you have one (1) challenge enabled (no more, no less) at
+any given time. Disable the average challenge by adding a comment character (`#`) to the start of its line, and uncomment (remove the `#` character) the
+line of the challenge you want to use instead. For example, if you wanted to use the basic challenge, it should look like this:
+
+```yaml
+- basic_challenge
+#- average_challenge
+#- advanced_challenge
+#- extreme_challenge
+```
+
+If you are not satisfied with the challenges we have prepared, we suggest duplicating an existing challenge preset, modifying it, and then enabling it
+in the default rule area (add a line just like the other challenges). For example, to add an 'Insane Challenge' which is harder than 'extreme':
+
+1. From approx. lines `273` to `304` is the `extreme_challenge` preset. Duplicate that entire preset and rename the duplicate to `insane_challenge`.
+
+2. Edit the values to your liking. Multipliers follow a formula which we have documented in another answer on the FAQ Wiki page. Support may be available
+on our Discord for modifying these values. We recommend using a test server to experiment with values until you are fully satisfied with the outcome.
+
+3. At approx. line `351`, add make sure all other challenges are commented out, and add the `insane_challenge` line (and make it enabled):
+
+```yaml
+#- basic_challenge
+#- average_challenge
+#- advanced_challenge
+#- extreme_challenge
+- insane_challenge
+```
+
+4. Save the file.
+
+5. Optional: run `/lm rules force_all` to make the new difficulty
+apply to existing levelled mobs on your server.
+
+</details>
+
+## How do I make mobs from Monster Spawners levelled?
+
+<details>
+<summary>See answer</summary>
+
+> **Note**: We have chosen to not make mobs from spawners levelled by
+default to keep things balanced. We recommend you make spawner mobs
+not have drop bonuses. We also recommend that spawner mobs do not
+have their health changed if you wish to not break mob farms that rely
+on fall damage.
+
+Approximately line `365` in `rules.yml`, in the `allowed-spawn-reasons` section, change:
+
+```yaml
+conditions:
+    allowed-spawn-reasons:
+        excluded-list: [ 'SPAWNER' ]
+```
+
+to:
+
+```yaml
+conditions:
+    allowed-spawn-reasons:
+        excluded-list: []
+```
+
+This will make all mobs from Monster Spawners have a level.
+
+</details>
+
+## How do I make Mob X a levelled mob?
+
+<details>
+<summary>See answer</summary>
+
+By default, the following mobs are not levelled:
+
+- Passive Mobs
+- Baby Mobs (baby zombies, etc)
+- Ravagers, Ender Dragons, Withers, Wardens
+- Villagers, Zombie Villagers, Wandering Traders
+- Phantoms and Bats
+
+> **Note**: Mobs from spawners are also not levelled by default, we
+have answered how to change this in another answer on the FAQ Wiki page.
+
+Around line `430` in `rules.yml`, you should see something like this:
+
+```yaml
+custom-rules:
+  - enabled: true
+    name: 'CR - NoLevel All Passive + EntityTypes'
+    use-preset: allowed_worlds
+    conditions:
+      entities:
+        allowed-groups: [ 'all_passive_mobs' ]
+        allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+    apply-settings:
+      maxLevel: 0
+```
+
+To make passive mobs levelled, change:
+
+```yaml
+allowed-groups: [ 'all_passive_mobs' ]
+```
+
+to:
+
+```yaml
+allowed-groups: []
+```
+
+To make one of the non-levelled mob types levelled, simply remove
+it from the `allowed-list` line. For example, to make baby mobs
+levelled, change:
+
+```yaml
+allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+```
+
+to:
+
+```yaml
+allowed-list: [ 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+```
+
+How this area of rules.yml works by default, is that any mobs that pass the condition check (which checks their Entity Type e.g. `WITHER_SKELETON`),
+are set to 'Level 0', i.e., they have no level.
+
+</details>
+
+## How do I change the max level?
+
+<details>
+<summary>See answer</summary>
+
+Firstly, let's determine what Challenge preset you are using.
+
+From approximately line `348` to `351` in `rules.yml`, you should see something like this - you might have adjusted it, and that's fine:
+
+```yaml
+#- basic_challenge
+- average_challenge
+#- advanced_challenge
+#- extreme_challenge
+```
+
+Notice how in this example (default file) has the `average_challenge` preset enabled. This preset is defined around line `212` in `rules.yml`. If you
+are not using the average challenge then you will need to modify a different preset instead, e.g. modify the `basic_challenge` preset if you are using
+the basic challenge.
+
+For those using the average challenge, you should see something like this around line `212`:
+
+```yaml
+  average_challenge:
+    name: 'Average-Challenge Multipliers'
+    apply-settings:
+      minLevel: 1
+      maxLevel: 25
+      multipliers:
+        max-health: 5.0
+        movement-speed: 0.15
+        attack-damage: 2.25
+        ranged-attack-damage: 2.25
+        creeper-blast-damage: 0.7
+        #... continues ...
+```
+
+Change `maxLevel` (in this case, currently `25`) to whichever value you like. We recommend using a reasonable value such as `50`, `100`, or `1000`, but
+LM gives you the power to choose whichever value you want.
+
+Once your edit is done, save the file. We highly recommend running `/lm rules force_all` to relevel all mobs on your server so that they reflect the
+new max level. It would be weird to have level 25s roaming around which seem to have the same strength as a level 100. :)
+
+</details>
+
+## How do I make custom drops from other plugins such as ExecutableItems, ItemsAdder and EcoItems?
+
+<details>
+<summary>See answer</summary>
+
+Use PenalBuffalo's [LM Items](https://www.spigotmc.org/resources/lm-items.102081/) addon plugin.
+
+</details>
 
 
 ## Your question not listed?
