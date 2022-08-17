@@ -7,7 +7,7 @@ This page was last updated for LevelledMobs 3.6.6 b669
 Thank you to all who have assisted us in developing LevelledMobs.
 If you're one of these individuals and you are not listed here, please let us know! :)
 
-## 4️⃣ LM4
+## 4️⃣ LM4 (in-dev)
 
 - Maintainers: lokka30, PenalBuffalo, UltimaOath
 - Developers: lokka30, PenalBuffalo
