@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.4.1 b625
+This page was last updated for LevelledMobs 3.6.7 b676
 ```
 
 ***
@@ -140,3 +140,38 @@ Below are examples of different custom rules which you can apply to your own fil
 > This custom rule requires the soft-dependency NBT-API to function!
 > Once enabled, this rule will apply `nbt-data:` to the `CREEPER` entity. This applies at a `chance: 0.2`, or 20%. It will also change the Creeper's name to `Startled Creeper`, distinguishing them from normal `CREEPER`'S.
 > The `nbt-data:` listed will adjust the `CREEPER`'S fuse duration to half a second, and make it so that they can not see the player until they are within about two blocks from them. This is where the concept of a 'startled' creeper came about!
+
+***
+
+> ### Using Drop-Tables with Custom Rules
+> ```yaml
+>  - enabled: true
+>    name: 'Drop Tables for LVL1-12'
+>    conditions:
+>      entities:
+>        allowed-list: ['ZOMBIE', 'SKELETON', 'HUSK', 'DROWNED']
+>      minLevel: 1
+>      maxLevel: 12
+>    apply-settings:
+>      use-droptable-id: basic_weapons_table, basic_armor_table
+>
+>  - enabled: true
+>    name: 'Drop Tables for LVL13-24'
+>    conditions:
+>      entities:
+>        allowed-list: ['ZOMBIE', 'SKELETON', 'HUSK', 'DROWNED']
+>      minLevel: 13
+>      maxLevel: 24
+>    apply-settings:
+>      use-droptable-id: average_weapons_table, average_armor_table
+>
+>  - enabled: true
+>    name: 'Drop Tables for LVL25'
+>    conditions:
+>      entities:
+>        allowed-list: ['ZOMBIE', 'SKELETON', 'HUSK', 'DROWNED']
+>      minLevel: 25
+>    apply-settings:
+>      use-droptable-id: extreme_weapons_table, extreme_armor_table
+> ```
+> You can use the `use-droptable-id:` system as an `apply-setting:` which will allow you to build a loot table within the `customdrops.yml` file, and then set any number of `conditions:` within the Rules system to apply these tables in a more unique way than what the Custom Drops system can provide alone.
