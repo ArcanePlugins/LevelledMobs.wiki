@@ -174,4 +174,4 @@ Below are examples of different custom rules which you can apply to your own fil
 >    apply-settings:
 >      use-droptable-id: extreme_weapons_table, extreme_armor_table
 > ```
-> You can use the `use-droptable-id:` system as an `apply-setting:` which will allow you to build a loot table within the `customdrops.yml` file, and then set any number of `conditions:` within the Rules system to apply these tables in a more unique way than what the Custom Drops system can provide alone.
+> You can use the `use-droptable-id:` system as an `apply-settings:` config option which will allow you to build a loot table within the `customdrops.yml` file, and then set any number of `conditions:` within the Rules system to apply these tables in a more unique way than what the Custom Drops system can provide alone.
