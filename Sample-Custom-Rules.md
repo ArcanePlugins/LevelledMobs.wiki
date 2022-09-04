@@ -175,3 +175,28 @@ Below are examples of different custom rules which you can apply to your own fil
 >      use-droptable-id: extreme_weapons_table, extreme_armor_table
 > ```
 > You can use the `use-droptable-id:` system as an `apply-settings:` config option which will allow you to build a loot table within the `customdrops.yml` file, and then set any number of `conditions:` within the Rules system to apply these tables in a more unique way than what the Custom Drops system can provide alone.
+
+***
+
+> ### Using Custom Variables with Placeholder API (PAPI) and Player Levelling
+> ```yaml
+>  - enabled: true
+>    name: 'Player Levelling using Statistic and Math Modules'
+> #  This rule requires the soft-dependency PlaceholderAPI to function!
+> #  Make sure you have it installed prior to enabling this rule!
+>    strategies:
+>      player-levelling:
+>        match-level: true
+>        use-player-max-level: false
+>        decrease-level: true
+>        player-level-scale: 1.0
+>        level-cap: 25
+>        tiers:
+>          1-15: 1-10
+>          16-30: 11-20
+>          31-45: 21-25
+>        variable: '%math_({statistic_damage_dealt}-({statistic_damage_taken}*5))/1000%'
+> ```
+> This system allows you to modify an entities' level based on some variable produced by the nearest player to the entity. By default this is the vanilla Minecraft level of the player, however in this example we combine two PlaceholderAPI modules to produce higher entity levels when the player deals more damage, and will reduce the level if the player begins to take damage. To use the `variable:` above, after downloading and installing PlaceholderAPI, you need to perform `/papi ecloud download Math`, `/papi ecloud download Statistic`, and then `/papi reload` to access those modules.
+> 
+> This version of this variable states that it will take the damage the player deals to mobs, subtract five times the amount of damage that the player has received from any source, and then divide that total by 1000. This produces a small number which will grow gradually over time if the player deals out the damage, but will reduce itself more if the player begins to take damage.
