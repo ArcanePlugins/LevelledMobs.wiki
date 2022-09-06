@@ -178,10 +178,10 @@ Below are examples of different custom rules which you can apply to your own fil
 
 ***
 
-> ### Using Custom Variables with Placeholder API (PAPI) and Player Levelling
+> ### Using Custom Variables with Placeholder API (PAPI) and Player Level Modifier
 > ```yaml
 >  - enabled: true
->    name: 'Player Levelling using Statistic and Math Modules'
+>    name: 'Player Level Modifier using Statistic and Math Modules'
 > #  This rule requires the soft-dependency PlaceholderAPI to function!
 > #  Make sure you have it installed prior to enabling this rule!
 >    strategies:
