@@ -78,6 +78,7 @@ This page was last updated for LevelledMobs 3.7.0 b682
 >     lvl-lvl: chance
 > ```
 > **Example:** You may simply set `weighted-random: true` and it will use the `minLevel:` and `maxLevel:` to generate a weighted random, where the lowest levels are the most likely to appear, while the highest are least likely.
+> 
 > **Example:** The above weighted random will generate a list of numbers, using the 'weight' value listed on the right to increase or decrease the chance of the level being randomly selected.<br />1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 8, 8, 9, 10
 
 |Config Line Option|Description
