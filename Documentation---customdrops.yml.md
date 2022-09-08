@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.6.0 b639
+This page was last updated for LevelledMobs 3.7.0 b687
 ```
 
 ***
@@ -47,6 +47,9 @@ defaults:
     - ''
   enchantments:
     ENCHANTMENT: X
+  enchantments:
+    ENCHANTMENT:
+      X: 0.5
   overall_permission: ['']
   permission: ['']
   cause-of-death: ['']
@@ -66,7 +69,7 @@ defaults:
 |`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`lore:`|This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
-|`enchantments:`  `ENCHANTMENT:`  `X`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.
+|`enchantments:`<br />`ENCHANTMENT:`  `X`<br />`ENCHANTMENT:`  `X: 0.5`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.<br />You can also specify the chance of a specified enchantment level being applied to an item, by using `X: 0.5` beneath the `ENCHANTMENT:`; the `X` represents the strength of the enchantment, while the `0.5` represents the chance of that enchantment level being applied.
 |`override:`|This will determine whether LM will process CD alongside the vanilla drops, or replace them entirely.
 |`maxdropgroup:`  `groupid:`|Using `groupid:` within multiple material items under the same `EntityType` or `drop-table:` will combine these CD into their own separately processed group. When combined which `maxdropgroup:`, which limits the number of drops within the same group can be dropped, and the various `chance:` config options, helps to chain tiers of drops together.
 |`priority:`|By default, CD processes the drops in a similar fashion to how LM processes the rules tree.<br />By setting a `priority:` on an individual CD, you are letting certain items process first before others.
