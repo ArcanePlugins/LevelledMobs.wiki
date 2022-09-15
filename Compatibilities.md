@@ -34,28 +34,28 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>-</td>
+        <td>Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> (except on PaperMC-based servers).</td>
     </tr>
     <tr>
         <td>1.17</td>
         <td>🟢</td>
         <td>🟡</td>
         <td>17</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0.</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟡</td>
         <td>17</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0.</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
     </tr>
     <tr>
         <td>1.15 and older</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>17</td>
-        <td>Update your server. It is impossible to run LM on old versions as they lack some special Minecraft technologies, such as the NBT PersistentDataContainer, which LevelledMobs depends on.</td>
+        <td>No. Update your server.</td>
     </tr>
   </table>
 
@@ -84,22 +84,16 @@ We support users running mainstream server software, as indicated below.
         <td>N/A</td>
     </tr>
     <tr>
-        <td>Airplane and Tuinity</td>
-        <td>🟢</td>
-        <td>🔴</td>
-        <td>Works great with LevelledMobs, but they are discontinued, so no support is provided.</td>
-    </tr>
-    <tr>
         <td>SpigotMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's <b><i>far</i></b> better software.</td>
+        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's a monumental upgrade.</td>
     </tr>
     <tr>
         <td>CraftBukkit</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>CraftBukkit servers are not supported (and recently, no longer compatible) as there is no reason to be running CraftBukkit nowadays. Switch to <a href="https://papermc.io/">PaperMC</a>.</td>
+        <td>There is no reason to run CraftBukkit. Switch to <a href="https://papermc.io/">PaperMC</a>.</td>
     </tr>
     <tr>
         <td>'Forge with Bukkit' merging software</td>
