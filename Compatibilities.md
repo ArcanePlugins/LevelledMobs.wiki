@@ -40,21 +40,21 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>1.17</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>16</td>
+        <td>17</td>
         <td>Reduced support. Compatibility will be dropped in LM v4.0.</td>
     </tr>
     <tr>
         <td>1.16</td>
         <td>🟢</td>
         <td>🟡</td>
-        <td>11</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0. Make sure to use Java 11 or newer.</td>
+        <td>17</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0.</td>
     </tr>
     <tr>
         <td>1.15 and older</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>11</td>
+        <td>17</td>
         <td>Update your server. It is impossible to run LM on old versions as they lack some special Minecraft technologies, such as the NBT PersistentDataContainer, which LevelledMobs depends on.</td>
     </tr>
   </table>
@@ -126,12 +126,7 @@ We support users running mainstream server software, as indicated below.
 
 # Java versions
 
-* LevelledMobs 3 requires **at least** Java 11.
-  * We highly recommend you use the latest compatible version of Java - hopefully, Java 17 (the latest long-term support version) works well for you.
-  * All 1.17+ servers have at least Java 16 installed, so **1.17+ servers don't need to worry about this at all**.
-
-* LevelledMobs 4 will require **at least** Java 17.
-  * All 1.18+ servers have at least Java 17 installed, so **1.18+ servers don't need to worry about this at all**.
+* Java 17 or newer is required. This only affects 1.17 and 1.16 servers.
 
 * Having trouble updating Java?
   * If you're with a hosting provider, kindly ask them for assistance.
@@ -139,6 +134,7 @@ We support users running mainstream server software, as indicated below.
     * If this doesn't work out, try to find answers on the internet. LevelledMobs support can't help you with Java installations.
 
 # LevelledMobs versions
+
 We will **only** support users running the **latest** version of LevelledMobs. By running an outdated version you are not only missing out on features but also various enhancements and bug fixes. If you need help getting updated or are facing any issues please contact our team, we are happy to help you get updated.
 
 # **Incompatible** plugins
