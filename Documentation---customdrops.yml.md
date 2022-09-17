@@ -89,7 +89,7 @@ defaults:
 |`type`|When used with LM_Items, this sets the item type (currently only supported with MMOItems
 |`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
 |`run-on-death`|Applicable only to custom commands, determines if it will be executed when a mob dies
-|`delay`|Applicable only to custom commands, this is the number of ticks will elapse before the command is executed
+|`delay`|Applicable only to custom commands, this is the number of ticks that will elapse before the command is executed
 
 # Further Drop and Command Attributes
 While both material and command drops can utilize any of the Default config options listed above, there are two instances where special config options are available.
