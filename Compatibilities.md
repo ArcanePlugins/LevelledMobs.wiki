@@ -48,7 +48,7 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>🟡</td>
         <td>17</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
+        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>. If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.</td>
     </tr>
     <tr>
         <td>1.15 and older</td>
