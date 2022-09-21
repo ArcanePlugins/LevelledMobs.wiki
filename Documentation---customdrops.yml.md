@@ -25,6 +25,7 @@ defaults:
   amount: 1
   minLevel: -1
   maxLevel: -1
+  damage: 0
   custommodeldata: -1
   min-player-level: -1
   max-player-level: -1
@@ -66,6 +67,7 @@ defaults:
 |`use-chunk-kill-max:`|If the chunk kill count system is enabled in rules.yml, then setting this to true will cause the custom drop to not drop once the threshold has been met, until the cooldown time expires.
 |`amount:`|This represents the number of individual CD being dropped. This may be ranged, such as `1-3`, where a value is randomly selected from between the two min/max values.
 |`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required of the entity before an individual CD will drop.<br />Replace with `-1` to disable the particular level check.
+|`damage:`|The amount of damage the item will have. Can use a number or a number range. The higher the value, the more damaged it will be.
 |`custommodeldata:`|This is an advanced config option; This represents a custom model to apply to the material CD.
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
