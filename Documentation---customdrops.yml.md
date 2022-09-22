@@ -32,6 +32,7 @@ defaults:
   nomultiplier: true
   nospawner: false
   equipped: 1.0
+  equip-offhand: true
   override: false
   maxdropgroup: 1
   priority: 0
@@ -72,6 +73,7 @@ defaults:
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
 |`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
+|`equip-offhand:`|If `equipped:` was successful, and this setting is `true`, then it will equip the item to the off-hand rather than primary if it is unoccupied.
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`lore:`|This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`enchantments:`<br />`ENCHANTMENT:`  `X`<br />`ENCHANTMENT:`  `X: 0.5`<br />`shuffle:`  `default:`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.<br />You can also specify the chance of a specified enchantment level being applied to an item, by using `X: 0.5` beneath the `ENCHANTMENT:`; the `X` represents the strength of the enchantment, while the `0.5` represents the chance of that enchantment level being applied.<br />Within this section you can specify `shuffle: false`, which will process the enchantment level chances to apply in order rather than at random. The setting `default: X` will use the specified level if none of the enchantment level chances succeed.
