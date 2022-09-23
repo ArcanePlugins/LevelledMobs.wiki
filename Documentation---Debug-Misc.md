@@ -36,7 +36,7 @@ You can use multiple debug options, separated by commas.
 * `DENIED_RULE_PLUGIN_COMPAT` - Reports a level being denied due to a specific plugin being excluded.
 * `DENIED_RULE_SPAWN_REASON` - Reports a level being denied due to a specific excluded `allowed-spawn-reason:`.
 * `DENIED_RULE_CUSTOM_NAME` - Reports a level being denied due to the `CustomName` matching a configured value.
-* `DENIED_RULE_RULE_CHANCE` - Reports a level being denied due to random chance configuration.
+* `DENIED_RULE_CHANCE` - Reports a level being denied due to random chance configuration.
 * `DENIED_RULE_WG_REGION` - Reports a level being denied due to the rules of a `WorldGuard` region.
 * `DENIED_RULE_WG_REGION_OWNER` - Reports a level being denied due to the rules of a `WorldGuard` region's owner.
 * `DENIED_RULE_MYTHIC_MOBS_INTERNAL_NAME` - Reports a level being denied due to a condition check against the MM entity name.
