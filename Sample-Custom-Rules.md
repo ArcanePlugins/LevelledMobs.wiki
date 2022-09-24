@@ -200,3 +200,47 @@ Below are examples of different custom rules which you can apply to your own fil
 > This system allows you to modify an entities' level based on some variable produced by the nearest player to the entity. By default this is the vanilla Minecraft level of the player, however in this example we combine two PlaceholderAPI modules to produce higher entity levels when the player deals more damage, and will reduce the level if the player begins to take damage. To use the `variable:` above, after downloading and installing PlaceholderAPI, you need to perform `/papi ecloud download Math`, `/papi ecloud download Statistic`, and then `/papi reload` to access those modules.
 > 
 > This version of this variable states that it will take the damage the player deals to mobs, subtract five times the amount of damage that the player has received from any source, and then divide that total by 1000. This produces a small number which will grow gradually over time if the player deals out the damage, but will reduce itself more if the player begins to take damage.
+
+***
+
+> ### Using %world_time_ticks% with Player Level Modifier
+> ```yaml
+>  - enabled: true
+>    name: 'Player Level Modifier with World Time Tick'
+>    strategies:
+>      player-levelling:
+>        match-level: false
+>        use-player-max-level: false
+>        decrease-level: true
+>        player-level-scale: 1.0
+>        level-cap: 25
+>        recheck-players: true
+>        preserve-entity: 10s
+>        tiers:
+>          0-1000: 13-19  # Sunrise
+>          1000-2000: 11-17
+>          2000-3000: 9-15
+>          3000-4000: 7-12
+>          4000-5000: 5-9
+>          5000-6000: 2-7
+>          6000-7000: 1-5  # Noon
+>          7000-8000: 2-7
+>          8000-9000: 5-9
+>          9000-10000: 7-12
+>          10000-11000: 9-15
+>          11000-12000: 11-17
+>          12000-13000: 13-19  # Sunset
+>          13000-14000: 15-21
+>          14000-15000: 17-23
+>          15000-16000: 19-25
+>          16000-17000: 21-25
+>          17000-18000: 23-25
+>          18000-19000: 25-25  # Midnight
+>          19000-20000: 23-25
+>          20000-21000: 21-25
+>          21000-22000: 19-25
+>          22000-23000: 17-23
+>          23000-24000: 15-21
+>        variable: '%world_time_ticks%'
+> ```
+> This Player Level Modifier will use an internal placeholder called `%world_time_ticks%` as the `variable:`, and the `tiers:` are arranged so that the level becomes easier during the day centered on noon, and more difficult during at night centered on midnight. The levels are based on the `average_challenge`. 
