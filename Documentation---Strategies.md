@@ -121,7 +121,7 @@ This page was last updated for LevelledMobs 3.7.3 b699
 >     player-level-scale: 1.0
 >     level-cap: 30
 >     decrease-level: true
-      recheck-players: false
+>     recheck-players: false
 >     tiers:
 >       1-15: 1-10
 >       16-30: 11-20
