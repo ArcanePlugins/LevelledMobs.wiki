@@ -13,11 +13,10 @@ If you're one of these individuals and you are not listed here, please let us kn
 - Developers: lokka30, PenalBuffalo
 - Configurators: lokka30, UltimaOath
 - Documenters: lokka30, UltimaOath
-- Support: lokka30, PenalBuffalo, UltimaOath, jwevans, JLM, NolberH (ES) 
+- Support: lokka30, PenalBuffalo, UltimaOath, jwevans, JLM, NolberH 
 - Contributors: JLM
 - Translators: (TODO)
 - Testers: lokka30
-- Donators: /
 
 ## 3️⃣ LM3
 
@@ -25,11 +24,10 @@ If you're one of these individuals and you are not listed here, please let us kn
 - Developer: PenalBuffalo
 - Configurator: UltimaOath
 - Documenters: UltimaOath, PenalBuffalo, lokka30
-- Support: PenalBuffalo, UltimaOath, lokka30, jwevans, JLM, NolberH (ES)
-- Contributors: limzikiki, jeffry1829
+- Support: PenalBuffalo, UltimaOath, lokka30, jwevans, JLM, NolberH
+- Contributors: limzikiki, jeffry1829, [EvModder](https://github.com/EvModder)
 - Translators: (TODO)
 - Testers: UltimaOath, PenalBuffalo, lokka30, JLM, Coastal, GetSirius55
-- Donators: PenalBuffalo, UltimaOath, Aiba, Bjarne, Coastal, dominik235, drendos, EdgarGDE, hawkfalcon, Hugo5551, jwevans, Kihsomray, Leasoncre, Nailm, lokka30, Neji, NolberH, Osmanium, sabje, Sakami, srnyx, team, Превосходный
 
 ## 2️⃣ LM2
 
@@ -40,7 +38,6 @@ If you're one of these individuals and you are not listed here, please let us kn
 - Support: lokka30, PenalBuffalo, UltimaOath
 - Contributors: CoolBoy, Esophose, 7smile7, Shevchik, Hugo5551, limzikiki, Zombie_Striker
 - Translators: (TODO)
-- Testers: lokka30, PenalBuffalo, UltimaOath
 
 ## 1️⃣ LM1
 
