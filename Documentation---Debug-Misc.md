@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.6.0 b645
+This page was last updated for LevelledMobs 3.8.1 b718
 ```
 
 ***
@@ -55,3 +55,5 @@ You can use multiple debug options, separated by commas.
 * `SKYLIGHT_LEVEL` - Reports a level being denied due to the skylight level rule not meeting criteria
 * `CHUNK_KILL_COUNT` - Reports when a chunk has met the max criteria to disable drops
 * `RULE_COOLDOWN` - Reports a rule has been disabled due to it meeting the cooldown criteria
+* `MULTIPLIER_REMOVED` - Reports when a `vanilla-bonus:` is removed from an entity.
+* `DENIED_RULE_WITH_COORDINATES` - Reports a level being denied due to it being outside of a specified `within-coordinates:` location.
