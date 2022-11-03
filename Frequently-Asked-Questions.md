@@ -180,7 +180,7 @@ Nope! We take performance seriously – for the few performance issues that have
 
 </details>
 
-## How do I use Player Levelling?
+## How do I use the Player Level Modifier?
 
 <details>
 <summary>See answer</summary>
@@ -209,7 +209,7 @@ Below is the default preset used for Player Levelling, located in `rules.yml`.
 ```
 
 If you are going to use any other `variable:`, you will want to set `match-level:` and `use-player-max-level:` to `false`, as they will override the `variable:` settings. Refer to the
-[wiki for Player Levelling](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings#player-levelling)
+[wiki for Player Levelling](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies#player-variable-modifier)
 regarding the various settings and their descriptions.
 
 When you change the variable, you will need to understand what range of possible values that variable can produce. Your variable might only provide numbers as high as 50-100, or as high as 100,000 or more. If you're unsure of the value, you can use `/papi parse me <placeholder>`, replacing `<placeholder>` with the variable of your choosing. Once you understand the range of your `variable:`, then you can adjust the possible `tiers:`, which determine the potential levels that an entity will be adjusted to when near a player, based on the possible values of the `variable:`. The values on the left side of `tiers:` represent the potential values of the `variable:`, while the values on the right side of `tiers:` represent the potential level that LevelledMobs will adjust the entity to.
