@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.8.1 b718
+This page was last updated for LevelledMobs 3.8.2 b721
 ```
 
 ***
@@ -7,6 +7,8 @@ This page was last updated for LevelledMobs 3.8.1 b718
 # Custom Drops Configuration
 
 LevelledMobs' `customdrops.yml` file allows you to build custom drops utilizing many different config options to create unique materials and custom commands to add to or replace an entity's drops.
+
+[View Latest Default File](https://github.com/ArcanePlugins/LevelledMobs/blob/master/src/main/resources/customdrops.yml)
 
 **Need a sample config file to help you get a bearing?**
 UltimaOath is currently working on a `customdrops.yml` file which will contain thousands of lines of potential Custom Drops to use within your server. The file is being maintained and is always being changed and updated. Once it is finished, a final copy will be left here. In the meantime, [you can keep up with the progress here](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/exampleconfigs/customdrops.yml)!
