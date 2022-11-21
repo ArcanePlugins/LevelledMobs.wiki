@@ -1,10 +1,8 @@
 ```
-This page was last updated for LevelledMobs 3.6.6 b669
+This page was last updated for LevelledMobs 3.8.2 b721.
+
+Note that any approximated line numbers may become outdated as we update the configuration files.
 ```
-
-***
-
-Here are some questions which we are frequently asked - and of course, the answers!
 
 ***
 
@@ -44,7 +42,7 @@ If you want to use a *excluded-list*/*blacklist*, i.e., all worlds except X, Y a
 excluded-list: [ 'X', 'Y', 'Z' ]
 ```
 
-Make sure `allowed-list` line has the comment symbol (`#`) so it is disabled.
+Make sure `allowed-list` line starts with the YAML comment symbol (`#`) so it is disabled.
  
 </details>
 
@@ -55,9 +53,9 @@ Make sure `allowed-list` line has the comment symbol (`#`) so it is disabled.
 
 > **Note:** This information does not pertain to LevelledMobs v3.5 or older, which requires ProtocolLib for 1.16-1.18 (and does not run on 1.19+). Keep your plugins and server software up-to-date!
 
-* MC 1.16 and 1.17 servers need [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) installed.
-* MC 1.18+ servers should display the labels natively - if this is not the case, contact support.
-* If you are using a brand new Minecraft version and we haven't stated that LM is compatible with it, then it is highly likely that we are yet to add the custom label feature for that version.
+* Running a MC 1.16, 1.17, or non-Paper-based 1.18 server? Make sure you install [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/) in addition to LevelledMobs.
+* Make sure there are no errors in your console, perhaps you have configured `rules.yml` incorrectly.
+* Otherwise, labels should be displaying - if this is not the case, please contact support.
 
 </details>
 
@@ -82,7 +80,7 @@ Make sure `allowed-list` line has the comment symbol (`#`) so it is disabled.
     - A special levelling system which allows you to use any player statistic from thousands of plugins (any PlaceholderAPI placeholder!) and make mobs levelled based upon that.
     - For example, you can make mobs have higher levels for players that have more EXP or money. All up to you!
     - We have an answer a few questions below this one where we explain in detail how you can use Player Levelling on your server.
-- .. and more to come!
+- ... and more to come!
 
 </details>
 
@@ -105,19 +103,18 @@ default-rule:
     - average_challenge
     #- advanced_challenge
     #- extreme_challenge
-    #- apply_LevellingVariance
-    #- weighted_random_basic
-    - weighted_random_average
-    #- weighted_random_advanced
-    #- weighted_random_extreme
+    - weighted_random_Levelling
     #- spawn_Levelling
-    #- blended_Levelling
+    #- lvl-mod_spawn-blended
     #- ycoord_Levelling
     #- random_Levelling
-    #- player_Levelling
+    #- lvl-mod_player-variable
+    #- lvl-mod_apply-variance
 ```
 
 *Comment* out the levelling system you *don't* want to use, and *uncomment* the one you *want* to use.
+
+Make sure you have one (1) nametag preset enabled, and one (1) challenge preset enabled, and one (1) levelling strategy enabled for this default rule.
 
 Afterwards, run `/lm reload` or restart your server, so that your changes apply.
 
@@ -125,14 +122,27 @@ Note that existing mobs will not have their levels changed. You can run `/lm rul
 
 </details>
 
-## Does LM change mob spawning mechanics?
+## Does LM change mob spawning mechanics / spawn rates?
 
 <details>
 <summary>See answer</summary>
 
-**No, LevelledMobs does not change the spawn rate.** LevelledMobs only 'levels up' mobs that spawn. It doesn't spawn more mobs in, and it doesn't stop mobs from spawning. Zero spawning mechanics are altered. We are highly reluctant to change this behavior with LevelledMobs, as we don't like to introduce any obscure behaviours. :)
+**No, LevelledMobs does not change any spawn mechanics.** LevelledMobs only 'levels up' mobs that spawn. It doesn't spawn more mobs in, and it doesn't stop mobs from spawning. Zero spawning mechanics are altered. We are highly reluctant to change this behavior with LevelledMobs, as we don't like to introduce any obscure behaviours. :)
 
 If you are having issues regarding mob spawning, configure your server software and/or anti-lag plugin.
+
+</details>
+
+## How do I make mobs from plugin X levelled / not levelled?
+
+### Also: What is the `level-plugins` section?
+
+<details>
+<summary>See answer</summary>
+
+From approximately [lines 327 to 399](https://github.com/ArcanePlugins/LevelledMobs/blob/master/src/main/resources/rules.yml#L327-L339) in `rules.yml`, you should see a section called `level-plugins`. This section has a list of supported plugins which are set to `false` by default. When you change any of these to `true`, newly spawned mobs from the respective plugin(s) are now considered for levelling by LevelledMobs.
+
+For compatibility reasons, we recommend leaving all of these disabled. 
 
 </details>
 
@@ -141,8 +151,7 @@ If you are having issues regarding mob spawning, configure your server software 
 <details>
 <summary>See answer</summary>
 
-See the
-[Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
+See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
 </details>
 
@@ -151,8 +160,7 @@ See the
 <details>
 <summary>See answer</summary>
 
-See the
-[Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
+See the [Compatibilities Wiki page](https://github.com/lokka30/LevelledMobs/wiki/Compatibilities).
 
 </details>
 
@@ -176,7 +184,7 @@ This formula will be simplified in the upcoming LevelledMobs 4.
 <details>
 <summary>See answer</summary>
 
-Nope! We take performance seriously – for the few performance issues that have ever been reported and validated, all were promptly solved.
+Nope! We take performance seriously – for the few performance issues that have ever been reported and validated, all were promptly solved. We've worked with contributors to improve memory management, and run code asynchronously wherever useful.
 
 </details>
 
@@ -185,55 +193,59 @@ Nope! We take performance seriously – for the few performance issues that have
 <details>
 <summary>See answer</summary>
 
+> LM v3.8 renamed "Player Levelling" to "Player Level Modifier". 
+
 ### [If you wish to watch a video alternative to this section, click here!](https://www.youtube.com/watch?v=qTZ_GlQjGD8)
 
-Player Levelling is an add-on system, which modifies the level of an entity based on a variable provided by the nearest player. It requires an actual levelling strategy to be enabled alongside this to function properly (for example, Weighted Random or Spawn-Distance Levelling plus Player Levelling). The default `variable:` used for Player Levelling is the Minecraft level of the player, though any placeholder through PlaceholderAPI (PAPI) can be used (for example, AureliumSkills, MCMMO, etc.).
+PLM is an add-on levelling system, which modifies the level of an entity based on a variable provided by the nearest player. It requires an actual levelling strategy to be enabled alongside this to function properly (for example, Weighted Random or Spawn-Distance Levelling), so that mobs have a baseline level until they are associated with a certain player. The default variable used for PLM is the exp level of the player, though any placeholder from PlaceholderAPI (PAPI) can be used, such as AureliumSkills, mcMMO, EcoSkills, and so on.
 
 Below is the default preset used for Player Levelling, located in `rules.yml`.
 
 ```yaml
-  player_Levelling:
-    name: 'LVLling Strategy - Player Based NORMAL DIFFIULTY'
-    strategies:
-      player-levelling:
-        match-level: true
-        use-player-max-level: false
-        decrease-level: true
-        player-level-scale: 1.0
-        level-cap: 30
-        tiers:
-          1-15: 1-10
-          16-30: 11-20
-          31-45: 21-25
-        variable: '%level%'
+lvl-mod_player-variable:
+# This Strategy Preset controls the player-variable based level modification system.
+name: 'LVLling Modifier - Player Variable AVERAGE CHALLENGE'
+strategies:
+    player-levelling:
+    match-level: true
+    use-player-max-level: false
+    decrease-level: true
+    recheck-players: false
+    preserve-entity: 10s
+    player-level-scale: 1.0
+    level-cap: 30
+    tiers:
+        1-15: 1-10
+        16-30: 11-20
+        31-45: 21-25
+    variable: '%level%'
 ```
 
-If you are going to use any other `variable:`, you will want to set `match-level:` and `use-player-max-level:` to `false`, as they will override the `variable:` settings. Refer to the
+If you are going to use any other `variable`, you will want to set `match-level` and `use-player-max-level` to `false`, as they will override the `variable` settings. Refer to the
 [wiki for Player Levelling](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies#player-variable-modifier)
 regarding the various settings and their descriptions.
 
-When you change the variable, you will need to understand what range of possible values that variable can produce. Your variable might only provide numbers as high as 50-100, or as high as 100,000 or more. If you're unsure of the value, you can use `/papi parse me <placeholder>`, replacing `<placeholder>` with the variable of your choosing. Once you understand the range of your `variable:`, then you can adjust the possible `tiers:`, which determine the potential levels that an entity will be adjusted to when near a player, based on the possible values of the `variable:`. The values on the left side of `tiers:` represent the potential values of the `variable:`, while the values on the right side of `tiers:` represent the potential level that LevelledMobs will adjust the entity to.
+When you change the variable, you will need to understand what range of possible values that variable can produce. Your variable might only provide numbers as high as 50-100, or as high as 100,000 or more. If you're unsure of the value, you can use `/papi parse me <placeholder>`, replacing `<placeholder>` with the variable of your choosing. Once you understand the range of your `variable`, then you can adjust the possible `tiers`, which determine the potential levels that an entity will be adjusted to when near a player, based on the possible values of the `variable`. The values on the left side of `tiers` represent the potential values of the `variable`, while the values on the right side of `tiers` represent the potential level that LevelledMobs will adjust the entity to.
 
-By default, LevelledMobs includes this preset within your `rules.yml` file in a disabled state. To enable this feature, you can locate the below section and enable the `- player_Levelling` preset by removing the `#` before the line (uncommenting it). 
+By default, LevelledMobs includes this preset within your `rules.yml` file in a disabled state. To enable this feature, you can locate the below section and enable the `- lvl-mod_player-variable` preset by removing the `#` before the line (uncommenting it). 
 
 ```yaml
 default-rule:
   use-preset:
     - allowed_worlds
     - nametag_using_numbers
-#    - nametag_using_indicator
-#    - hard_difficulty
-    - normal_difficulty
-#    - easy_difficulty
-#    - apply_LevellingVariance
-#    - weighted_random_hard
-    - weighted_random_normal
-#    - weighted_random_easy
-#    - spawn_Levelling
-#    - blended_Levelling
-#    - ycoord_Levelling
-#    - random_Levelling
-    - player_Levelling
+    #- nametag_using_indicator
+    #- basic_challenge
+    - average_challenge
+    #- advanced_challenge
+    #- extreme_challenge
+    - weighted_random_Levelling
+    #- spawn_Levelling
+    #- lvl-mod_spawn-blended
+    #- ycoord_Levelling
+    #- random_Levelling
+    - lvl-mod_player-variable
+    #- lvl-mod_apply-variance
 ```
 
 </details>
@@ -374,12 +386,12 @@ line of the challenge you want to use instead. For example, if you wanted to use
 If you are not satisfied with the challenges we have prepared, we suggest duplicating an existing challenge preset, modifying it, and then enabling it
 in the default rule area (add a line just like the other challenges). For example, to add an 'Insane Challenge' which is harder than 'extreme':
 
-1. From approx. lines `273` to `304` is the `extreme_challenge` preset. Duplicate that entire preset and rename the duplicate to `insane_challenge`.
+1. From approx. lines `236` to `267` is the `extreme_challenge` preset. Duplicate that entire preset and rename the new, duplicate preset to `insane_challenge`.
 
 2. Edit the values to your liking. Multipliers follow a formula which we have documented in another answer on the FAQ Wiki page. Support may be available
 on our Discord for modifying these values. We recommend using a test server to experiment with values until you are fully satisfied with the outcome.
 
-3. At approx. line `351`, add make sure all other challenges are commented out, and add the `insane_challenge` line (and make it enabled):
+3. At approx. lines `311` to `314` (in your default rule's `use-presets` section), add make sure all other challenges are commented out, and add the `insane_challenge` line (and make it enabled):
 
 ```yaml
 #- basic_challenge
@@ -392,7 +404,7 @@ on our Discord for modifying these values. We recommend using a test server to e
 4. Save the file.
 
 5. Optional: run `/lm rules force_all` to make the new difficulty
-apply to existing levelled mobs on your server.
+apply to existing levelled mobs on your server. This will re-level every loaded entity.
 
 </details>
 
@@ -407,7 +419,7 @@ not have drop bonuses. We also recommend that spawner mobs do not
 have their health changed if you wish to not break mob farms that rely
 on fall damage.
 
-Approximately line `365` in `rules.yml`, in the `allowed-spawn-reasons` section, change:
+Approximately line `325` in `rules.yml`, in the `allowed-spawn-reasons` section, change:
 
 ```yaml
 conditions:
@@ -443,7 +455,7 @@ By default, the following mobs are not levelled:
 > **Note**: Mobs from spawners are also not levelled by default, we
 have answered how to change this in another answer on the FAQ Wiki page.
 
-Around line `430` in `rules.yml`, you should see something like this:
+Around line `399` in `rules.yml`, you should see something like this:
 
 ```yaml
 custom-rules:
@@ -496,7 +508,7 @@ are set to 'Level 0', i.e., they have no level.
 
 Firstly, let's determine what Challenge preset you are using.
 
-From approximately line `348` to `351` in `rules.yml`, you should see something like this - you might have adjusted it, and that's fine:
+From approximately line `311` to `314` in `rules.yml`, you should see something like this - you might have adjusted it, and that's fine:
 
 ```yaml
 #- basic_challenge
@@ -509,7 +521,7 @@ Notice how in this example (default file) has the `average_challenge` preset ena
 are not using the average challenge then you will need to modify a different preset instead, e.g. modify the `basic_challenge` preset if you are using
 the basic challenge.
 
-For those using the average challenge, you should see something like this around line `212`:
+For those using the average challenge, you should see something like this around line `175`:
 
 ```yaml
   average_challenge:
