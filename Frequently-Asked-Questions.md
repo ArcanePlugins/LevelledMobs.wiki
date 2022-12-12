@@ -501,6 +501,25 @@ are set to 'Level 0', i.e., they have no level.
 
 </details>
 
+## How do I exclude nametagged mobs from levelling?
+
+<details>
+
+</details>
+
+<summary>See answer</summary>
+
+Look in your rules.yml for the following:
+```yaml
+mob-customname-status: EITHER
+```
+The line number will vary depending on your rules version but should be around line 347.
+Update it to:
+```yaml
+mob-customname-status: NOT_NAMETAGGED
+```
+Save your file then run command `/lm rules force_all`
+
 ## How do I change the max level?
 
 <details>
