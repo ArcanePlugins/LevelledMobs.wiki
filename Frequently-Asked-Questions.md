@@ -505,8 +505,6 @@ are set to 'Level 0', i.e., they have no level.
 
 <details>
 
-</details>
-
 <summary>See answer</summary>
 
 Look in your rules.yml for the following:
@@ -519,6 +517,8 @@ Update it to:
 mob-customname-status: NOT_NAMETAGGED
 ```
 Save your file then run command `/lm rules force_all`
+
+</details>
 
 ## How do I change the max level?
 
