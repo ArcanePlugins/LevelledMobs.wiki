@@ -25,7 +25,7 @@ If you're one of these individuals and you are not listed here, please let us kn
 - Configurator: UltimaOath
 - Documenters: UltimaOath, PenalBuffalo, lokka30
 - Support: PenalBuffalo, UltimaOath, lokka30, jwevans, JLM, NolberH
-- Contributors: limzikiki, jeffry1829, [EvModder](https://github.com/EvModder)
+- Contributors: limzikiki, jeffry1829, [EvModder](https://github.com/EvModder), MrIvanPlays
 - Translators: (TODO)
 - Testers: UltimaOath, PenalBuffalo, lokka30, JLM, Coastal, GetSirius55
 
