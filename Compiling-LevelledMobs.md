@@ -13,7 +13,7 @@ At the time of writing, it is 1.19.
 
 ## Follow these steps to build any remapped version of spigot:
 1. Download buildtools.jar from https://hub.spigotmc.org/jenkins/job/BuildTools/
-2. Run the following command, substituting the version you want to build: `java -jar BuildTools.jar --rev 1.19 --remapped`
+2. Run the following command, substituting the version you want to build: `java -jar BuildTools.jar --rev 1.19.2 --remapped`
 
 
 ## Building LevelledMobs
