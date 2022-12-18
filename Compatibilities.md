@@ -84,7 +84,9 @@ If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVe
   </table>
 
 # Server software
+
 We support users running mainstream server software, as indicated below.
+
 <table width="100%">
     <tr>
         <th>Server Software</th>
@@ -93,67 +95,36 @@ We support users running mainstream server software, as indicated below.
         <th>Comment</th>
     </tr>
     <tr>
-        <td colspan="4">Bukkit Server Software</td>
-    </tr>
-    <tr>
         <td>PaperMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Highly recommended.</td>
-    </tr>
-    <tr>
-        <td>Purpur</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>N/A</td>
+        <td>Reference server software</td>
     </tr>
     <tr>
         <td>SpigotMC</td>
+        <td>🟡</td>
         <td>🟢</td>
-        <td>🟢</td>
-        <td>Consider <a href="https://papermc.io/">switching to PaperMC</a>. It's a monumental upgrade.</td>
-    </tr>
-    <tr>
-        <td>CraftBukkit</td>
-        <td>🔴</td>
-        <td>🔴</td>
-        <td>There is no reason to run CraftBukkit. Switch to <a href="https://papermc.io/">PaperMC</a>.</td>
-    </tr>
-    <tr>
-        <td>'Forge with Bukkit' merging software</td>
-        <td>❓</td>
-        <td>🔴</td>
-        <td>Most of these seem to work with LevelledMobs, though we will offer zero support for these servers. Bukkit was never intended to be used with mods, implementations which try to combine modding platforms with Bukkit are renown for being unstable.</td>
-    </tr>
-    <tr>
-        <td>Other Bukkit-based software</td>
-        <td>❓</td>
-        <td>🔴</td>
-        <td>LM will certainly work unless the software has broken something in the Bukkit API (which happens all too frequently). However, we will not provide support for other Bukkit-based software as it will be a great burden on our support team to do so.</td>
-    </tr>
-    <tr>
-        <td colspan="4">Non-Bukkit-based server software</td>
-    </tr>
-    <tr>
-        <td>Sponge, Minestom, KryptonMC and other non-bukkit-based software</td>
-        <td>🔴</td>
-        <td>🔴</td>
-        <td>LevelledMobs requires a Bukkit-based server to run, such as PaperMC (recommended). There are no plans of porting it yet; we first want to "complete" the Bukkit plugin.</td>
+        <td>Slightly limited compatibility. Consider <a href="https://papermc.io/">switching to PaperMC</a> for full compatibility (and a much faster server).</td>
     </tr>
 </table>
 
+## 'Forge/Fabric on Bukkit' Software is not supported!
+
+Mohist, Cauldron, Magma, etc - these are NOT supported whatsoever. Bukkit was never written to accommodate mods, with [all of the hacky methods](https://essentialsx.net/do-not-use-mohist.html) used to try get around this, lots of things get broken in ways which are very difficult for plugin developers to track down.
+
 # Java versions
 
-* Java 17 or newer is required. This only affects 1.17 and 1.16 servers.
+* Java 17 or newer is required. This only affects 1.16 and 1.17 servers, as 1.18+ servers already have Java 17+ installed.
 
 * Having trouble updating Java?
   * If you're with a hosting provider, kindly ask them for assistance.
   * If you're self-hosting, shut down any processes using Java (i.e., your servers), uninstall the old Java version, then install the new Java, and finally restart your machine. Run `java -version` to check that you are running the new version.
-    * If this doesn't work out, try to find answers on the internet. LevelledMobs support can't help you with Java installations.
+    * If this doesn't work out, try to find answers on the internet.
+    * LevelledMobs support can't help you with Java installations; this is out-of-scope for us.
 
 # LevelledMobs versions
 
-We will **only** support users running the **latest** version of LevelledMobs. By running an outdated version you are not only missing out on features but also various enhancements and bug fixes. If you need help getting updated or are facing any issues please contact our team, we are happy to help you get updated.
+We will **only** support users running the **latest** release or dev build of LevelledMobs. By running an outdated version you are not only missing out on features, but also various enhancements such as bug fixes and performance upgrades. If there is anything that is stopping you from updating, please let us know so we can help you out.
 
 # **Incompatible** plugins
 This does not mean that they are **fully** incompatible - please read the descriptions.
