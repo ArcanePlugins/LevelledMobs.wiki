@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs v3.6.4 b661
+This page was last updated for LevelledMobs v3.8.2
 ```
 
 ***
@@ -7,6 +7,12 @@ This page was last updated for LevelledMobs v3.6.4 b661
 In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
 
 > There are very few plugins that are incompatible with LevelledMobs. If a plugin of concern is not listed below as compatible or incompatible, feel free to [contact us](https://www.discord.io/arcaneplugins) if you are unsure about its intercompatibility with LevelledMobs.
+
+***
+
+# Announcement: 1.19.3 users! Read this!
+
+LevelledMobs v3.8.2 is not compatible with v1.19.3 at the moment. Please use the latest dev LevelledMobs build on our [Discord](https://discord.gg/HqZwdcJ) for early access to v3.9.0 which resolves this.
 
 ***
 
