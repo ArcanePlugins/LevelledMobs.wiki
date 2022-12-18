@@ -14,6 +14,8 @@ In this Wiki page, we aim to inform server owners of which server configurations
 
 LevelledMobs v3.8.2 is not compatible with v1.19.3 at the moment. Please use the latest dev LevelledMobs build on our [Discord](https://discord.gg/HqZwdcJ) for early access to v3.9.0 which resolves this.
 
+If LM v3.9 has been released to Spigot and we have forgotten to update this page, please inform (and ping) @lokka30 on the Discord or create an issue on the issue tracker.
+
 ***
 
 # Minecraft versions
@@ -29,39 +31,55 @@ We will not support or guarantee stability for any server owners who choose to r
         <th>Comment</th>
     </tr>
     <tr>
-        <td>1.19</td>
+        <td>1.19.3</td>
+        <td>⚠️</td>
+        <td>🟢</td>
+        <td>17</td>
+        <td><b>Dev Build Required!</b> LM v3.8 is not compatible with MC 1.19.3, instead, join our Discord and use the latest dev build for LM v3.9.</td>
+    </tr>
+    <tr>
+        <td>1.19.2</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>Recommended version.</td>
+        <td></td>
     </tr>
     <tr>
-        <td>1.18</td>
+        <td>1.18.2</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> (except on PaperMC-based servers).</td>
+        <td>
+If you're not running PaperMC (or a derivative), you'll need to install <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> as well.</td>
     </tr>
     <tr>
-        <td>1.17</td>
+        <td>1.17.1</td>
         <td>🟢</td>
         <td>🟡</td>
         <td>17</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
+        <td>
+Reduced support: compatibility will be dropped in LM v4.0.
+<br/>
+Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
     </tr>
     <tr>
-        <td>1.16</td>
+        <td>1.16.5</td>
         <td>🟢</td>
         <td>🟡</td>
         <td>17</td>
-        <td>Reduced support. Compatibility will be dropped in LM v4.0. Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>. If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.</td>
+        <td>
+Reduced support: compatibility will be dropped in LM v4.0.
+<br/>
+Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.
+<br/>
+If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.</td>
     </tr>
     <tr>
-        <td>1.15 and older</td>
+        <td>1.15.2 and older</td>
         <td>🔴</td>
         <td>🔴</td>
-        <td>17</td>
-        <td>No. Update your server.</td>
+        <td>N/A</td>
+        <td>Server software in older Minecraft versions do not contain the code required by LevelledMobs to run.</td>
     </tr>
   </table>
 
