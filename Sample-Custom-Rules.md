@@ -203,9 +203,9 @@ Below are examples of different custom rules which you can apply to your own fil
 
 ***
 
-> ### The Average Challenge Preset; Using Stacked Multipliers
+> ### The Average Challenge; Using Stacked Multipliers
 > ```yaml
->   average_challenge_stacked:
+>   - enabled: true
 >     name: 'Average-Challenge Stacked Multipliers'
 >     apply-settings:
 >       minLevel: 1
