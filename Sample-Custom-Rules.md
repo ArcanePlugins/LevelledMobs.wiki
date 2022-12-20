@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.7.1 b701
+This page was last updated for LevelledMobs 3.9.0 b726
 ```
 
 ***
@@ -200,6 +200,30 @@ Below are examples of different custom rules which you can apply to your own fil
 > This system allows you to modify an entities' level based on some variable produced by the nearest player to the entity. By default this is the vanilla Minecraft level of the player, however in this example we combine two PlaceholderAPI modules to produce higher entity levels when the player deals more damage, and will reduce the level if the player begins to take damage. To use the `variable:` above, after downloading and installing PlaceholderAPI, you need to perform `/papi ecloud download Math`, `/papi ecloud download Statistic`, and then `/papi reload` to access those modules.
 > 
 > This version of this variable states that it will take the damage the player deals to mobs, subtract five times the amount of damage that the player has received from any source, and then divide that total by 1000. This produces a small number which will grow gradually over time if the player deals out the damage, but will reduce itself more if the player begins to take damage.
+
+***
+
+> ### The Average Challenge Preset; Using Stacked Multipliers
+> ```yaml
+>   average_challenge_stacked:
+>     name: 'Average-Challenge Stacked Multipliers'
+>     apply-settings:
+>       minLevel: 1
+>       maxLevel: 25
+>       multipliers:
+> #       use-stacked: true
+>         max-health: ['4.25', 'STACKED']
+>         movement-speed: ['0.002', 'STACKED']
+>         attack-damage: ['0.25', 'STACKED']
+>         ranged-attack-damage: ['0.25', 'STACKED']
+>         creeper-blast-damage: ['0.03', 'STACKED']
+>         item-drop: ['0.25', 'STACKED']
+>         xp-drop: ['17.5', 'STACKED']
+> #       Special Multipliers (0.0 Min - 1.0 Max)
+>         armor-bonus: 0.2
+>         armor-toughness: 0.15
+> ```
+> This is a modification of the multiplier system which would instead stack the multipliers per level rather than use the default percentage formula. Using `['X', 'STACKED']`, you can set the stacked value for that specific multiplier while letting the others use the default system; or you can enable `use-stacked:` and it will activate for all entries beneath it.
 
 ***
 
