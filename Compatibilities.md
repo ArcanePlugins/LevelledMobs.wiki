@@ -10,14 +10,6 @@ In this Wiki page, we aim to inform server owners of which server configurations
 
 ***
 
-# Announcement: 1.19.3 users! Read this!
-
-LevelledMobs v3.8.2 is not compatible with v1.19.3 at the moment. Please use the latest dev LevelledMobs build on our [Discord](https://discord.gg/HqZwdcJ) for early access to v3.9.0 which resolves this.
-
-If LM v3.9 has been released to Spigot and we have forgotten to update this page, please inform (and ping) @lokka30 on the Discord or create an issue on the issue tracker.
-
-***
-
 # Minecraft versions
 
 We will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported Minecraft versions.
@@ -32,13 +24,6 @@ We will not support or guarantee stability for any server owners who choose to r
     </tr>
     <tr>
         <td>1.19.3</td>
-        <td>⚠️</td>
-        <td>🟢</td>
-        <td>17</td>
-        <td><b>Dev Build Required!</b> LM v3.8 is not compatible with MC 1.19.3, instead, join our Discord and use the latest dev build for LM v3.9.</td>
-    </tr>
-    <tr>
-        <td>1.19.2</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
