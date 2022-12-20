@@ -219,9 +219,6 @@ Below are examples of different custom rules which you can apply to your own fil
 >         creeper-blast-damage: ['0.03', 'STACKED']
 >         item-drop: ['0.25', 'STACKED']
 >         xp-drop: ['17.5', 'STACKED']
-> #       Special Multipliers (0.0 Min - 1.0 Max)
->         armor-bonus: 0.2
->         armor-toughness: 0.15
 > ```
 > This is a modification of the multiplier system which would instead stack the multipliers per level rather than use the default percentage formula. Using `['X', 'STACKED']`, you can set the stacked value for that specific multiplier while letting the others use the default system; or you can enable `use-stacked:` and it will activate for all entries beneath it.
 
