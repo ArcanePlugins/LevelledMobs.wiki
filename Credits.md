@@ -14,7 +14,7 @@ If you're one of these individuals and you are not listed here, please let us kn
 - Configurators: lokka30, UltimaOath
 - Documenters: lokka30, UltimaOath
 - Support: lokka30, PenalBuffalo, UltimaOath, jwevans, JLM, NolberH 
-- Contributors: JLM
+- Contributors: JLM, Will Kroboth
 - Translators: (TODO)
 - Testers: lokka30
 
