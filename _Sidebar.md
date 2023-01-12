@@ -36,7 +36,6 @@
 *   [👨‍💻 Developing with LM](https://github.com/lokka30/LevelledMobs/wiki/Developing-with-LevelledMobs)
 *   [👩‍🏭 Compiling LM](https://github.com/lokka30/LevelledMobs/wiki/Compiling-LevelledMobs)
 *   [🔀 Pull Requests](https://github.com/lokka30/LevelledMobs/wiki/Pull-Requests)
-*   [🔼 Update Procedure](https://github.com/lokka30/LevelledMobs/wiki/Update-Procedure)
 *   [📰 JavaDocs](https://arcaneplugins.github.io/LevelledMobs/)
 
 # 📃 Other Info
