@@ -6,6 +6,165 @@ Note that any approximated line numbers may become outdated as we update the con
 
 ***
 
+## I have no idea how to get started!?
+
+<details>
+<summary>See answer</summary>
+
+Do not worry! We know that LevelledMobs can at first glance be daunting to take on. The wiki is highly detailed, and the files are populated with many presets and examples in order to help demonstrate how to use the system. But if even that is too much, start here:
+
+
+***
+
+**Have you successfully installed LevelledMobs, and is it running on your server without error?**
+
+Oftentimes a first and regularly overlooked step is to ensure that when you started your server that LevelledMobs encountered no issues during that process. Some plugins and server environments, while rare, will simply not work with LevelledMobs and you would be shown large walls of text in your console screaming about a particular issue. Sometimes that only happens once at the first attempted start, sometimes it's obvious and it spams your console with repeated instance after instance. If this is the case, it is best to test this plugin in a testing environment where you can isolate which plugin or issue is causing the breakdown. 
+If you have already begun editing your configuration files, and you have made a mistake in the formatting of the file, then LevelledMobs will report the issue when it attempts to load those files during startup or any subsequent reload of the plugin. If LevelledMobs cannot read a file in it's entirety, then it cannot function properly, and will likely result in a broken experience. YAML is the language used for most plugins, and it is very unforgiving of mistakes; even those as simple as a missing or extra space. We recommend running your file through a free online YAML-Checker which will help identify any issues in your file.
+
+
+***
+
+**No errors? Great! Now: Understanding the Rules file.**
+
+If you have just installed the plugin and have no errors in the console during startup or while running, then LevelledMobs should be ready to go out-of-the-box.
+To understand how the Rules file works, I will explain how the default settings are set and selected. Firstly, the Rules file is broken into three distinct sections: `presets:`, `default-rule:`, and `custom-rules:`. The `presets:` section includes a wide variety of different systems separated into presets given their own names. For example, the presets that are used in a default configuration are named `allowed_worlds`, `weighted_random_Levelling`, `average_challenge`, and `nametag_using_numbers`. You'll notice many others which are preconfigured and ready to use should you want to switch between them. 
+
+Below the `presets:` section sits the `default-rule:`. Here is where you tell LevelledMobs the core set of levelled entities and the conditions under which they will level. As I said a moment before, in the default configuration we use the `presets:` called `allowed_worlds`, `weighted_random_Levelling`, `average_challenge`, and `nametag_using_numbers`. You can see that those are enabled alongside a list of other disabled presets:
+
+```yaml
+default-rule:
+  use-preset:
+    - allowed_worlds
+    - nametag_using_numbers
+    #- nametag_using_indicator
+    #- basic_challenge
+    - average_challenge
+    #- advanced_challenge
+    #- extreme_challenge
+    - weighted_random_Levelling
+    #- spawn_Levelling
+    #- lvl-mod_spawn-blended
+    #- ycoord_Levelling
+    #- random_Levelling
+    #- lvl-mod_player-variable
+    #- lvl-mod_apply-variance
+```
+
+The first `preset:`, `allowed_worlds`, sets the conditions for what worlds that LevelledMobs will apply. If you refer to the preset of the same name, you can see that we allow LevelledMobs in 'all worlds except for `world_the_end`'. 
+
+```yaml
+  allowed_worlds:
+    # This controls the allowed worlds to apply levels too.
+    name: 'Excluded Worldlist'
+    conditions:
+      worlds:
+        # allowed-list: ['*']
+        excluded-list: [ 'world_the_end' ]
+```
+
+The second `preset:`, `nametag_using_numbers`, controls a majority of the nametag related settings. This system has a similar preset called `nametag_using_indicators` which functions essentially the same, but uses a secondary system to add distinction to the ability. Either way, you can choose to edit it to your liking.
+
+```yaml
+  nametag_using_numbers:
+    #   This controls the nametag, where the health is displayed using %entity-health-rounded%
+    name: 'Nametag - Health Numerical'
+    apply-settings:
+      nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded%&8/&f%entity-max-health-rounded% %tiered%%heart_symbol% &8&l༻'
+```
+
+The third `preset:`, `average_challenge`, refers to one of four playtested `_challenge` options which you can easily switch between, or choose to edit the default, or create one that is entirely your own (we recommend copy/pasting another `_challenge` preset and changing the name of the preset to something unique like `epic_challenge`. The `average_challenge` was tested on a vanilla Minecraft server under Normal difficulty, and meant to produce entities that feel like the vanilla Hard difficulty; the `basic_challenge` is an easier version, while `advanced_challenge` and `extreme_challenge` are meant to test even the toughest of players in full enchanted vanilla armors. None of these take into account any customization added to your own server with regards to player abilities (things like McMMO, AureliumSkills, etc. which boost a players damage output or health, or provides non-vanilla enchantments or abilities), so you will want to take that into account when adjusting the difficulty.
+
+
+Each of the `_challenge` presets are arranged the same: establishing the `maxLevel:`, establishing the `mulitpliers:`, and then giving details for other systems like `tiered-coloring:` which adjusts the `%tiered%` placeholder within the `nametag_using_numbers` or `nametag_using_indicators` or the `health-indicator:` settings regarding the number of 'indicators' and their value in health points should you choose the later preset. If you want to change the scale of difficulty, where the challenge can get spread out or closer together but not any more difficult, then you can adjust the `maxLevel:`. If you want to actually increase the difficulty of entities, but not change the spread of levels, then you want to adjust the `multipliers:`. As of LM 3.9, you can use the original arrangement for multipliers, which sets the 'percent increase at max level' for the multiplier (for example, `max-health: 5.0` would be a 500% increase when at max level) or you can choose to use the `STACKED` option (for example, `max-health: ['5.0', 'STACKED']` would mean at each level starting with Level 1 to the `maxLevel:`, `5.0` will be added to the health of the entity). 
+
+
+With the `tiered-coloring:` settings, these allow you to set the color of the `%tiered%` placeholder used in the nametag systems. Refer to the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Apply-Settings) for how to use this system.
+
+```yaml
+  average_challenge:
+    name: 'Average-Challenge Multipliers'
+    apply-settings:
+      minLevel: 1
+      maxLevel: 25
+      multipliers:
+        max-health: 5.0
+        movement-speed: 0.15
+        attack-damage: 2.25
+        ranged-attack-damage: 2.25
+        creeper-blast-damage: 0.75
+        item-drop: 3.0
+        xp-drop: 5.0
+        #       Special Multipliers (0.0 Min - 1.0 Max)
+        armor-bonus: 0.2
+        armor-toughness: 0.15
+        ##   optional: use the stacked multiplier instead
+        # max-health: [ '4.25', 'STACKED' ]
+
+      tiered-coloring:
+        1-5: '&#22E76B' #Green
+        6-10: '&#528CFF' #Blue
+        11-15: '&#FFCD56' #Yellow
+        16-20: '&#F2003D' #Red
+        21-25: '&#B447FF' #Purple
+        default: '&#FFFFFF' #White
+      health-indicator:
+        scale: 4
+        max: 5
+        merge: true
+```
+
+Now that we've told LevelledMobs WHERE it can level entities, and HOW MUCH it should level entities, we need to tell it HOW to level them. Finally with the fourth `preset:` called `weighted_random_Levelling`, we tell LevelledMobs that it should select a level to apply to entities by making the highest level the least likely, and the lowest level the most likely. The other options and how to use them are detailed further in the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Strategies). 
+
+```yaml
+  weighted_random_Levelling:
+    # This Strategy Preset controls Weighted Random Bias.
+    name: 'LVLling Strategy - Weighted Random'
+    strategies:
+      weighted-random: true
+```
+
+You can choose to simply edit the presets of the same name above to make changes to the default rule of your worlds (for example, instead of changing to `advanced_challenge` to get a world with entities from 1-50 levels, you can simply edit `average_challenge` from 25 to 50). You can create your own presets with unique names to be used elsewhere (for example, you could craft a similar preset to `average_challenge` called `epic_challenge` and give it unique values). You can disable one preset and exchange it for another preset of the same type (for example, you could disable `weighted_random_Levelling` and replace it with `spawn_Levelling` to use the spawn distance to determine levels).
+
+There are also special presets which start with `lvl-mod_` which are addon systems that adjust the level of an entity AFTER it has been assigned by another Levelling strategy. For example, `lvl-mod_player-variable` refers to a system which adjusts the level of an entity based on a variable produced by the nearest player. `lvl-mod_apply-variance` adds a random plus or minus to a level; `lvl-mod_spawn-blended` adds a height metric to the `spawn_Levelling` preset should it also be enabled.
+
+
+***
+
+**Wow that's a huge text wall!**
+
+And that was just describing the Presets section! But don't worry, if you've made it this far, you're more than 85% of the way to the finish line! All that remains are the various conditions and settings which did not necessarily fit within a preset under the `default-rule:`. While you do not have to use the `presets:`; you could simply include all of the pertinent conditions and levelling strategies line by line in the `default-rule:`; we find that using the presets make things significantly easier to manage; especially if you intend to further customize the plugin within the Custom Rules.
+
+
+***
+
+**Custom Rules - There's a rule for that!**
+
+This section consists of exceptions or adjustments to the `default-rule:`. If you took our original default config and removed all of the custom rules, the plugin would still function but would have no exceptions to levelling for passive entities (or a handful of other individual ones like villagers, wandering traders, or all 'baby' entities), would not provide a custom levelling strategy for the Nether world which uses the height of the world rather than the `default-rule:` of a weighted random, would not provide entity-specific adjustments like removing the `movement-speed:` and `max-health:` `multiplier:` from endermen to protect player farms and from a swarm of endermen moving too fast (amongst other edits), and finally zombie pigmen would not be nerfed in order to protect players from an unfair swarm. Each of these custom rules are playtested and believed to be in the best interest of your server; but we obviously do not know every situation and leave the choices up to you!
+
+From here you can continue adding Custom Rules by establishing a set of conditions which you want to check for, and then establishing any settings or strategies it would have under those conditions. The wiki is full of possible [conditions](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Conditions) to choose from.
+
+
+***
+
+**The End is Near: Custom Drops**
+
+You've finally made it to the end: our Custom Drops system allows you to set a wide variety of vanilla items alongside many 3rd party plugin items which are synced to our optional `LM_ITEMS` plugin. You can also use `NBT-API` to craft custom items internally by directly setting NBT data on the item. 
+
+There is far too much to explain in detail here, especially when there is an entire section of the wiki dedicated to it. But for those wanting a solid library of examples, look no further than the [Sample Custom Drops page](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-CustomDrops), which includes over three thousand lines of custom drops which are free to copy and modify to suite your needs. This helps to demonstrate the power and ability of these systems (the sample files use the Drop Table system within Custom Drops; it is recommended to implement these tables [via the following method](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-Custom-Rules#using-drop-tables-with-custom-rules), as it gives you the combined strength of the Custom Drops modifiers/conditions, and the Custom Rules conditions).
+
+
+***
+
+**Did you say 'Speak to a Human'?**
+
+After everything you're still confused or have a question? Don't hesitate to come to the [Arcane Plugins discord](https://www.discord.io/arcaneplugins). Follow the rules/readme there and you will find quick and efficient support who will, when they're available, respond to each and every question or concern! 
+
+
+***
+
+</details>
+
+
 ## How do I enable/disable LevelledMobs in certain worlds?
 
 <details>
