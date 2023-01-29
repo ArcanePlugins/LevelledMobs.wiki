@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.8.2 b721.
+This page was last updated for LevelledMobs 3.9.2 b734
 
 Note that any approximated line numbers may become outdated as we update the configuration files.
 ```
@@ -50,7 +50,7 @@ default-rule:
     #- lvl-mod_apply-variance
 ```
 
-The first `preset:`, `allowed_worlds`, sets the conditions for what worlds that LevelledMobs will apply. If you refer to the preset of the same name, you can see that we allow LevelledMobs in 'all worlds except for `world_the_end`'. 
+The first preset, `allowed_worlds`, sets the conditions for what worlds that LevelledMobs will apply. If you refer to the preset of the same name, you can see that we allow LevelledMobs in 'all worlds except for `world_the_end`'. 
 
 ```yaml
   allowed_worlds:
@@ -62,7 +62,7 @@ The first `preset:`, `allowed_worlds`, sets the conditions for what worlds that 
         excluded-list: [ 'world_the_end' ]
 ```
 
-The second `preset:`, `nametag_using_numbers`, controls a majority of the nametag related settings. This system has a similar preset called `nametag_using_indicators` which functions essentially the same, but uses a secondary system to add distinction to the ability. Either way, you can choose to edit it to your liking.
+The second preset, `nametag_using_numbers`, controls a majority of the nametag related settings. This system has a similar preset called `nametag_using_indicators` which functions essentially the same, but uses a secondary system to add distinction to the ability. Either way, you can choose to edit it to your liking.
 
 ```yaml
   nametag_using_numbers:
@@ -72,13 +72,15 @@ The second `preset:`, `nametag_using_numbers`, controls a majority of the nameta
       nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded%&8/&f%entity-max-health-rounded% %tiered%%heart_symbol% &8&l༻'
 ```
 
-The third `preset:`, `average_challenge`, refers to one of four playtested `_challenge` options which you can easily switch between, or choose to edit the default, or create one that is entirely your own (we recommend copy/pasting another `_challenge` preset and changing the name of the preset to something unique like `epic_challenge`. The `average_challenge` was tested on a vanilla Minecraft server under Normal difficulty, and meant to produce entities that feel like the vanilla Hard difficulty; the `basic_challenge` is an easier version, while `advanced_challenge` and `extreme_challenge` are meant to test even the toughest of players in full enchanted vanilla armors. None of these take into account any customization added to your own server with regards to player abilities (things like McMMO, AureliumSkills, etc. which boost a players damage output or health, or provides non-vanilla enchantments or abilities), so you will want to take that into account when adjusting the difficulty.
+The third preset, `average_challenge`, refers to one of four playtested `_challenge` options which you can easily switch between, or choose to edit the default, or create one that is entirely your own (we recommend copy/pasting another `_challenge` preset and changing the name of the preset to something unique like `epic_challenge`). The `average_challenge` was tested on a vanilla Minecraft server under Normal difficulty, and meant to produce entities that feel like the vanilla Hard difficulty; the `basic_challenge` is an easier version, while `advanced_challenge` and `extreme_challenge` are meant to test even the toughest of players in full enchanted vanilla armors.
 
+None of these take into account any customization added to your own server with regards to player abilities (things like McMMO, AureliumSkills, etc. which boost a players damage output or health, or provides non-vanilla enchantments or abilities), so you will want to take that into account when adjusting the difficulty.
 
-Each of the `_challenge` presets are arranged the same: establishing the `maxLevel:`, establishing the `mulitpliers:`, and then giving details for other systems like `tiered-coloring:` which adjusts the `%tiered%` placeholder within the `nametag_using_numbers` or `nametag_using_indicators` or the `health-indicator:` settings regarding the number of 'indicators' and their value in health points should you choose the later preset. If you want to change the scale of difficulty, where the challenge can get spread out or closer together but not any more difficult, then you can adjust the `maxLevel:`. If you want to actually increase the difficulty of entities, but not change the spread of levels, then you want to adjust the `multipliers:`. As of LM 3.9, you can use the original arrangement for multipliers, which sets the 'percent increase at max level' for the multiplier (for example, `max-health: 5.0` would be a 500% increase when at max level) or you can choose to use the `STACKED` option (for example, `max-health: ['5.0', 'STACKED']` would mean at each level starting with Level 1 to the `maxLevel:`, `5.0` will be added to the health of the entity). 
+Each of the `_challenge` presets are arranged the same: establishing the `maxLevel:`, establishing the `multipliers:`, and then giving details for other systems like `tiered-coloring:` which adjusts the `%tiered%` placeholder within the `nametag_using_numbers` or `nametag_using_indicators`, or the `health-indicator:` settings regarding the number of 'indicators' and their value in health points. There are two means of adjusting the difficulty: if you want to keep the actual challenge the same, but want to change the difference between the levels to be easier or harder, you would simply adjust the `maxLevel:` without adjusting the `multipliers:`; this would spread or shrink the multiplier over a different level range, from one to the current `maxLevel:`. If you want to adjust the actual difficulty of the entities, you need only adjust the `multipliers:` first to determine how difficult your entities will be; once you are satisfied, then you can adjust the `maxLevel:` to spread or shrink that difference over the level range. 
 
+As of `LM 3.9`, you can use the original arrangement for multipliers, which sets the 'percent increase at max level' for the multiplier (for example, `max-health: 5.0` would be a 500% increase when at max level); or you can choose to use the `STACKED` option, which simply adds a value to each multiplier at each level increase (for example, `max-health: ['5.0', 'STACKED']` would mean at each level starting with Level 1 to the `maxLevel:`, `5.0` will be added to the health of the entity). 
 
-With the `tiered-coloring:` settings, these allow you to set the color of the `%tiered%` placeholder used in the nametag systems. Refer to the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Apply-Settings) for how to use this system.
+With `tiered-coloring:`, you can set the color of the `%tiered%` placeholder used in the nametag systems. Refer to the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Apply-Settings) for how to use this system.
 
 ```yaml
   average_challenge:
@@ -113,7 +115,7 @@ With the `tiered-coloring:` settings, these allow you to set the color of the `%
         merge: true
 ```
 
-Now that we've told LevelledMobs WHERE it can level entities, and HOW MUCH it should level entities, we need to tell it HOW to level them. Finally with the fourth `preset:` called `weighted_random_Levelling`, we tell LevelledMobs that it should select a level to apply to entities by making the highest level the least likely, and the lowest level the most likely. The other options and how to use them are detailed further in the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Strategies). 
+At this point we have told LevelledMobs where it can level entities, and the we told it what the level range was and how difficult the entities will be. Now we need to tell it how to assign these levels to the entities. With the fourth preset called `weighted_random_Levelling`, we tell LevelledMobs that it should select a level to apply to entities by making the highest level the least likely, and the lowest level the most likely. The other options and how to use them are detailed further in the [wiki](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Strategies). 
 
 ```yaml
   weighted_random_Levelling:
@@ -123,16 +125,20 @@ Now that we've told LevelledMobs WHERE it can level entities, and HOW MUCH it sh
       weighted-random: true
 ```
 
-You can choose to simply edit the presets of the same name above to make changes to the default rule of your worlds (for example, instead of changing to `advanced_challenge` to get a world with entities from 1-50 levels, you can simply edit `average_challenge` from 25 to 50). You can create your own presets with unique names to be used elsewhere (for example, you could craft a similar preset to `average_challenge` called `epic_challenge` and give it unique values). You can disable one preset and exchange it for another preset of the same type (for example, you could disable `weighted_random_Levelling` and replace it with `spawn_Levelling` to use the spawn distance to determine levels).
+You can choose to edit the presets of the same name above to make changes to the default rule of your worlds (for example, instead of changing to `advanced_challenge` to get a world with entities from 1-50 levels, you can simply edit the `maxLevel:` value under the `average_challenge` preset from the default of 25 to 50).
 
-There are also special presets which start with `lvl-mod_` which are addon systems that adjust the level of an entity AFTER it has been assigned by another Levelling strategy. For example, `lvl-mod_player-variable` refers to a system which adjusts the level of an entity based on a variable produced by the nearest player. `lvl-mod_apply-variance` adds a random plus or minus to a level; `lvl-mod_spawn-blended` adds a height metric to the `spawn_Levelling` preset should it also be enabled.
+You can create your own presets with unique names to be used elsewhere (for example, you could craft a similar preset to `average_challenge` called `epic_challenge` and give it unique values).
+
+You can disable one preset and exchange it for another preset of the same type (for example, you could disable `weighted_random_Levelling` and replace it with `spawn_Levelling` to use the spawn distance to determine levels).
+
+There are also special presets which start with `lvl-mod_` which represent various addon systems that adjust the level of an entity AFTER it has been assigned by a Levelling strategy. For example, `lvl-mod_player-variable` refers to a system which adjusts the level of an entity based on a variable produced by the nearest player; `lvl-mod_apply-variance` adds a random plus or minus to a level; `lvl-mod_spawn-blended` adds a height metric to the `spawn_Levelling` preset should it also be enabled.
 
 
 ***
 
 **Wow that's a huge text wall!**
 
-And that was just describing the Presets section! But don't worry, if you've made it this far, you're more than 85% of the way to the finish line! All that remains are the various conditions and settings which did not necessarily fit within a preset under the `default-rule:`. While you do not have to use the `presets:`; you could simply include all of the pertinent conditions and levelling strategies line by line in the `default-rule:`; we find that using the presets make things significantly easier to manage; especially if you intend to further customize the plugin within the Custom Rules.
+And that was just describing much of the Presets section! But don't worry, if you've made it this far, you're more than 85% of the way to the finish line! All that remains are the various conditions and settings which did not necessarily fit within a preset under the `default-rule:`, all of which are described in detail in their respective wiki sections for Conditions, Strategies, and Apply-Settings. While you do not have to use the `presets:`; you could simply include all of the pertinent conditions and levelling strategies line by line in the `default-rule:`; we find that using the presets make things significantly easier to manage; especially if you intend to further customize the plugin within the Custom Rules.
 
 
 ***
@@ -148,7 +154,7 @@ From here you can continue adding Custom Rules by establishing a set of conditio
 
 **The End is Near: Custom Drops**
 
-You've finally made it to the end: our Custom Drops system allows you to set a wide variety of vanilla items alongside many 3rd party plugin items which are synced to our optional `LM_ITEMS` plugin. You can also use `NBT-API` to craft custom items internally by directly setting NBT data on the item. 
+You've finally made it to the end: our Custom Drops system allows you to set a wide variety of vanilla items alongside many 3rd party plugin items which are synced to our optional `LM_ITEMS` [plugin](https://www.spigotmc.org/resources/lm-items.102081/). You can also use the `NBT-API` [plugin](https://www.spigotmc.org/resources/nbt-api.7939/) to craft custom items internally by directly setting NBT data on the item. 
 
 There is far too much to explain in detail here, especially when there is an entire section of the wiki dedicated to it. But for those wanting a solid library of examples, look no further than the [Sample Custom Drops page](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-CustomDrops), which includes over three thousand lines of custom drops which are free to copy and modify to suite your needs. This helps to demonstrate the power and ability of these systems (the sample files use the Drop Table system within Custom Drops; it is recommended to implement these tables [via the following method](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-Custom-Rules#using-drop-tables-with-custom-rules), as it gives you the combined strength of the Custom Drops modifiers/conditions, and the Custom Rules conditions).
 
