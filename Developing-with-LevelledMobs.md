@@ -36,6 +36,44 @@ You may view the [javadocs](https://lokka30.github.io/LevelledMobs/) we have com
 
 These show our code documentation which we are gradually improving.
 
+# Integrating Into Custom Drops
+
+If you want to integrate your plugin directly into LM's custom drop system, we have an API for it.
+Sample code is below.
+
+```java
+    private void testCustomDrops(){
+        ItemStack itemStack = new ItemStack(Material.NETHERITE_SWORD);
+        ItemMeta meta = itemStack.getItemMeta();
+        assert meta != null;
+        meta.setDisplayName("Cool Netherite Sword");
+        meta.setLore(List.of("Created via API"));
+        itemStack.setItemMeta(meta);
+
+        // https://arcaneplugins.github.io/LevelledMobs/3.9.3/me/lokka30/levelledmobs/LevelledMobs.html
+        LevelledMobs lm = LevelledMobs.getInstance();
+
+        // https://arcaneplugins.github.io/LevelledMobs/3.9.3/me/lokka30/levelledmobs/customdrops/CustomDropItem.html
+        CustomDropItem customDropItem = new CustomDropItem(lm); // must pass instance to LevelledMobs main class
+        customDropItem.setItemStack(itemStack);
+
+        // these options correspond to many of the item specific options shown here:
+        // https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---customdrops.yml
+        customDropItem.chance = 1.0F;
+        customDropItem.equippedSpawnChance = 1.0F;
+
+        // https://arcaneplugins.github.io/LevelledMobs/3.9.3/me/lokka30/levelledmobs/customdrops/CustomDropInstance.html
+        final CustomDropInstance customDropInstance = new CustomDropInstance(EntityType.ZOMBIE);
+        customDropInstance.customItems.add(customDropItem);
+        // mob specific options can be set on customDropInstance
+
+        lm.customDropsHandler.externalCustomDrops.addCustomDrop(customDropInstance);
+        // the drop is now registered just as if it were in customdrops.yml
+
+        main.getLogger().info("Added a new drop for zombie");
+    }
+```
+
 ***
 
 If you need assistance in using LevelledMobs with your plugin, please contact us! :)
