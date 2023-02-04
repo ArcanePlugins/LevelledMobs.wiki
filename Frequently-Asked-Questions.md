@@ -739,6 +739,29 @@ Use PenalBuffalo's [LM Items](https://www.spigotmc.org/resources/lm-items.102081
 
 </details>
 
+## How can I increase the health of mobs past `2048`?
+
+<details>
+<summary>See answer</summary>
+
+LevelledMobs does not limit this value, it's your server software.
+
+In `spigot.yml`, increase the attribute max values:
+
+```yaml
+  attribute:
+    maxHealth:
+      max: 2048.0
+    movementSpeed:
+      max: 2048.0
+    attackDamage:
+      max: 2048.0
+```
+
+Note that Minecraft's attribute system was not designed for insanely high values, be careful if you are going to raise the limits very high.
+
+</details>
+
 
 ## Your question not listed?
 Please ask our staff on the
