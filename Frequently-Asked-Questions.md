@@ -279,11 +279,17 @@ default-rule:
 
 *Comment* out the levelling system you *don't* want to use, and *uncomment* the one you *want* to use.
 
+> In YAML (`.yml`) files - the ones used in just about every plugin configuration - *commenting* refers to making a particular line begin with the `#` (hashtag) character. When the plugin reads the file, it ignores these comment lines.
+>
+> *'Why comment the line?'*: This allows you to keep the line without removing it, so you can easily re-enable the levelling strategy later.
+
 Make sure you have one (1) nametag preset enabled, and one (1) challenge preset enabled, and one (1) levelling strategy enabled for this default rule.
 
 Afterwards, run `/lm reload` or restart your server, so that your changes apply.
 
-Note that existing mobs will not have their levels changed. You can run `/lm rules force_all` to force a rules evaluation for all entities in all worlds, taking any changes that have been made into account. You may alternatively choose to run `/lm kill all * /nodrops` in order to kill all levelled entities in all worlds without causing them to make any drops as well, allowing new ones to spawn into the world naturally.
+> **Note:** Existing mobs will not have their levels changed. You can run `/lm rules force_all` to force a rules evaluation for all entities in all worlds, taking any changes that have been made into account. You may alternatively choose to run `/lm kill all * /nodrops` in order to kill all levelled entities in all worlds without causing them to make any drops as well, allowing new ones to spawn into the world naturally.
+
+> **Note:** Blended levelling requires Spawn-Distance Levelling to be enabled alongside it.
 
 </details>
 
