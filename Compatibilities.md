@@ -141,6 +141,11 @@ This does not mean that they are **fully** incompatible - please read the descri
         <td>Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b> in your stacker plugin as these can break LM's name-tags and custom drop system. RoseStacker is recommended if you need stacking because it is performant and very configurable.</td>
     </tr>
     <tr>
+        <td>ModelEngine + MythicMobs</td>
+        <td>🟠 High</td>
+        <td>While we provide support for MythicMobs entities, if those entities have been modified by ModelEngine to produce unique entities, then LevelledMobs will not be able to correctly identify the entity and will not be able to apply an accurate nametag or all vital levelling information.</td>
+    </tr>
+    <tr>
         <td>PerWorldPlugins</td>
         <td>🔴 Very High</td>
         <td>PerWorldPlugins breaks a lot of things, both in LevelledMobs and many, many other plugins. LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PWP for LevelledMobs. You can run PWP and LM together on a server, just do not use PWP to manage LevelledMobs at all.</td>
