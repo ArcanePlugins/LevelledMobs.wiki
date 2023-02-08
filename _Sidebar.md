@@ -18,6 +18,7 @@
     *   [Conditions](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions)
     *   [Strategies](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies)
     *   [Apply-Settings](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Apply-Settings)
+    *   [Understanding the Default Rules](https://github.com/ArcanePlugins/LevelledMobs/wiki/Understanding-the-Default-Config)
     *   [Sample Custom Rules](https://github.com/lokka30/LevelledMobs/wiki/Sample-Custom-Rules)
 *   [⚔ Custom Drops (customdrops.yml)](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
     *   [Sample CustomDrops](https://github.com/lokka30/LevelledMobs/wiki/Sample-CustomDrops)
