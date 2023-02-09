@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs v3.9.0
+This page was last updated for LevelledMobs 3.9.3 b735
 ```
 
 ***
@@ -121,14 +121,19 @@ This does not mean that they are **fully** incompatible - please read the descri
         <th>Description</th>
     </tr>
     <tr>
+        <td>mcMMO</td>
+        <td>🟢 Low</td>
+        <td>mcMMO has a health bar function you'll need to disable, it causes visual issues with LM's name-tags.</td>
+    </tr>
+    <tr>
         <td>'Health bar in nametag' plugins</td>
         <td>🟡 Medium</td>
         <td>Plugins that mess with nametags such as health bar plugins conflict with LevelledMobs. Either disable their feature(s) or disable our nametags. Consider using boss-bar or action-bar health indication plugins instead.</td>
     </tr>
     <tr>
-        <td>mcMMO</td>
-        <td>🟢 Low</td>
-        <td>mcMMO has a health bar function you'll need to disable, it causes visual issues with LM's name-tags.</td>
+        <td>ModelEngine</td>
+        <td>🟡 Medium</td>
+        <td>Packets sent by LevelledMobs appear to be overridden by ModelEngine; which means that LevelledMobs is not able to display it's nametag on those entities. Entities are still levelled according to the rules associated with that entitytype/plugin combination.</td>
     </tr>
     <tr>
         <td>Plugins which adjust mob attributes (and don't have an internal/external compatibility layer)</td>
@@ -139,11 +144,6 @@ This does not mean that they are **fully** incompatible - please read the descri
         <td>'Mob Stacker' plugins</td>
         <td>🟠 High</td>
         <td>Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b> in your stacker plugin as these can break LM's name-tags and custom drop system. RoseStacker is recommended if you need stacking because it is performant and very configurable.</td>
-    </tr>
-    <tr>
-        <td>ModelEngine</td>
-        <td>🟠 High</td>
-        <td>LevelledMobs packets seem to be overridden by ModelEngine, so this means that LM is unable to display its nametags on ModelEngine mobs levelled by LM. Everything else works with ModelEngine mobs except for nametags.</td>
     </tr>
     <tr>
         <td>PerWorldPlugins</td>
