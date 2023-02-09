@@ -27,6 +27,7 @@ If you have already begun editing your configuration files, and you have made a 
 **No errors? Great! Now: Understanding the Rules file.**
 
 If you have just installed the plugin and have no errors in the console during startup or while running, then LevelledMobs should be ready to go out-of-the-box.
+There is a general description of each system provided [here](https://github.com/ArcanePlugins/LevelledMobs/wiki/Understanding-the-Default-Config), but a more detailed description can be found below.
 To understand how the Rules file works, I will explain how the default settings are set and selected. Firstly, the Rules file is broken into three distinct sections: `presets:`, `default-rule:`, and `custom-rules:`. The `presets:` section includes a wide variety of different systems separated into presets given their own names. For example, the presets that are used in a default configuration are named `allowed_worlds`, `weighted_random_Levelling`, `average_challenge`, and `nametag_using_numbers`. You'll notice many others which are preconfigured and ready to use should you want to switch between them. 
 
 Below the `presets:` section sits the `default-rule:`. Here is where you tell LevelledMobs the core set of levelled entities and the conditions under which they will level. As I said a moment before, in the default configuration we use the `presets:` called `allowed_worlds`, `weighted_random_Levelling`, `average_challenge`, and `nametag_using_numbers`. You can see that those are enabled alongside a list of other disabled presets:
