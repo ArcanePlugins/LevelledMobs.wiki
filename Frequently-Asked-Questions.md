@@ -224,6 +224,70 @@ Make sure `allowed-list` line starts with the YAML comment symbol (`#`) so it is
 
 </details>
 
+## How do I make Mob X a levelled mob?
+
+### Also: Why are baby zombies, wardens, etc. not levelled?
+
+<details>
+<summary>See answer</summary>
+
+By default, the following mobs are not levelled:
+
+- Passive Mobs
+- Baby Mobs (baby zombies, etc)
+- Ravagers, Ender Dragons, Withers, Wardens
+- Villagers, Zombie Villagers, Wandering Traders
+- Phantoms and Bats
+
+> **Note**: Mobs from spawners are also not levelled by default, we
+have answered how to change this in another answer on the FAQ Wiki page.
+
+Around line `399` in `rules.yml`, you should see something like this:
+
+```yaml
+custom-rules:
+  - enabled: true
+    name: 'CR - NoLevel All Passive + EntityTypes'
+    use-preset: allowed_worlds
+    conditions:
+      entities:
+        allowed-groups: [ 'all_passive_mobs' ]
+        allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+    apply-settings:
+      maxLevel: 0
+```
+
+To make passive mobs levelled, change:
+
+```yaml
+allowed-groups: [ 'all_passive_mobs' ]
+```
+
+to:
+
+```yaml
+allowed-groups: []
+```
+
+To make one of the non-levelled mob types levelled, simply remove
+it from the `allowed-list` line. For example, to make baby mobs
+levelled, change:
+
+```yaml
+allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+```
+
+to:
+
+```yaml
+allowed-list: [ 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
+```
+
+How this area of rules.yml works by default, is that any mobs that pass the condition check (which checks their Entity Type e.g. `WITHER_SKELETON`),
+are set to 'Level 0', i.e., they have no level.
+
+</details>
+
 ## What levelling systems are available?
 
 <details>
@@ -610,68 +674,6 @@ This will make all mobs from Monster Spawners have a level.
 
 </details>
 
-## How do I make Mob X a levelled mob?
-
-<details>
-<summary>See answer</summary>
-
-By default, the following mobs are not levelled:
-
-- Passive Mobs
-- Baby Mobs (baby zombies, etc)
-- Ravagers, Ender Dragons, Withers, Wardens
-- Villagers, Zombie Villagers, Wandering Traders
-- Phantoms and Bats
-
-> **Note**: Mobs from spawners are also not levelled by default, we
-have answered how to change this in another answer on the FAQ Wiki page.
-
-Around line `399` in `rules.yml`, you should see something like this:
-
-```yaml
-custom-rules:
-  - enabled: true
-    name: 'CR - NoLevel All Passive + EntityTypes'
-    use-preset: allowed_worlds
-    conditions:
-      entities:
-        allowed-groups: [ 'all_passive_mobs' ]
-        allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-    apply-settings:
-      maxLevel: 0
-```
-
-To make passive mobs levelled, change:
-
-```yaml
-allowed-groups: [ 'all_passive_mobs' ]
-```
-
-to:
-
-```yaml
-allowed-groups: []
-```
-
-To make one of the non-levelled mob types levelled, simply remove
-it from the `allowed-list` line. For example, to make baby mobs
-levelled, change:
-
-```yaml
-allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-```
-
-to:
-
-```yaml
-allowed-list: [ 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-```
-
-How this area of rules.yml works by default, is that any mobs that pass the condition check (which checks their Entity Type e.g. `WITHER_SKELETON`),
-are set to 'Level 0', i.e., they have no level.
-
-</details>
-
 ## How do I exclude nametagged mobs from levelling?
 
 <details>
@@ -745,7 +747,7 @@ Use PenalBuffalo's [LM Items](https://www.spigotmc.org/resources/lm-items.102081
 
 </details>
 
-## How can I increase the health of mobs past `2048`?
+## How can I increase attributes (e.g. health) of mobs past 2048?
 
 <details>
 <summary>See answer</summary>
