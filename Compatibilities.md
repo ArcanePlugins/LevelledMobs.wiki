@@ -4,15 +4,19 @@ This page was last updated for LevelledMobs 3.9.3 b735
 
 ***
 
-In this Wiki page, we aim to inform server owners of which server configurations are guaranteed to work and which ones aren't.
+In this Wiki page, you'll find out if your server is compatible with LevelledMobs.
 
-> There are very few plugins that are incompatible with LevelledMobs. If a plugin of concern is not listed below as compatible or incompatible, feel free to [contact us](https://www.discord.io/arcaneplugins) if you are unsure about its intercompatibility with LevelledMobs.
+> **Note:** *"Supported"* refers to whether or not the LevelledMobs support staff are willing to help you out with issues with the plugin.
 
-***
+> **Note:** *"Compatibility"* refers to what degree the LevelledMobs plugin can run without issues or missing features.
 
-# Minecraft versions
+# Minecraft Versions
 
-We will not support or guarantee stability for any server owners who choose to run LevelledMobs on unsupported Minecraft versions.
+**Minecraft versions which are *not* listed in the table below are *not* compatible or supported.**
+
+> **Note:** *Not running the latest Minecraft version?* You're missing out on a large pool of potential players, exploit patches, bug fixes, new features, performance improvements, plugin availability, plugin support, and community support. Get updated. ;)
+
+> **Warning:** `LM v4.0.0`, a future revamp version of LevelledMobs, will require at least `MC v1.18.2`. We are considering raising this requirement to `MC v1.19.4`.
 
 <table width="100%">
     <tr>
@@ -34,49 +38,35 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td>
-Compatibility and support for 1.18.2 may (unlikely) cease in LM v4.
-        </td>
+        <td></td>
     </tr>
     <tr>
         <td>1.17.1</td>
         <td>🟢</td>
-        <td>🟡</td>
+        <td>🟢</td>
         <td>17</td>
         <td>
-Compatibility and support for 1.17.1 <u>will</u> cease in LM v4.
-<br/>
-Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
+            You'll need to install the <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> plugin too.
+        </td>
     </tr>
     <tr>
         <td>1.16.5</td>
         <td>🟢</td>
-        <td>🟡</td>
+        <td>🟢</td>
         <td>17</td>
         <td>
-Compatibility and support for 1.16.5 <u>will</ul> cease in LM v4.
-<br/>
-Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.
-<br/>
-If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.
-<i>Our support staff cannot assist you with Java version issues.</i>
+            You'll need to install the <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> plugin too.
+            <br/>
+            If your PaperMC server isn't starting due to the Java version, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.
+            <br />
+            <i>Our support staff cannot assist you with Java version issues.</i>
         </td>
     </tr>
-    <tr>
-        <td>1.15.2 and older</td>
-        <td>🔴</td>
-        <td>🔴</td>
-        <td>N/A</td>
-        <td>
-Ancient versions! LevelledMobs utilises newer Minecraft features added by Mojang, so these are not compatible or supported.
-        </td>
-    </tr>
-  </table>
+</table>
 
-# Server software
+# Server Software
 
-Users may only receive support if they are running server software which is listed below.
-<u>No other server software is supported.</u>
+**Server software which is *not* listed in the table below is *not* supported (nor guaranteed to be compatible).**
 
 <table width="100%">
     <tr>
@@ -101,34 +91,50 @@ Users may only receive support if they are running server software which is list
         <td>SpigotMC</td>
         <td>🟡</td>
         <td>🟢</td>
-        <td>Slightly limited compatibility. Consider <a href="https://papermc.io/">switching to PaperMC</a> for full compatibility (and a much faster server).</td>
+        <td>
+            Slightly limited compatibility; some features in LM require <a href="https://papermc.io/">PaperMC</a> (or a derivative/fork).
+        </td>
     </tr>
 </table>
 
-## Don't use "Mods + Plugins" server software!
+### Do not use 'Hybrid' server software!
 
-Mohist, Cauldron, Magma, etc - these are NOT supported whatsoever by LevelledMobs support staff.
+> **Note:** 'Hybrid' server software means that the server software can run Bukkit plugins in addition to Forge/Fabric mods.
 
-**The Bukkit API was never written to accommodate mods**, with [all of the hacky methods](https://essentialsx.net/do-not-use-mohist.html) used to try get around this, lots of things get broken in ways which are very difficult for plugin developers to track down. We've come across multiple server owners with very quirky bugs, which were found to be caused by the mod+plugin server software.
+Mohist, Arclight, Cauldron, Magma, and so on, are <b>not supported whatsoever</b> by LevelledMobs support staff.
 
-LevelledMobs is not alone in not supporting the usage of server software which try to squeeze Bukkit and mods (forge, fabric, etc) into the same server.
+<details>
+<summary>Why?..</summary>
 
-# Java versions
+**The Bukkit API was never written to accommodate mods**, with [all of the hacky methods](https://essentialsx.net/do-not-use-mohist.html) used to try get around this, lots of things get broken in ways which are very difficult for plugin developers to track down. We've come across a handful of server owners with very weird bugs, which were found to be caused by the 'hybrid' server software.
 
-* Java 17, or newer, is required. Only MC 1.16 and MC 1.17 servers will need to make sure they're satisfying this requirement, as MC 1.18+ requires Java 17+ to run at all.
+LevelledMobs is not alone in refusing to support hybrid server software. [Even EssentialsX denounces them.](https://essentialsx.net/do-not-use-mohist.html).
 
-* Having trouble updating Java?
-  * If you're with a hosting provider, kindly ask them for assistance.
-  * If you're self-hosting, shut down any processes using Java (i.e., your servers), uninstall the old Java version, then install the new Java, and finally restart your machine. Run `java -version` to check that you are running the new version.
-    * If this doesn't work out, try to find answers on the internet.
-    * <b><u>LevelledMobs support can't help you with Java installations; this is out-of-scope for us.</u></b>
+</details>
 
-# LevelledMobs versions
+# Java Versions
 
-We will **only** support users running the **latest** release or dev build of LevelledMobs. By running an outdated version you are not only missing out on features, but also various enhancements such as bug fixes and performance upgrades. If there is anything that is stopping you from updating, please let us know so we can help you out. Usually, it's an invalid concern, so don't be afraid to ask us.
+If you're running `MC v1.17` or `MC v1.16`, you'll need to install Java 17 (or newer) to run LevelledMobs.
 
-# **Incompatible** plugins
-This does not mean that they are **fully** incompatible - please read the descriptions.
+
+> **Note:** LevelledMobs support can't help you with managing your Java installations. There are loads of free online tutorials.
+
+# LevelledMobs Versions
+
+We will **only** support users running the **latest** release or dev build of LevelledMobs.
+
+By running an outdated version you are not only missing out on features, but also various enhancements such as bug fixes and performance upgrades.
+
+<details>
+<summary>But I don't want to update LevelledMobs!</summary>
+
+If there is anything that is stopping you from updating, please let us know so we can help you out. Usually, we find these users have invalid or easily resolvable concerns. Reach out to our support staff! :)
+
+</details>
+
+# <u>Incompatible</u> Plugins
+
+<b><u>This does not mean that all of these plugins are <i>fully</i> incompatible... read their descriptions.</u></b>
 
 <table>
     <tr>
@@ -139,53 +145,69 @@ This does not mean that they are **fully** incompatible - please read the descri
     <tr>
         <td>mcMMO</td>
         <td>🟢 Low</td>
-        <td>mcMMO has a health bar function you'll need to disable, it causes visual issues with LM's name-tags.</td>
-    </tr>
-    <tr>
-        <td>'Health bar in nametag' plugins</td>
-        <td>🟡 Medium</td>
-        <td>Plugins that mess with nametags such as health bar plugins conflict with LevelledMobs. Either disable their feature(s) or disable our nametags. Consider using boss-bar or action-bar health indication plugins instead.</td>
+        <td>
+            mcMMO has a health bar function you'll need to disable. It causes visual issues with LM's nametags.
+        </td>
     </tr>
     <tr>
         <td>ModelEngine</td>
         <td>🟡 Medium</td>
-        <td>Packets sent by LevelledMobs appear to be overridden by ModelEngine; which means that LevelledMobs is not able to display it's nametag on those entities. Entities are still levelled according to the rules associated with that entitytype/plugin combination.</td>
+        <td>
+            LevelledMobs' nametag packets are overridden by ModelEngine, so those mobs will be levelled but they won't have a nametag. We can't solve this on our end.
+            </br>
+            Some users have found interesting workarounds to get it working correctly.
+        </td>
     </tr>
     <tr>
-        <td>Plugins which adjust mob attributes (and don't have an internal/external compatibility layer)</td>
-        <td>🟠 High</td>
-        <td>Any plugins that will adjust levelled mobs' attributes may conflict - e.g., highly excessive movement speed and so on. It's rare anyone has a plugin installed that will do this, but if you do, please ensure it is compatible with LevelledMobs (ask their developer). We provide a compatibiity layer for MythicMobs, EliteMobs, and some of the other popular plugins (see below).</td>
+        <td>HoloMobHealth <i>(and any other nametag health bar plugins)</i></td>
+        <td>🟡 Medium</td>
+        <td>
+            Just like mcMMO, the health bars cause visual issues with LM's nametags. You'll need to disable the feature or remove that plugin.
+            <br />
+            You may want to consider using a boss bar or action bar health system instead.
+        </td>
     </tr>
     <tr>
-        <td>'Mob Stacker' plugins</td>
-        <td>🟠 High</td>
-        <td>Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b> in your stacker plugin as these can break LM's name-tags and custom drop system. RoseStacker is recommended if you need stacking because it is performant and very configurable.</td>
+        <td>Stacker Plugins</td>
+        <td>🔴 Very High</td>
+        <td>
+            Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b>
+            in your stacker plugin as these can break LM's name-tags and custom drop system.
+            <br />
+            We recommend RoseStacker if you want stacking, since it can be configured to disable mob stacking.
+        </td>
     </tr>
     <tr>
         <td>PerWorldPlugins</td>
         <td>🔴 Very High</td>
-        <td>PerWorldPlugins breaks a lot of things, both in LevelledMobs and many, many other plugins. LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PWP for LevelledMobs. You can run PWP and LM together on a server, just do not use PWP to manage LevelledMobs at all.</td>
+        <td>
+            PerWorldPlugins breaks a *ton* of plugins, including LevelledMobs.
+            <br />
+            LevelledMobs has per-world functionality via the Rules System, it is entirely pointless to use PerWorldPlugins for LevelledMobs.
+            <br />
+            You can run PWP and LM together on a server, just do not use PWP to manage the LevelledMobs plugin.
+        </td>
     </tr>
 </table>
 
 ***
 
-# **Compatible** plugins
-We have specifically tested the following plugins, with positive results, and may have included our own integrations to provide compatibility:
+# <u>Compatible</u> (and integrated) plugins
 
-## Selection of plugins that also modify mobs
-LM integrates with several plugins which then allow you to stop LevelledMobs from levelling mobs that belong to such other plugins. These are:
-* MythicMobs
-* InfernalMobs
-* EliteMobs
-* Shopkeepers
-* Citizens
-* DangerousCaves 2
-* EcoBosses
-* SimplePets
+## We provide an integration for these plugins:
 
-We usually forget to update this list, there may be a few missing plugins. Ask us if you're unsure!
+- `MythicMobs`
+- `InfernalMobs`
+- `EliteMobs`
+- `Shopkeepers`
+- `Citizens`
+- `DangerousCaves 2`
+- `EcoBosses`
+- `SimplePets`
 
-## The following plugins support and integrate with LevelledMobs:
-* [MobHunting](http://www.spigotmc.org/resources/mobhunting.3582/)
-* [Money From Mobs](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/)
+Most of these integrations exist so that LevelledMobs, by default, won't make mobs from those plugins become levelled ones.
+
+## Plugins which provide an integration for LM:
+
+- [`MobHunting`](http://www.spigotmc.org/resources/mobhunting.3582/): earn more money from killing higher level mobs
+- [`Money From Mobs`](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/): earn more money from killing higher level mobs
