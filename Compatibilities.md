@@ -80,13 +80,25 @@ We support users running mainstream server software, as indicated below.
         <th>Comment</th>
     </tr>
     <tr>
-        <td>PaperMC</td>
+        <td>Paper</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>Reference server software</td>
     </tr>
     <tr>
-        <td>SpigotMC</td>
+        <td>Purpur</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Pufferfish</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Spigot</td>
         <td>🟡</td>
         <td>🟢</td>
         <td>Slightly limited compatibility. Consider <a href="https://papermc.io/">switching to PaperMC</a> for full compatibility (and a much faster server).</td>
