@@ -194,7 +194,7 @@ If there is anything that is stopping you from updating, please let us know so w
 
 # <u>Compatible</u> (and integrated) plugins
 
-## We provide an integration for these plugins:
+### We provide an integration for these plugins:
 
 - `MythicMobs`
 - `InfernalMobs`
@@ -207,7 +207,7 @@ If there is anything that is stopping you from updating, please let us know so w
 
 Most of these integrations exist so that LevelledMobs, by default, won't make mobs from those plugins become levelled ones.
 
-## Plugins which provide an integration for LM:
+### Plugins which provide an integration for LM:
 
 - [`MobHunting`](http://www.spigotmc.org/resources/mobhunting.3582/): earn more money from killing higher level mobs
 - [`Money From Mobs`](https://www.spigotmc.org/resources/money-from-mobs-1-12-1-17.79137/): earn more money from killing higher level mobs
