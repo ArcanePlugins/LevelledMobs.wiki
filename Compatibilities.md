@@ -27,7 +27,7 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
-        <td></td>
+        <td>Reference version; recommended</td>
     </tr>
     <tr>
         <td>1.18.2</td>
@@ -35,7 +35,8 @@ We will not support or guarantee stability for any server owners who choose to r
         <td>🟢</td>
         <td>17</td>
         <td>
-If you're not running PaperMC (or a derivative), you'll need to install <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> as well.</td>
+Compatibility and support for 1.18.2 may (unlikely) cease in LM v4.
+        </td>
     </tr>
     <tr>
         <td>1.17.1</td>
@@ -43,7 +44,7 @@ If you're not running PaperMC (or a derivative), you'll need to install <a href=
         <td>🟡</td>
         <td>17</td>
         <td>
-Reduced support: compatibility will be dropped in LM v4.0.
+Compatibility and support for 1.17.1 <u>will</u> cease in LM v4.
 <br/>
 Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.</td>
     </tr>
@@ -53,24 +54,29 @@ Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">Protocol
         <td>🟡</td>
         <td>17</td>
         <td>
-Reduced support: compatibility will be dropped in LM v4.0.
+Compatibility and support for 1.16.5 <u>will</ul> cease in LM v4.
 <br/>
 Requires <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a>.
 <br/>
-If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.</td>
+If your PaperMC server isn't starting, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.
+<i>Our support staff cannot assist you with Java version issues.</i>
+        </td>
     </tr>
     <tr>
         <td>1.15.2 and older</td>
         <td>🔴</td>
         <td>🔴</td>
         <td>N/A</td>
-        <td>Server software in older Minecraft versions do not contain the code required by LevelledMobs to run.</td>
+        <td>
+Ancient versions! LevelledMobs utilises newer Minecraft features added by Mojang, so these are not compatible or supported.
+        </td>
     </tr>
   </table>
 
 # Server software
 
-We support users running mainstream server software, as indicated below.
+Users may only receive support if they are running server software which is listed below.
+<u>No other server software is supported.</u>
 
 <table width="100%">
     <tr>
@@ -80,48 +86,46 @@ We support users running mainstream server software, as indicated below.
         <th>Comment</th>
     </tr>
     <tr>
-        <td>Paper</td>
+        <td>PaperMC</td>
         <td>🟢</td>
         <td>🟢</td>
-        <td>Reference server software</td>
+        <td>Reference software; recommended</td>
     </tr>
     <tr>
-        <td>Purpur</td>
+        <td>PurpurMC</td>
         <td>🟢</td>
         <td>🟢</td>
         <td></td>
     </tr>
     <tr>
-        <td>Pufferfish</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>Spigot</td>
+        <td>SpigotMC</td>
         <td>🟡</td>
         <td>🟢</td>
         <td>Slightly limited compatibility. Consider <a href="https://papermc.io/">switching to PaperMC</a> for full compatibility (and a much faster server).</td>
     </tr>
 </table>
 
-## 'Forge/Fabric on Bukkit' Software is not supported!
+## Don't use "Mods + Plugins" server software!
 
-Mohist, Cauldron, Magma, etc - these are NOT supported whatsoever. Bukkit was never written to accommodate mods, with [all of the hacky methods](https://essentialsx.net/do-not-use-mohist.html) used to try get around this, lots of things get broken in ways which are very difficult for plugin developers to track down.
+Mohist, Cauldron, Magma, etc - these are NOT supported whatsoever by LevelledMobs support staff.
+
+**The Bukkit API was never written to accommodate mods**, with [all of the hacky methods](https://essentialsx.net/do-not-use-mohist.html) used to try get around this, lots of things get broken in ways which are very difficult for plugin developers to track down. We've come across multiple server owners with very quirky bugs, which were found to be caused by the mod+plugin server software.
+
+LevelledMobs is not alone in not supporting the usage of server software which try to squeeze Bukkit and mods (forge, fabric, etc) into the same server.
 
 # Java versions
 
-* Java 17 or newer is required. This only affects 1.16 and 1.17 servers, as 1.18+ servers already have Java 17+ installed.
+* Java 17, or newer, is required. Only MC 1.16 and MC 1.17 servers will need to make sure they're satisfying this requirement, as MC 1.18+ requires Java 17+ to run at all.
 
 * Having trouble updating Java?
   * If you're with a hosting provider, kindly ask them for assistance.
   * If you're self-hosting, shut down any processes using Java (i.e., your servers), uninstall the old Java version, then install the new Java, and finally restart your machine. Run `java -version` to check that you are running the new version.
     * If this doesn't work out, try to find answers on the internet.
-    * LevelledMobs support can't help you with Java installations; this is out-of-scope for us.
+    * <b><u>LevelledMobs support can't help you with Java installations; this is out-of-scope for us.</u></b>
 
 # LevelledMobs versions
 
-We will **only** support users running the **latest** release or dev build of LevelledMobs. By running an outdated version you are not only missing out on features, but also various enhancements such as bug fixes and performance upgrades. If there is anything that is stopping you from updating, please let us know so we can help you out.
+We will **only** support users running the **latest** release or dev build of LevelledMobs. By running an outdated version you are not only missing out on features, but also various enhancements such as bug fixes and performance upgrades. If there is anything that is stopping you from updating, please let us know so we can help you out. Usually, it's an invalid concern, so don't be afraid to ask us.
 
 # **Incompatible** plugins
 This does not mean that they are **fully** incompatible - please read the descriptions.
