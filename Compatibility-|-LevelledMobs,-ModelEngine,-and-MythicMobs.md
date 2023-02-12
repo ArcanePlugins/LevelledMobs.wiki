@@ -16,6 +16,12 @@
 
 ---
 
+### **Confirmed issues:**
+
+* Player Levelling does not update the nametag correctly, so should not be used with this work-around.
+
+---
+
 ### Step One: Installation and Setup
 
 The first step is to make sure you have all three of the above mentioned plugins installed on your server successfully without errors during startup in console. This step is often overlooked and will result in frusturation and anger later if you do not double check!
