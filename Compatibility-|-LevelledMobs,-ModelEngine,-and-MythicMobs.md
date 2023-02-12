@@ -1,4 +1,4 @@
-**This <ins>does not</ins> provide true 1:1 compatibility between the three plugins; this page provides a work-around solution developed by a generous discord community member** *tony0099#8012*\*\*, who has offered to share their methodology.&nbsp;\*\*
+**This <ins>does not</ins> provide true 1:1 compatibility between the three plugins; this page provides a work-around solution developed by a generous discord community member *tony0099#8012*, who has offered to share their methodology.**
 
 **The primary incompatibility centers around the lack of a displayed nametag on the ModelEngine entities, even if LevelledMobs has levelled the entity. This is due to an override in ModelEngine, and not something we have the ability to fix. This method adds a nametag component to the model itself, which is then recreated in the configuration of MythicMobs for that entity.**
 
