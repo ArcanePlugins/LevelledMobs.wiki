@@ -47,9 +47,9 @@ This will create a new `bone` object, which we need to rename to `tag_nametag`.
 
 ### Step Three: BlockBench (Part 2)
 
-Now we need to move the new `bone` object to where we want the actual nametag for this entity to display. The numbers you use will be different depending on the model of your entity and where you want to place them. I have placed the nametag above the entity model and slightly forward from the center so it does not clip into the arm.
+Now we need to move the new `bone` object called `tag_nametag` to where we want the actual nametag for this entity to display. The numbers you use will be different depending on the model of your entity and where you want to place them. I have placed the nametag above the entity model and slightly forward from the center so it does not clip into the arm.
 
-I suggest if you are not familiar with how to use a 3D editor that you simply change the values of the&nbsp;**PIvot Point** until you are satisfied that the centerpoint of the `bone` object is the centerpoint of where you want your nametag to display.
+I suggest if you are not familiar with how to use a 3D editor that you simply change the values of the **Pivot Point** until you are satisfied that the centerpoint of the `bone` object is the centerpoint of where you want your nametag to display.
 
 <img src="https://i.ibb.co/HhwTc3N/image.png" width="50%" alt="" />
 
@@ -66,15 +66,15 @@ I suggest if you are not familiar with how to use a 3D editor that you simply ch
 </tbody>
 </table>
 
-With the `bone` object representing the nametag in the correct place for your model, you need to ensure you save the changes to the model and place it inside of your&nbsp;**blueprints** folder within the&nbsp;**ModelEngine** plugin folder on your server.&nbsp;
+With the `tag_nametag` object representing the nametag in the correct place for your model, you need to ensure you save the changes to the model and place it inside of your **blueprints** folder within the **ModelEngine** plugin folder on your server.
 
-From the console of your server, make sure to perform `/meg reload models` so that a new&nbsp;**Resource Pack** is generated. This pack is how&nbsp;**ModelEngine** applies the custom textures, and is a standard part of using this plugin. For how to apply the resource pack, refer to the **ModelEngine** wiki.
+From the console of your server, make sure to perform `/meg reload models` so that a new **Resource Pack** is generated. This pack is how **ModelEngine** applies the custom textures, and is a standard part of using this plugin. For how to apply the resource pack, refer to the **ModelEngine** wiki.
 
 ---
 
 ### Step Four: LevelledMobs
 
-Now we need to establish how we are going to level this entity. In order to isolate it, we will create a custom rule within&nbsp;**LevelledMobs** which will check for the&nbsp;**MythicMobs** plugin and then the specific named entity. Then it will apply the default `average_challenge` preset to the entity (this sets the `max-health:` multiplier to `5.0`, and the `maxLevel:` to `25`. You do not have to use these settings, but we will for the purposes of the example:
+Now we need to establish how we are going to level this entity. In order to isolate it, we will create a custom rule within **LevelledMobs** which will check for the **MythicMobs** plugin and then the specific named entity. Then it will apply the default `average_challenge` preset to the entity (this sets the `max-health:` multiplier to `5.0`, and the `maxLevel:` to `25`. You do not have to use these settings). For the purposes of the example:
 
 ```yml
   - enabled: true
@@ -129,7 +129,7 @@ LMNametag:
 
 ---
 
-You want to make adjustments to the listed `servar` based on the values in your&nbsp;**LevelledMobs** config and the default health of the entity listed in&nbsp;**MythicMobs.&nbsp;** 
+You want to make adjustments to the listed `setvar` based on the values in your **LevelledMobs** config and the default health of the entity listed in **MythicMobs**. 
 
 ![](https://i.ibb.co/DbLj8j7/image.png)
 
