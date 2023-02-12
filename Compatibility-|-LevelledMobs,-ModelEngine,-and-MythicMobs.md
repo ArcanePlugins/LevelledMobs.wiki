@@ -167,13 +167,13 @@ The second line, `caster.lm-max-level`, represents the `maxLevel:` that this par
 
 The third line, `caster.lm-hp-multiplier`, represents the `multiplier: max-health:` being applied to the entity, taken from the `rules.yml` file configuration for that entity; we used the `average_challenge` preset, which has `max-health: 5.0` by default.
 
-The fourth line, `caster.hp-max`, is used to populate a variable for future math and should be ignored.
+The fourth and fifth line, `caster.hp-max` and `caster.lm-lvl`, is used to populate a variable for future math and should be ignored.
 
 
 
 ![](https://i.ibb.co/DbLj8j7/image.png)
 
-You need to take particular note of the fifth line of the above code:<br />`- setmodeltag{mid=rocky;bone=nametag;tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>;v=true} @self`&nbsp;
+You need to take particular note of the sixth line of the above code:<br />`- setmodeltag{mid=rocky;bone=nametag;tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>;v=true} @self`&nbsp;
 
 There is a section at the front labeled `mid=rocky` which represents the name of the&nbsp;**ModelEngine** model file. You want to change this to reflect the name of the model file you're editing.&nbsp;
 
