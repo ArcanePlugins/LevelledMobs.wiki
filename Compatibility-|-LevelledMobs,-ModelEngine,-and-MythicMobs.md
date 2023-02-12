@@ -4,6 +4,8 @@
 
 **There will be <ins>ZERO SUPPORT PROVIDED</ins> to implement this modification on your server; We do not have true compatibility between LevelledMobs and ModelEngine. Nor can we guarentee that this method will work for all future versions of any of the involved plugins.**
 
+
+
 ---
 
 ### **Required Plugins/Software:**
@@ -14,17 +16,23 @@
 * [BlockBench](https://www.blockbench.net/) (either the online editor or the program)
 * A ModelEngine Model (we use the freely available [Rock Golem](https://mcmodels.net/model/rock-golem/))
 
+
+
 ---
 
 ### **Confirmed issues:**
 
 * Player Levelling does not update the nametag correctly, so should not be used with this work-around.
 
+
+
 ---
 
 ### Step One: Installation and Setup
 
 The first step is to make sure you have all three of the above mentioned plugins installed on your server successfully without errors during startup in console. This step is often overlooked and will result in frusturation and anger later if you do not double check!
+
+
 
 ---
 
@@ -34,9 +42,13 @@ With everything functioning as it should, open your BlockBench model inside the 
 
 ![](https://i.ibb.co/30jFmXn/image.png)
 
+
+
 You want to click on the button labeled&nbsp;**Add Group:**
 
 <img src="https://i.ibb.co/587J41g/image.png" width="50%" alt="" />
+
+
 
 This will create a new `bone` object, which we need to rename to `tag_nametag`.
 
@@ -48,6 +60,8 @@ This will create a new `bone` object, which we need to rename to `tag_nametag`.
 </tr>
 </tbody>
 </table>
+
+
 
 ---
 
@@ -72,9 +86,13 @@ I suggest if you are not familiar with how to use a 3D editor that you simply ch
 </tbody>
 </table>
 
+
+
 With the `tag_nametag` object representing the nametag in the correct place for your model, you need to ensure you save the changes to the model and place it inside of your **blueprints** folder within the **ModelEngine** plugin folder on your server.
 
 From the console of your server, make sure to perform `/meg reload models` so that a new **Resource Pack** is generated. This pack is how **ModelEngine** applies the custom textures, and is a standard part of using this plugin. For how to apply the resource pack, refer to the **ModelEngine** wiki.
+
+
 
 ---
 
@@ -91,6 +109,8 @@ Now we need to establish how we are going to level this entity. In order to isol
         MYTHIC_MOBS: true
       mythicmobs-internal-names: ['ROCKY']
 ```
+
+
 
 ---
 
@@ -114,6 +134,8 @@ The default Multiplier formula:<br />`A = B + ((B * C) * (X / D))`<br /><br />Wh
 </tbody>
 </table>
 
+
+
 Inside of the&nbsp;**MythicMobs** plugin folder is the&nbsp;**/Skills/** folder, where you would place the skills file for the&nbsp;**ModelEngine** entity. Inside this skill file you need to create a new skill called `LMNametag` and popluate it with the following information:
 
 ---
@@ -133,17 +155,31 @@ LMNametag:
     ]}
 ```
 
+
+
 ---
 
 You want to make adjustments to the listed `setvar` based on the values in your **LevelledMobs** config and the default health of the entity listed in **MythicMobs**. 
 
+The first line, `caster.basehp`, represents the `Health: X` config line in your entities **/Mobs/** file. The value used here is `20`, taken from my entities' file.
+
+The second line, `caster.lm-max-level`, represents the `maxLevel:` that this particular entity can receive, taken from the `rules.yml` file configuration for that entity; we used the `average_challenge` preset, which has `maxLevel: 25` by default.
+
+The third line, `caster.lm-hp-multiplier`, represents the `multiplier: max-health:` being applied to the entity, taken from the `rules.yml` file configuration for that entity; we used the `average_challenge` preset, which has `max-health: 5.0` by default.
+
+The fourth line, `caster.hp-max`, is used to populate a variable for future math and should be ignored.
+
+
+
 ![](https://i.ibb.co/DbLj8j7/image.png)
 
-You need to take particular note of the final line of the above code:<br />`- setmodeltag{mid=rocky;bone=nametag;tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>;v=true} @self`&nbsp;
+You need to take particular note of the fifth line of the above code:<br />`- setmodeltag{mid=rocky;bone=nametag;tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>;v=true} @self`&nbsp;
 
 There is a section at the front labeled `mid=rocky` which represents the name of the&nbsp;**ModelEngine** model file. You want to change this to reflect the name of the model file you're editing.&nbsp;
 
 You also could adjust anything within `tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>` to change what is displayed as the nametag format wise. This format returns the following as an example: `Lvl. 1 | Rocky the Golem | 20/20` .
+
+
 
 ---
 
@@ -152,6 +188,8 @@ With the `Skills` and `Variables` set, we need to include this new skill in the&
 Add the following line under the `Skills:` tree:<br />`- skill{s=LMNametag}`&nbsp;
 
 ![](https://i.ibb.co/BKPJGYZ/image.png)
+
+
 
 ---
 
