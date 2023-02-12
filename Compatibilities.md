@@ -155,7 +155,7 @@ If there is anything that is stopping you from updating, please let us know so w
         <td>
             LevelledMobs' nametag packets are overridden by ModelEngine, so those mobs will be levelled but they won't have a nametag. We can't solve this on our end.
             </br>
-            Community members have helped to build a <a href="https://github.com/ArcanePlugins/LevelledMobs/wiki/Compatibility-%7C-LevelledMobs---ModelEngine---MythicMobs">work-around solution to this issue</a>.
+            Community members have helped to build a <a href="https://github.com/ArcanePlugins/LevelledMobs/wiki/Compatibility-%7C-LevelledMobs,-ModelEngine,-and-MythicMobs">work-around solution to this issue</a>.
         </td>
     </tr>
     <tr>
