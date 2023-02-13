@@ -136,12 +136,12 @@ The default Multiplier formula:<br />`A = B + ((B * C) * (X / D))`<br /><br />Wh
 
 
 
-Inside of the&nbsp;**MythicMobs** plugin folder is the&nbsp;**/Skills/** folder, where you would place the skills file for the&nbsp;**ModelEngine** entity. Inside this skill file you need to create a new skill called `LMNametag` and popluate it with the following information:
+Inside of the **MythicMobs** plugin folder is the **/Skills/** folder, where you would place the skills file for the **ModelEngine** entity. Inside this skill file you need to create a new unique skill called `LMNametag-Rocky` and populate it with the following information:
 
 ---
 
 ```yml
-LMNametag:
+LMNametag-Rocky:
   Conditions:
   - playerwithin{d=10} true
   Skills:
@@ -175,7 +175,7 @@ The fourth and fifth line, `caster.hp-max` and `caster.lm-lvl`, is used to popul
 
 You need to take particular note of the sixth line of the above code:<br />`- setmodeltag{mid=rocky;bone=nametag;tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>;v=true} @self`&nbsp;
 
-There is a section at the front labeled `mid=rocky` which represents the name of the&nbsp;**ModelEngine** model file. You want to change this to reflect the name of the model file you're editing.&nbsp;
+There is a section at the front labeled `mid=rocky` which represents the name of the **ModelEngine** model file. You want to change this to reflect the name of the model file you're editing.
 
 You also could adjust anything within `tag=&fLvl. &b<caster.var.lm-level> &f| <caster.display> &f| &f<caster.hp>/<caster.mhp>` to change what is displayed as the nametag format wise. This format returns the following as an example: `Lvl. 1 | Rocky the Golem | 20/20` .
 
@@ -185,7 +185,7 @@ You also could adjust anything within `tag=&fLvl. &b<caster.var.lm-level> &f| <c
 
 With the `Skills` and `Variables` set, we need to include this new skill in the&nbsp;**MythicMobs**&nbsp;**/Mobs/** file so that the&nbsp;**ModelEngine** entity can 'use' the nametag ability.&nbsp;
 
-Add the following line under the `Skills:` tree:<br />`- skill{s=LMNametag}`&nbsp;
+Add the following line under the `Skills:` tree:<br />`- skill{s=LMNametag-Rocky}`
 
 ![](https://i.ibb.co/BKPJGYZ/image.png)
 
