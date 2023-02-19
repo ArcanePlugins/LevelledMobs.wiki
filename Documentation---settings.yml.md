@@ -122,9 +122,7 @@ use-translation-components: true
 * `true` - Any default entity names will be displayed to the player in the native language used in the players' client.
 * `false` - Some older and customized clients do not support this feature, so you may disable this if your servers' environment requires this circumvention. 
 
-This system acts like a janitor, checking loaded chunks nearby players for any entities which should be levelled and are not.
-
-It is recommended that you do not change this setting if you do not understand its effects.
+This system provides a quality of life mechanism and should be enabled in most situations; this feature does not exist in older Minecraft clients and some customized clients, and can result in broken names being displayed to the player. Should your server necessitate this kind of circumvention, then by disabling this feature you are instead referencing an internal table of English names. You can still modify the name of entities via the `apply-setting: entity-name-override:` feature of the `rules.yml`.
 
 <br /><br />
 
