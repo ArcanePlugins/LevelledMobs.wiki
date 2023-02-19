@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.3.0 b561
+This page was last updated for LevelledMobs 3.9.3 b735
 ```
 
 ---
@@ -110,6 +110,21 @@ These will specify what entities are skipped when you utilize `/lm kill`.
 This is useful to prevent any pets or other unintended entity deaths.
 
 It is recommended that you do not adjust these settings without knowing what you are doing.
+
+<br /><br />
+
+# Use Translation Components
+
+```yaml
+use-translation-components: true
+```
+
+* `true` - Any default entity names will be displayed to the player in the native language used in the players' client.
+* `false` - Some older and customized clients do not support this feature, so you may disable this if your servers' environment requires this circumvention. 
+
+This system acts like a janitor, checking loaded chunks nearby players for any entities which should be levelled and are not.
+
+It is recommended that you do not change this setting if you do not understand its effects.
 
 <br /><br />
 
