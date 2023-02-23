@@ -15,6 +15,7 @@ You can refer to the 'last updated' message above to know when this page was las
 conditions:
   allowed-spawn-reasons:
   allowed-worldguard-regions:
+  allowed-worldguard-region-owners:
   apply-above-y: 62
   apply-below-y: 62
   apply-plugins:
@@ -69,6 +70,7 @@ conditions:
 |`world-time-tick:`|A `MODALLIST` config option; this represents a check against the current time of day in the world, represented by ticks. A 24 hour day in Minecraft is represented by a world-tick value between `0-24000`. You can get a [better sense of the time of by by referencing this link](https://minecraft.fandom.com/wiki/Daylight_cycle#24-hour_Minecraft_day).
 |`min-distance-from-spawn:`<br />`max-distance-from-spawn:`|This checks whether the entity is within a specific minimum or maximum distance from the spawn coordinates.
 |`allowed-worldguard-regions:`|A `MODALLIST` config option; this represents a check against the WorldGuard region where the entity spawned.
+|`allowed-worldguard-region-owners:`|A `MODALLIST` config option; this represents a check against the owner list of a WorldGuard region where the entity spawned.
 |`allowed-spawn-reasons:`|A `MODALLIST` config option; this represents a check against possible spawn reason flags.<br />You can reference [the SpigotMC javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) regarding `CreatureSpawnEvent.SpawnReason` for the different options.
 |`custom-names:`|A `MODALLIST` config option; this represents a check against an entity's CustomName when a level is freshly applied, presuming it has one.
 |`entities:`|A `MODALLIST` config option; this represents the entities which the Custom Rule would apply to.
