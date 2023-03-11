@@ -771,6 +771,15 @@ Note that Minecraft's attribute system was not designed for insanely high values
 
 </details>
 
+## Does LevelledMobs apply levels to Players too?
+
+<details>
+<summary>See answer</summary>
+
+No it does not. This plugin is designed to only level mob-like entities, and we have no intentions of adding a player component. There are many alternatives which are far more refined for Players such as [AureliumSkills (Free)](https://www.spigotmc.org/resources/aurelium-skills-advanced-skills-stats-abilities-and-more.81069/) or [McMMO (Paid)](https://www.spigotmc.org/resources/official-mcmmo-original-author-returns.64348/). 
+
+</details>
+
 
 ## Your question not listed?
 Please ask our staff on the
