@@ -264,4 +264,31 @@ Below are examples of different custom rules which you can apply to your own fil
 >          23000-24000: 15-21
 >        variable: '%world_time_ticks%'
 > ```
-> This Player Level Modifier will use an internal placeholder called `%world_time_ticks%` as the `variable:`, and the `tiers:` are arranged so that the level becomes easier during the day centered on noon, and more difficult during at night centered on midnight. The levels are based on the `average_challenge`. 
+> This Player Level Modifier will use an internal placeholder called `%world_time_ticks%` as the `variable:`, and the `tiers:` are arranged so that the level becomes easier during the day centered on noon, and more difficult during at night centered on midnight. The levels are based on the `average_challenge`.
+
+***
+
+> ### Creating 'rings' of levels centered from spawn
+> ```yaml
+>  - enabled: true
+>    name: 'Level 1-5 Ring'
+>    conditions:
+>      min-distance-from-spawn: 200
+>      max-distance-from-spawn: 1000
+>    strategies:
+>      weighted-random: true
+>    apply-settings:
+>      maxLevel: 5
+> 
+>  - enabled: true
+>    name: 'Level 5-10 Ring'
+>    conditions:
+>      min-distance-from-spawn: 1000
+>      max-distance-from-spawn: 2000
+>    strategies:
+>      weighted-random: true
+>    apply-settings:
+>      minLevel: 5
+>      maxLevel: 10
+> ```
+> This pair of custom rules demonstrate the principal of creating 'rings' of levels centered around the spawn. While this is similar to Spawn Levelling, this method creates rings of influence with distinct regions rather than a gradual progression.
