@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.3.0 b560
+This page was last updated for LevelledMobs 3.9.5 b743
 ```
 
 ---
@@ -29,5 +29,17 @@ This page was last updated for LevelledMobs 3.3.0 b560
 |%wg\_region%|This represents the WorldGuard region where the entity died.  
 |%world%|This represents the world name where the entity died.
 |%player%|This represents the name of the player who killed/final strike the entity.
-|%level%|This represents the level of the player (used for Player Level Modifier).
 |%location%|This represents the three coordinate points for the location of the entity's death. The output is as \`X Y Z\`.
+
+# Internal-Placeholders for Player Level Modifier
+
+|Placeholder|Description  
+|:-:|:---  
+|%level%|This represents the Minecraft level of the player.
+|%exp%|This represents the players current experience points to the next level, represented as a percentage value.
+|%exp-to-level%|This represents the total amount of experience points required for the player to achieve the next level.
+|%total-exp%|This represents the total experience points the player has collected.
+|%world_time_tick%|This represents the current in-game overworld time represents in ticks (0-24000)
+|%bed_distance%|This represents the distance the player is from their saved bed.
+|%home_distance%|This represents the distance the player is from their main home (Essentials) or spawn.
+|%home_distance_with_bed%|This represents the <description to-be-updated>.
