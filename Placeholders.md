@@ -40,6 +40,6 @@ This page was last updated for LevelledMobs 3.9.5 b743
 |%exp-to-level%|This represents the total amount of experience points required for the player to achieve the next level.
 |%total-exp%|This represents the total experience points the player has collected.
 |%world_time_tick%|This represents the current in-game overworld time represents in ticks (0-24000)
-|%bed_distance%|This represents the distance the player is from their saved bed.
-|%home_distance%|This represents the distance the player is from their main home (Essentials) or spawn.
-|%home_distance_with_bed%|This represents the <description to-be-updated>.
+|%bed_distance%|This represents the distance the player is from their saved bed. If the player is in the Nether/a world where their bed isn't located, then it is the distance the player is from their entry portal.
+|%home_distance%|This represents the distance the player is from their main home (Essentials) or spawn. If the player is in the Nether/a world where their home isn't set, then it is the distance the player is from their entry portal.
+|%home_distance_with_bed%|This represents the `%home_distance%` placeholder, however if a bed is set then it will use the bed. This is a merging of the two above placeholders.  If the player is in the Nether/a world where their home isn't set and their bed isn't located, then it is the distance the player is from their entry portal.
