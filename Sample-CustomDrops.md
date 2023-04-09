@@ -30,8 +30,10 @@ You can download the full [_UltimaOath Edition_](https://github.com/UltimaOath/L
         They were designed to be dropped by entities upon death as a special drop.  
           
          
-*   xEffects
-    *   [_Death Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects.yml)  
+*   xEffects Library
+    *   [_Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects.yml)
+    *   [_Sound Effects_](#) _Coming Soon_
+    *   [_Area Effects_](#) _Coming Soon_
           
         These drop tables are designed to always occur on the death of an entity. These produce particle effects on the coordinates of the entity's death for all nearby players.
 
