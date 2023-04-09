@@ -21,7 +21,7 @@
     *   [Understanding the Default Rules](https://github.com/ArcanePlugins/LevelledMobs/wiki/Understanding-the-Default-Config)
     *   [Sample Custom Rules](https://github.com/lokka30/LevelledMobs/wiki/Sample-Custom-Rules)
 *   [⚔ Custom Drops (customdrops.yml)](https://github.com/lokka30/LevelledMobs/wiki/Documentation---customdrops.yml)
-    *   [Sample CustomDrops](https://github.com/lokka30/LevelledMobs/wiki/Sample-CustomDrops)
+    *   [Sample Custom Drops](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-Custom-Drops)
 *   [💬 Messages (messages.yml)](https://github.com/lokka30/LevelledMobs/wiki/Documentation---messages.yml)
 *   [🎌 Official Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Official-Translations)
 *   [🎌 Unofficial Config Translations](https://github.com/lokka30/LevelledMobs/wiki/Unofficial-Translations)
