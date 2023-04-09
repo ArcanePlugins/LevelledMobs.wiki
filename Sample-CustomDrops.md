@@ -31,7 +31,7 @@ You can download the full [_UltimaOath Edition_](https://github.com/UltimaOath/L
           
          
 *   xEffects Library
-    *   [_Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects.yml)
+    *   [_Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_particles.yml)
     *   [_Sound Effects_](#) _Coming Soon_
     *   [_Area Effects_](#) _Coming Soon_
           
