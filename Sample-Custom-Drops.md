@@ -33,7 +33,7 @@ You can download the full [_UltimaOath Edition_](https://github.com/UltimaOath/L
 *   xEffects Library
     *   [_Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_particles.yml)
     *   [_Sound Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_sounds.yml)
-    *   [_Area Effects_](#) _Coming Soon_
+    *   [_Area Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_aoe.yml)
           
         These drop tables are designed to occur on the death of an entity. These produce various customizable particle, sound, and 'area of effect' effects. They are designed using the native Minecraft commands and should be functional on most server environments.
 
