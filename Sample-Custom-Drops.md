@@ -30,7 +30,7 @@ You can download the full [_UltimaOath Edition_](https://github.com/UltimaOath/L
         They were designed to be dropped by entities upon death as a special drop.  
           
          
-*   xEffects Library
+*   xEffects Library (Download the [Complete Library](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_library.yml) here)
     *   [_Particle Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_particles.yml)
     *   [_Sound Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_sounds.yml)
     *   [_Area Effects_](https://github.com/UltimaOath/LevelledMobs/blob/master/src/main/resources/customdrops_xeffects_aoe.yml)
