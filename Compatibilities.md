@@ -173,8 +173,6 @@ If there is anything that is stopping you from updating, please let us know so w
         <td>
             Stackers cause issues with LevelledMobs unless configured: you need to <b>disable mob stacking</b>
             in your stacker plugin as these can break LM's name-tags and custom drop system.
-            <br />
-            We recommend RoseStacker if you want stacking, since it can be configured to disable mob stacking.
         </td>
     </tr>
     <tr>
