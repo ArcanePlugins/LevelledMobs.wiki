@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.4.1 b625
+This page was last updated for LevelledMobs 3.10.0 b752
 ```
 
 ***
@@ -50,6 +50,22 @@ Note: check the 'this page was last updated for' comment at the top of this page
     </tr>
 </table>
 
+## Japanese (日本語)
+
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+    </tr>
+    <tr>
+        <td>riya | りや#8467</td>
+        <td>messages.yml</td>
+        <td>8</td>
+        <td><a href="https://cdn.discordapp.com/attachments/760051505067458590/1102653509897297950/messages.yml">Download YAML</a></td>
+    </tr>
+</table>
 
 
 ***
