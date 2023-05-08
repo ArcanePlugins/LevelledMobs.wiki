@@ -42,5 +42,6 @@
 # 📃 Other Info
 
 *   [💙 Credits](https://github.com/lokka30/LevelledMobs/wiki/Credits)
+*   [💸 Donations](https://github.com/ArcanePlugins/LevelledMobs/wiki/Donations)
 *   [🔗 Links to default config files](https://github.com/lokka30/LevelledMobs/wiki/Links-to-default-config-files)
 *   [📊 bStats Metrics](https://github.com/lokka30/LevelledMobs/wiki/bStats-Metrics-Notice)
