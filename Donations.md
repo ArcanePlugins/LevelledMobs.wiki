@@ -27,7 +27,7 @@ Every donation, Spigot review, or Github star we receive helps to continue the d
 ***
 
 > ### UltimaOath (Configuration; Documentation; Testing; Support)<br />
-> Discovered LevelledMobs early in the 1.X development cycle and began his work with LevelledMobs by their repeated suggestions and contributions to the configuration layout. As LevelledMobs 2.X progressed through it's development cycle he began to document and test builds, providing both support in the Discord and documentation alongside the installation files. He also contributed the suggestion to shift to the use of a modular rules system for LevelledMobs 3.X, vastly altering and expanding how a user could use Levelledmobs. In the present day he maintains the support network on Discord, the Wiki, and configuration design and alterations; all while having tested over two hundred builds of the plugin. 
+> Discovered LevelledMobs early in the 1.X development cycle and began his work with LevelledMobs by their repeated suggestions and contributions to the configuration layout. As LevelledMobs 2.X progressed through it's development cycle he began to document and test builds, providing both support in the Discord and documentation alongside the installation files. He also contributed the suggestion to shift to the use of a modular rules system for LevelledMobs 3.X, vastly altering and expanding how a user could use Levelledmobs. In the present day he maintains the support network on Discord, the Wiki, and configuration design and alterations; all while having tested over three hundred builds of the plugin. 
 * `Ko-fi` https://ko-fi.com/ultimaoath
 
 ***
