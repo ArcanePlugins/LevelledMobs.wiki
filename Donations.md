@@ -8,30 +8,33 @@ This page was last updated for LevelledMobs 3.10.0 b752
 
 First of all, thank you for expressing an interest in donating to the team most involved in LevelledMobs' development!
 
-Every donation, Spigot review, or Github star we receive helps to continue the development of the plugin!
+Every donation, Spigot review, or GitHub star we receive helps to continue the development of the plugin!
 
 ***
 
-> ### Lokka (Original Author; Developer)<br />
-> Built LevelledMobs from the first lines of code to the end of the 1.X series nearly entirely by themselves. Lokka had the original vision of the plugin which established the very solid foundation we have been able to expand on and established some of the important non-hacky principals we strive to maintain which keeps our resource usage to a minimum and keeps 3rd party compatibility a high priority. 
-* `Ko-fi` https://ko-fi.com/lokka30
-* `PayPal` https://paypal.me/lachlanadamson
+## Maintainers
+
+### PenalBuffalo *(aka stumper66)*
+
+> ###### Development; User Support
+> PenalBuffalo joined the LevelledMobs project to resurrect the project and release LM2, adding in various groundbreaking features such as Custom Drops, Spawners, Summon, and more. PenalBuffalo has written the vast majority of LevelledMobs' code as the primary developer of LM3, keeping LevelledMobs afloat for the majority of its lifecycle and issuing all updates for the past 2 years. Penal has supported thousands of users on our Discord and has developed their fantastic ideas to improve the plugin.
+> * `Ko-fi` https://ko-fi.com/penalbuffalo
+> * `PayPal` buffalo246@outlook.com
+
+### UltimaOath
+> ###### User Support; Documentation; Testing
+> A long-time user and contributor of LevelledMobs, contributing an invaluable amount of support to thousands of LevelledMobs users on Discord, sparked and flourished countless development ideas, written the majority of the Wiki, tested over 300 development builds, and far more. Oath's enormous contributions span across the entire project and are impossible to measure, providing a large driving force behind the premium quality the LevelledMobs presents to its users. 
+> * `Ko-fi` https://ko-fi.com/ultimaoath
+
+### lokka30
+> ###### Development; Documentation
+> Founder of LevelledMobs, taking major maintenance roles for LM1 and LM2, being the sole maintainer of the former. lokka30 worked alongside Oath in LM v2.6 to construct the deepest foundational logic that comprised the 'New Settings' system, where through Penal's development became the Rules System, a keystone of LM3's release. Aside from development on the upcoming LM4, lokka30 'keeps the lights on' by guiding the project's direction, and periodically provides support on the Discord and keeps Wiki information up-to-date.
+> * `Ko-fi` https://ko-fi.com/lokka30
+> * `PayPal` https://paypal.me/lachlanadamson
 
 ***
 
-> ### PenalBuffalo / Stumper66 (Contributor; Maintainer; Developer; Support)<br />
-> Joined LevelledMobs' development with their creation of the entire CustomDrops system from the ground up, more than doubling the tools available to users who used the plugin. He has also been the primary developer and maintainer of LevelledMobs 2.X and 3.X while Lokka had to step back from development temporarily. He has been the primary workhorse keeping LevelledMobs afloat for the majority of it's lifecycle, being responsible for the coding of more than 95% of all new features and releases during this time. 
-* `Ko-fi` https://ko-fi.com/penalbuffalo
-* `PayPal` buffalo246@outlook.com
-
-***
-
-> ### UltimaOath (Configuration; Documentation; Testing; Support)<br />
-> Discovered LevelledMobs early in the 1.X development cycle and began his work with LevelledMobs by their repeated suggestions and contributions to the configuration layout. As LevelledMobs 2.X progressed through it's development cycle he began to document and test builds, providing both support in the Discord and documentation alongside the installation files. He also contributed the suggestion to shift to the use of a modular rules system for LevelledMobs 3.X, vastly altering and expanding how a user could use Levelledmobs. In the present day he maintains the support network on Discord, the Wiki, and configuration design and alterations; all while having tested over three hundred builds of the plugin. 
-* `Ko-fi` https://ko-fi.com/ultimaoath
-
-***
-
-> ### JWEvans (Contributor; Artist)<br />
-> Contributed to LevelledMobs through their support provided in the Discord as well as the multiple pieces of Art provided for our use from the main logo to mini-icon.
-* `Ko-fi` https://ko-fi.com/jwevans1989
+### jwevans
+> ###### Art, Support
+> Provided LevelledMobs with its series of promotional banners, and supported many on our Discord.
+> * `Ko-fi` https://ko-fi.com/jwevans1989
