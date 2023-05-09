@@ -23,7 +23,7 @@ Every donation, Spigot review, or GitHub star we receive helps to continue the d
 
 ### UltimaOath
 > ###### User Support; Documentation; Testing
-> A long-time user and contributor of LevelledMobs, contributing an invaluable amount of support to thousands of LevelledMobs users on Discord, sparked and flourished countless development ideas, written the majority of the Wiki, tested over 300 development builds, and far more. Oath's enormous contributions span across the entire project and are impossible to measure, providing a large driving force behind the premium quality the LevelledMobs presents to its users. 
+> A long-time user and contributor of LevelledMobs, contributing an invaluable amount of support to thousands of LevelledMobs users on Discord, sparked and flourished countless development ideas, written the majority of the Wiki, tested over 300 development builds, and far more. Oath's enormous contributions span across the entire project and are impossible to measure, providing a large driving force behind the premium quality the LevelledMobs presents to its users. The majority of the Rules System was designed by Oath, giving users a *ton* of power in customising the plugin in ways that most other plugins cannot match.
 > * `Ko-fi` https://ko-fi.com/ultimaoath
 
 ### lokka30
