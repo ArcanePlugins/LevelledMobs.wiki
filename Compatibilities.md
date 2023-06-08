@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.9.3 b735
+This page was last updated for LevelledMobs 3.10.1
 ```
 
 ***
@@ -16,7 +16,7 @@ In this Wiki page, you'll find out if your server is compatible with LevelledMob
 
 > **Note:** *Not running the latest Minecraft version?* You're missing out on a large pool of potential players, exploit patches, bug fixes, new features, performance improvements, plugin availability, plugin support, and community support. Get updated. ;)
 
-> **Warning:** `LM v4.0.0`, a future revamp version of LevelledMobs, will require at least `MC v1.18.2`. We are considering raising this requirement to `MC v1.19.4`.
+> **Warning:** `LM v4.0.0`, a future revamp version of LevelledMobs, will require the latest version of MC.
 
 <table width="100%">
     <tr>
@@ -27,30 +27,23 @@ In this Wiki page, you'll find out if your server is compatible with LevelledMob
         <th>Comment</th>
     </tr>
     <tr>
-        <td>1.19.3</td>
-        <td>🟢</td>
-        <td>🟢</td>
-        <td>17</td>
-        <td>Reference version; recommended</td>
-    </tr>
-    <tr>
-        <td>1.18.2</td>
+        <td>1.18.x, 1.19.x, 1.20.x</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
         <td></td>
     </tr>
     <tr>
-        <td>1.17.1</td>
+        <td>1.17.x</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
         <td>
-            You'll need to install the <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> plugin too.
+            If you're not running Paper (or a fork/derivative of it), you'll need to install the <a href="https://www.spigotmc.org/resources/protocollib.1997/">ProtocolLib</a> plugin as well.
         </td>
     </tr>
     <tr>
-        <td>1.16.5</td>
+        <td>1.16.x</td>
         <td>🟢</td>
         <td>🟢</td>
         <td>17</td>
@@ -59,7 +52,7 @@ In this Wiki page, you'll find out if your server is compatible with LevelledMob
             <br/>
             If your PaperMC server isn't starting due to the Java version, try adding the <code>-DPaper.IgnoreJavaVersion=true</code> flag.
             <br />
-            <i>Our support staff cannot assist you with Java version issues.</i>
+            <i>Our support staff can't assist you with Java version issues.</i>
         </td>
     </tr>
 </table>
