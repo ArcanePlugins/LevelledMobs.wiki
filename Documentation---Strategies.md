@@ -124,7 +124,7 @@ This page was last updated for LevelledMobs 3.10.1 b759
 >     recheck-players: false
 >     preserve-entity: 10s
 >     enabled: true
-      merge: false
+>     merge: false
 >     tiers:
 >       1-15: 1-10
 >       16-30: 11-20
