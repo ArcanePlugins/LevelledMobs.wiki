@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.1.2 b490
+This page was last updated for LevelledMobs 3.10.3 b763
 ```
 
 ***
@@ -10,21 +10,14 @@ LevelledMobs' `rules.yml` file allows you to craft truly modular **Custom Rules*
 The rules file is broken into three major sections: **Presets**, **Default Rule**, and **Custom Rules**.
 This documentation provides a general understanding of how the rules file works.
 
-For more details, [learn how to use the different conditions, strategies, and apply-settings here](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions,-Strategies,-and-Apply-Settings).
+For more details, learn how to use the different [conditions](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions), [strategies](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies), and [apply-settings](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Apply-Settings).
 
 ***
 
+# Universal Mob Groups:
+LevelledMobs includes several groups of entities which are bundled together in a convenient to recognize format. Each of these groups function as their own EntityType when using `allowed-groups:` or `excluded-groups:`, which allows you to select multiple entities at once. You can incorporate `included-list:` or `excluded-list:` to make an exception to a specific entity within the group.
 
-
-# Universal Mob and Biome Groups:
-LM includes several groups of entities and biomes which are bundled together in a convenient format.
-Each of these groups function as their own EntityType or Biome when using `allowed-groups:` or `excluded-groups:`, applying to multiple entities or biomes at once.
-We have also included the ability to craft your own entity and biome custom groups within the rules file!
-> ### NOTE: Currently the custom groups are limited to rules and cannot be used in the CustomDrops' Groups section.
-> This will change in the future!
-
-You can also establish your own mob and biome groups using the `mob-group:` and `biome-group:` section located above **Presets** in the rules file. The default config includes several examples of these groups.
-
+You can also craft your own entity OR biome custom groupings within the rules file. These groups cannot be used inside Custom Drops at the moment, but will be accessible in the future; check back later!
 
 |EntityType Universal Groups|Description
 |:-:|:---
@@ -37,18 +30,6 @@ You can also establish your own mob and biome groups using the `mob-group:` and 
 |`all_flying_mobs`|All flying entities, whether they are levelled or not.
 |`all_ground_mobs`|All ground-limited entities, whether they are levelled or not.
 |`all_aquatic_mobs`|All aquatic entities, whether they are levelled or not.
-
-***
-
-|Biome Universal Groups|Includes the following biomes:
-|:-:|:---
-|`SNOWY_BIOMES`|`SNOWY_TUNDRA` `SNOWY_TUNDRA` `ICE_SPIKES` `SNOWY_TAIGA` `SNOWY_TAIGA_MOUNTAINS` `SNOWY_TAIGA_HILLS` `FROZEN_RIVER` `SNOWY_BEACH` `SNOWY_MOUNTAINS`
-|`COLD_BIOMES`|`MOUNTAINS` `GRAVELLY_MOUNTAINS` `MODIFIED_GRAVELLY_MOUNTAINS` `WOODED_MOUNTAINS` `TAIGA` `TAIGA_MOUNTAINS` `TAIGA_HILLS` `GIANT_TREE_TAIGA` `GIANT_TREE_TAIGA_HILLS` `GIANT_SPRUCE_TAIGA` `GIANT_SPRUCE_TAIGA_HILLS` `STONE_SHORE`
-|`TEMPERATE_BIOMES`|`PLAINS` `SUNFLOWER_PLAINS` `FOREST` `FLOWER_FOREST` `BIRCH_FOREST` `BIRCH_FOREST_HILLS` `TALL_BIRCH_FOREST` `TALL_BIRCH_HILLS` `DARK_FOREST` `DARK_FOREST_HILLS` `SWAMP` `SWAMP_HILLS` `JUNGLE` `MODIFIED_JUNGLE` `JUNGLE_HILLS` `MODIFIED_JUNGLE_EDGE` `BAMBOO_JUNGLE` `BAMBOO_JUNGLE_HILLS` `RIVER` `BEACH` `MUSHROOM_FIELDS` `MUSHROOM_FIELD_SHORE` `WOODED_HILLS`
-|`DRY_BIOMES`|`DESERT` `DESERT_LAKES` `DESERT_HILLS` `SAVANNA` `SHATTERED_SAVANNA` `SHATTERED_SAVANNA_PLATEAU` `BADLANDS` `ERODED_BADLANDS` `WOODED_BADLANDS_PLATEAU` `BADLANDS_PLATEAU` `SAVANNA_PLATEAU` `MODIFIED_BADLANDS_PLATEAU` `MODIFIED_WOODED_BADLANDS_PLATEAU` `MODIFIED_SAVANNA_PLATEAU`
-|`OCEAN_BIOMES`|`WARM_OCEAN` `DEEP_WARM_OCEAN` `LUKEWARM_OCEAN` `DEEP_LUKEWARM_OCEAN` `OCEAN` `DEEP_OCEAN` `COLD_OCEAN` `DEEP_COLD_OCEAN` `FROZEN_OCEAN` `DEEP_FROZEN_OCEAN`
-|`NETHER_BIOMES`|`NETHER_WASTES` `CRIMSON_FOREST` `WARPED_FOREST` `SOUL_SAND_VALLEY` `BASALT_DELTAS`
-|`END_BIOMES`|`THE_END` `SMALL_END_ISLANDS` `END_MIDLANDS` `END_HIGHLANDS` `END_BARRENS`
 
 ***
 
