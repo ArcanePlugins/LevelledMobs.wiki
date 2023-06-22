@@ -81,28 +81,34 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <th>Link</th>
     </tr>
     <tr>
+        <td>Valor</td>
+        <td>settings.yml</td>
+        <td>34</td>
+        <td><a href="https://share.jianyuelab.cc/d/Minecraft/Plugins/LevelledMob/settings.yml">Download File</a></td>
+    </tr>
+    <tr>
         <td><a href="https://github.com/ChromaPIE">ChromaPIE</a></td>
         <td>messages.yml</td>
         <td>6</td>
-        <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">Attachment</a></td>
+        <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">See Attachment</a></td>
     </tr>
     <tr>
         <td><a href="https://github.com/ChromaPIE">ChromaPIE</a></td>
         <td>entitytype.yml (put these into the entity-name-override in rules.yml)</td>
         <td>For MC 1.17.1</td>
-        <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">Attachment</a></td>
+        <td><a href="https://github.com/lokka30/LevelledMobs/files/7379356/lm-zh_cn-locale.zip">See Attachment</a></td>
     </tr>
     <tr>
         <td><a href="https://www.spigotmc.org/members/466850/">hope_no_no_no</a></td>
         <td>settings.yml</td>
         <td>30</td>
-        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">Attachment</a></td>
+        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">See Attachment</a></td>
     </tr>
     <tr>
         <td><a href="https://www.spigotmc.org/members/466850/">hope_no_no_no</a></td>
         <td>messages.yml</td>
         <td>4</td>
-        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">Attachment</a></td>
+        <td><a href="https://www.spigotmc.org/threads/levelledmobs-for-1-14-x-1-17-x.412953/page-13#post-4210797">See Attachment</a></td>
     </tr>
 </table>
 
