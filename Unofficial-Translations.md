@@ -81,7 +81,7 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <th>Link</th>
     </tr>
     <tr>
-        <td>Valor</td>
+        <td><a href="https://github.com/JianyueLab">Valor aka. JianyueHugo</a></td>
         <td>settings.yml</td>
         <td>34</td>
         <td><a href="https://share.jianyuelab.cc/d/Minecraft/Plugins/LevelledMob/settings.yml">Download File</a></td>
