@@ -126,10 +126,6 @@ At this point we have told LevelledMobs where it can level entities, and the we 
       weighted-random: true
 ```
 
-You can choose to edit the presets of the same name above to make changes to the default rule of your worlds (for example, instead of changing to `advanced_challenge` to get a world with entities from 1-50 levels, you can simply edit the `maxLevel:` value under the `average_challenge` preset from the default of 25 to 50).
-
-You can create your own presets with unique names to be used elsewhere (for example, you could craft a similar preset to `average_challenge` called `epic_challenge` and give it unique values).
-
 You can disable one preset and exchange it for another preset of the same type (for example, you could disable `weighted_random_Levelling` and replace it with `spawn_Levelling` to use the spawn distance to determine levels).
 
 There are also special presets which start with `lvl-mod_` which represent various addon systems that adjust the level of an entity AFTER it has been assigned by a Levelling strategy. For example, `lvl-mod_player-variable` refers to a system which adjusts the level of an entity based on a variable produced by the nearest player; `lvl-mod_apply-variance` adds a random plus or minus to a level; `lvl-mod_spawn-blended` adds a height metric to the `spawn_Levelling` preset should it also be enabled.
