@@ -135,7 +135,7 @@ This page was last updated for LevelledMobs 3.10.1 b759
 
 |Config Line Option|Description
 |:-:|:---
-|`player-levelling:`|This enables the c. When enabled, this will change the entity levels based on a specified variable from the nearest player.
+|`player-levelling:`|This enables the Player Level Modifier system. When enabled, this will change the entity levels based on a specified variable from the nearest player.
 |`match-level:`|This will cause the entity to use a randomly selected value between 1 and the current `variable:` value of that player.<br />**Example:** While using `%level%`, if I am LVL 30, all entities that adjust their level based on my own will be a randomly selected value between `1-30`.<br>NOTE: When set to true, tiers are not utilized
 |`use-player-max-level:`|This will cause the entity to match the current `variable:` value of that player.<br />**Example:** While using `%level%`, if I am LVL 30, all entities that adjust their level based on my own will be `30`.<br>NOTE: When set to true, tiers are not utilized
 |`player-level-scale:`|This will adjust the value produced by the `variable:`, multiplying the variable by this value. This is useful for exceptionally large numbers which can be scaled down with a smaller value, or very small numbers which can be scaled upwards.
