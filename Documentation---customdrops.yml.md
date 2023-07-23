@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.8.2 b721
+This page was last updated for LevelledMobs 3.11.0 b768
 ```
 
 ***
@@ -31,6 +31,8 @@ defaults:
   custommodeldata: -1
   min-player-level: -1
   max-player-level: -1
+  player-level-variable: ''
+  player-level-match-value: ''
   nomultiplier: true
   nospawner: false
   equipped: 1.0
@@ -44,7 +46,6 @@ defaults:
   overall_chance: 0.0
   nbt-data: ''
   only-drop-if-equipped: false
-  player-level-variable: ''
   name: ''
   lore:
     - ''
@@ -91,6 +92,7 @@ defaults:
 |`cause-of-death:`|A `MODALLIST` config option; this represents a check against how the entity was killed. This only takes into account the final blow, and will ignore `player-caused: true`, since the cause of death will not typically involve player interaction ('fire' dealing the damage, versus the player).
 |`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
 |`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
+|`player-level-match-value`|If this config option is set, you can instead check for a text-based value from a a `PAPI` placeholder tag. This can still reference the above `min-player-level:` and `max-player-level:`.  You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels. The tag will be checked against the `player-level-variable:`. 
 |`external-amount`|When used with LM_Items, this sets the amount internally to the specified plugin
 |`type`|When used with LM_Items, this sets the item type (currently only supported with MMOItems
 |`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
