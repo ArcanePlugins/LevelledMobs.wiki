@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.11.0 b768
+This page was last updated for LevelledMobs 3.11.0 b769
 ```
 
 ***
@@ -93,6 +93,7 @@ defaults:
 |`min-player-level:` `max-player-level:`|This represents the minimum and maximum Minecraft level required of the Player before an individual CD will drop.<br />Replace with `-1` to disable this particular level check.
 |`player-level-variable`|If this config option is set, the above `min-player-level:` and `max-player-level:` will reference this variable instead of the player's Minecraft level. You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels.
 |`player-level-match-value`|If this config option is set, you can instead check for a text-based value from a a `PAPI` placeholder tag. This can still reference the above `min-player-level:` and `max-player-level:`.  You can use any `PAPI` placeholder tag in this place similar to how the `Player Levelling` strategy uses the variable to generate levels. The tag will be checked against the `player-level-variable:`. 
+This config option includes a wildcard ability to pull part of the output from the `player-level-variable:`. You can add a `*` as a prefix, suffix, or both to search for a partial match. For example, if the variable output was `Lvl 5 Zombie| S0hp`, I could search for `Zombie*` or `*Zombie*` to successfully match, as the word `Zombie` matches in part as a wildcard check. Under this example, searching for `Zombie` would fail to match, as the word in the output appears as `Zombie|` and the search parameters were for an exact-match.
 |`external-amount`|When used with LM_Items, this sets the amount internally to the specified plugin
 |`type`|When used with LM_Items, this sets the item type (currently only supported with MMOItems
 |`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
