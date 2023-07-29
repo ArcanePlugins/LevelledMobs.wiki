@@ -75,6 +75,12 @@ In this Wiki page, you'll find out if your server is compatible with LevelledMob
         <td>Reference software; recommended</td>
     </tr>
     <tr>
+        <td>Folia</td>
+        <td>🟢</td>
+        <td>🟢</td>
+        <td></td>
+    </tr>
+    <tr>
         <td>PurpurMC</td>
         <td>🟢</td>
         <td>🟢</td>
