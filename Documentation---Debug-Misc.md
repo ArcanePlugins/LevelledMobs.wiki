@@ -62,6 +62,7 @@ You can use multiple debug options, separated by commas.
 > Options related to processes handled once an entity has been levelled.
 * `ENTITY_TAME` - Reports when a levelled entity has been tamed.
 * `RANGED_DAMAGE_MODIFICATION` - Reports the adjusted ranged damage output from projectiles which have caused damage.
+* `MOB_HASH` - Reports when an entity has an invalid or missing hash key and has been re-evaluated.
 
 > ### On-Death Processing<br />
 > Options related to processes handled once a levelled entity has died.
