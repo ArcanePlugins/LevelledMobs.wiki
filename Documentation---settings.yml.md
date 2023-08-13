@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.9.3 b735
+This page was last updated for LevelledMobs 3.12.0 b771
 ```
 
 ---
@@ -192,6 +192,19 @@ exceed-kill-in-chunk-message: true
 
 * `true` - When the chunk kill count system is enabled and reaches the threshold for max deaths a chunk, a message will be sent to the player that killed the mob.
 * `false` - No messages will be sent to any players for the chunk kill count system.
+
+<br /><br />
+
+# Check Mob Rule Hash
+
+```yaml
+check-mob-hash: true
+```
+
+A new feature as of `LM 3.12.0 b770`, mobs which have been levelled by LevelledMobs will receive a uniquely generated hash key. This key is unique to the settings and layout of your `rules.yml` and is generated during server startup and any `/lm reload` thereafter. This setting handles what the listener will do when it detects a hash key that does not match to the current rules hash key. This task is performed during the automatic asynchronous tasks ping (default of six seconds) as well as when chunks are loaded and the level verification listener is performing. It is recommended that you do not change this setting as this resolves a long-standing issue of out-dated levelled mobs existing in long-forgotten unloaded chunks. 
+
+* `true` - When an entity is determined to have a missing or invalid hash key, the entity will immediately be re-evaluated using the current rules arrangement and receive an updated hash key.
+* `false` - Entities will not be re-evaluated if there is a missing or invalid hash key. This means that entities which had become unloaded during a previous hash of the rules will not be re-evaluated once they become reloaded. 
 
 <br /><br />
 
