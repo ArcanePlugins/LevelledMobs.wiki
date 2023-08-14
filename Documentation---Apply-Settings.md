@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.9.0 b726
+This page was last updated for LevelledMobs 3.12.0 b773
 ```
 
 ***
@@ -98,6 +98,8 @@ apply-settings:
     max-adjacent-chunks: 3
     chunk-max-cooldown-seconds: 300
     disable-vanilla-drops-on-chunk-max: false
+    disable-item-boost-on-chunk-max: true
+    disable-xp-boost-on-chunk-max: true
 
     spawner-particles: 'SOUL'
     spawner-particles-count: 10
@@ -171,7 +173,9 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |`maximum-death-in-chunk-threshold:`|This controls the chunk kill count system. When a number greater than 0 is used then the system is enabled and any custom drops that are configured with `use-chunk-kill-max` will not drop once this threshold is met.
 |`max-adjacent-chunks:`|The number of chunks adjacent to the chunk that an entity died in will be considered for meeting the `maximum-death-in-chunk-threshold` criteria.
 |`chunk-max-cooldown-seconds:`|When a chunk kill max is reached, a timer is activated based on this setting until drops are enabled again
-|`disable-vanilla-drops-on-chunk-max:`|When the chunk kill threshold is reached, this setting will determine if vanilla drops are disabled or not.
+|`disable-vanilla-drops-on-chunk-max:`|When the chunk kill threshold is reached, this setting will determine if vanilla drops including experience points are disabled.
+|`disable-item-boost-on-chunk-max:`|When a chunk kill max is reached, when enabled, this setting will prevent any item multipliers from applying.
+|`disable-xp-boost-on-chunk-max:`|When a chunk kill max is reached, when enabled, this setting will prevent any experience multipliers from applying.
 |`spawner-particles`|This applies only to LM spawners, it is the particle effect used when a mob is spawned. Can be any value from: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
 |`spawner-particles-count`|How many particles will be spawned when a mob spawns from a LM spawner.
 
