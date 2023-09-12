@@ -15,6 +15,23 @@ If you have translated any LevelledMobs files, feel free to contact an ArcanePlu
 # Up-to-date translations:
 Note: check the 'this page was last updated for' comment at the top of this page. If it is outdated then please let us know and we can validate that these translations are still 'up-to-date'.
 
+## Chinese (官话)
+
+<table>
+    <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+    </tr>
+    <tr>
+        <td>LYOfficial and others</td>
+        <td>Entire Wiki</td>
+        <td>11 September 2023</td>
+        <td><a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">View Translated Wiki</a></td>
+    </tr>
+</table>
+
 ## Spanish (Español)
 
 <table>
@@ -28,12 +45,6 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <td>zFoxy</td>
         <td>customdrops.yml</td>
         <td>10</td>
-        <td><a href="https://www.spigotmc.org/threads/levelledmobs.412953/page-22#post-4394524">Download ZIP</a></td>
-    </tr>
-    <tr>
-        <td>zFoxy</td>
-        <td>settings.yml</td>
-        <td>33</td>
         <td><a href="https://www.spigotmc.org/threads/levelledmobs.412953/page-22#post-4394524">Download ZIP</a></td>
     </tr>
     <tr>
@@ -71,6 +82,23 @@ Note: check the 'this page was last updated for' comment at the top of this page
 ***
 
 # Outdated translations:
+
+## Spanish (Espanol)
+
+<table>
+   <tr>
+        <th>Author</th>
+        <th>File Name</th>
+        <th>File Version</th>
+        <th>Link</th>
+   </tr>
+   <tr>
+        <td>zFoxy</td>
+        <td>settings.yml</td>
+        <td>33</td>
+        <td><a href="https://www.spigotmc.org/threads/levelledmobs.412953/page-22#post-4394524">Download ZIP</a></td>
+    </tr>
+</table>
 
 ## Chinese (汉语)
 <table>
