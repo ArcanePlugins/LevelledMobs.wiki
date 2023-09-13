@@ -28,7 +28,7 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <td>LYOfficial and others</td>
         <td>Entire Wiki</td>
         <td>11 September 2023</td>
-        <td><a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">View Translated Wiki</a></td>
+        <td><a href="https://share.jianyuelab.cc/d/Game/Minecraft/Plugins/LevelledMob/settings.yml">View Translated Wiki</a> <a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">(alt)</a></td>
     </tr>
 </table>
 
