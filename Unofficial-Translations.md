@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.10.0 b752
+This page was last updated for LevelledMobs 3.12.1 b780
 ```
 
 ***
@@ -21,14 +21,14 @@ Note: check the 'this page was last updated for' comment at the top of this page
     <tr>
         <th>Author</th>
         <th>File Name</th>
-        <th>File Version</th>
+        <th>Version Date</th>
         <th>Link</th>
     </tr>
     <tr>
-        <td>LYOfficial and others</td>
+        <td>[TecoStudio](https://github.com/TecoStudio)</td>
         <td>Entire Wiki</td>
         <td>11 September 2023</td>
-        <td><a href="https://share.jianyuelab.cc/d/Game/Minecraft/Plugins/LevelledMob/settings.yml">View Translated Wiki</a> <a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">(alt)</a></td>
+        <td><a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">View Translated Wiki</a></td>
     </tr>
 </table>
 
