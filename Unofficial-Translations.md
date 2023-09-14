@@ -25,7 +25,7 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <th>Link</th>
     </tr>
     <tr>
-        <td>[TecoStudio](https://github.com/TecoStudio)</td>
+        <td><a href="https://github.com/TecoStudio">TecoStudio</a></td>
         <td>Entire Wiki</td>
         <td>11 September 2023</td>
         <td><a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">View Translated Wiki</a></td>
