@@ -30,6 +30,12 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <td>11 September 2023</td>
         <td><a href="https://github.com/TecoStudio/LevelledMobs-Wiki-zh_CN/wiki">View Translated Wiki</a></td>
     </tr>
+    <tr>
+        <td><a href="https://github.com/JianyueLab">Valor aka. JianyueHugo</a></td>
+        <td>settings.yml</td>
+        <td>35</td>
+        <td><a href="https://share.jianyuelab.cc/d/Game/Minecraft/Plugins/LevelledMob/settings.yml">Download File</a></td>
+    </tr>
 </table>
 
 ## Spanish (Español)
@@ -107,12 +113,6 @@ Note: check the 'this page was last updated for' comment at the top of this page
         <th>File Name</th>
         <th>File Version</th>
         <th>Link</th>
-    </tr>
-    <tr>
-        <td><a href="https://github.com/JianyueLab">Valor aka. JianyueHugo</a></td>
-        <td>settings.yml</td>
-        <td>34</td>
-        <td><a href="https://share.jianyuelab.cc/d/Game/Minecraft/Plugins/LevelledMob/settings.yml">Download File</a></td>
     </tr>
     <tr>
         <td><a href="https://github.com/ChromaPIE">ChromaPIE</a></td>
