@@ -19,7 +19,7 @@ instead.
 ### Wiki doesn't answer your question?
 
 Feel free to join the
-[ArcanePlugins Discord guild](https://discord.io/arcaneplugins),
+[ArcanePlugins Discord guild](https://discord.com/invite/arcaneplugins-752310043214479462),
 there is a LevelledMobs discussion you can join to ask questions
 which aren't answered here.
 
