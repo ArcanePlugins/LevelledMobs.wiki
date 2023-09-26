@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.11.0 b769
+This page was last updated for LevelledMobs 3.12.2 b782
 ```
 
 ***
@@ -134,7 +134,7 @@ There are several placeholders available which you can use when combined with a 
     name: ''
 ```
 
-You can specify a PLAYER_HEAD block drop with it's own texture, using the UUID under mobhead-id AND the TEXTURE value under mobhead-texture:. You can search online for 'minecraft player head database' to find appropriate values. While specifying both is good practice for redundancy, you are only required to specify one or the other to utilize the feature.
+You can specify a PLAYER_HEAD block drop with it's own texture, using the UUID under `mobhead-id:` AND the TEXTURE value under `mobhead-texture:`. When using 3rd party custom-drops which utilize the PLAYER_HEAD material, you may use `mobhead-texture: 'none'` to prevent the texture from being changed by LevelledMobs, inheriting the texture from the 3rd party plugin provider. You can search online for 'minecraft player head database' to find appropriate values. While specifying both is good practice for redundancy, you are only required to specify one or the other to utilize the feature.
 
 MATERIAL drops gather their config options from the Defaults section listed above. Any config option listed there can be used within any MATERIAL, PLAYER_HEAD, or customCommand drop. 'customCommand:' tells CD that you wish to setup a command to process like a drop for an EntityType. In order for this feature to function, it requires at minimum the 'command:' config option with a valid console formatted command present. You can also use multiple commands at once by listing them as demonstrated above.
 An example of a valid command might be 'effect give %player% strength %ranged_a% %ranged_b%'.
