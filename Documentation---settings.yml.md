@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.12.0 b771
+This page was last updated for LevelledMobs 3.13.0 b790
 ```
 
 ---
@@ -170,6 +170,19 @@ Since LM v2, we now fake the effect using packets through the ProtocolLib plugin
 As a backup solution we have this config which allows you to revert to a very similar process which LM v1 used to process nametags. It is not recommended that you alter this setting.
 
 **This setting is irreversible!**
+
+<br /><br />
+
+# Print LM Summon Command Results to Console/Player
+
+```yaml
+print-lm-summon-results: true
+```
+
+* `true` - When enabled, use of the LM Summon Command will be output into console.
+* `false` - When disabled, use of the LM Summon Command will not be output into console.
+
+This setting manages whether the LM Summon Command output text will be displayed in the console or not. Disabling this setting might be useful if you utilize the command regularly or repeatedly which might fill the console with notices.
 
 <br /><br />
 
