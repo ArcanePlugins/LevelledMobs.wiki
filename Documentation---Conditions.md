@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.8.1 b718
+This page was last updated for LevelledMobs 3.13.0 b793
 ```
 
 ***
@@ -71,7 +71,7 @@ conditions:
 |`min-distance-from-spawn:`<br />`max-distance-from-spawn:`|This checks whether the entity is within a specific minimum or maximum distance from the spawn coordinates.
 |`allowed-worldguard-regions:`|A `MODALLIST` config option; this represents a check against the WorldGuard region where the entity spawned.
 |`allowed-worldguard-region-owners:`|A `MODALLIST` config option; this represents a check against the owner list of a WorldGuard region where the entity spawned.
-|`allowed-spawn-reasons:`|A `MODALLIST` config option; this represents a check against possible spawn reason flags.<br />You can reference [the SpigotMC javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) regarding `CreatureSpawnEvent.SpawnReason` for the different options.
+|`allowed-spawn-reasons:`|A `MODALLIST` config option; this represents a check against possible spawn reason flags.<br />You can reference [the SpigotMC javadocs](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/event/entity/CreatureSpawnEvent.SpawnReason.html) regarding `CreatureSpawnEvent.SpawnReason` for the different options. You may also use `LM_SUMMON` or `LM_SPAWNER`, referring to entities greated from the `/lm summon` or `/lm spawner` commmand.
 |`custom-names:`|A `MODALLIST` config option; this represents a check against an entity's CustomName when a level is freshly applied, presuming it has one.
 |`entities:`|A `MODALLIST` config option; this represents the entities which the Custom Rule would apply to.
 |`biomes:`|A `MODALLIST` config option; this represents a check against the biome where the entity spawned.
