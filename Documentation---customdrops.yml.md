@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.12.2 b782
+This page was last updated for LevelledMobs 3.13.0 b793
 ```
 
 ***
@@ -37,8 +37,15 @@ defaults:
   nospawner: false
   equipped: 1.0
   equip-offhand: true
+  equip-on-helmet: false
   override: false
   maxdropgroup: 1
+  group-limits:
+    cap-select: -1
+    cap-per-item: -1
+    cap-total: -1
+    cap-equipped: -1
+    retries: 0
   priority: 0
   player-caused: true
   item_flags: ''
@@ -77,11 +84,13 @@ defaults:
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
 |`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
 |`equip-offhand:`|If `equipped:` was successful, and this setting is `true`, then it will equip the item to the off-hand rather than primary if it is unoccupied.
+|`equip-on-helmet:`|When set to `true`, if an item successfully equipped to a mob, that mob will attempt to equip the item to their helmet slot.
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`lore:`|This structure of config options allows you to set multiple lines of lore to apply to a `MATERIAL` or `PLAYER_HEAD` drop.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
 |`enchantments:`<br />`ENCHANTMENT:`  `X`<br />`ENCHANTMENT:`  `X: 0.5`<br />`shuffle:`  `default:`|This structure of config options allows you to apply enchantments to items.<br />Replace `ENCHANTMENT:` with the name of the enchantment, and replace `X` with the strength of that enchantment.<br />For example, `UNBREAKING: 2`.<br />You can also specify the chance of a specified enchantment level being applied to an item, by using `X: 0.5` beneath the `ENCHANTMENT:`; the `X` represents the strength of the enchantment, while the `0.5` represents the chance of that enchantment level being applied.<br />Within this section you can specify `shuffle: false`, which will process the enchantment level chances to apply in order rather than at random. The setting `default: X` will use the specified level if none of the enchantment level chances succeed.
 |`override:`|This will determine whether LM will process CD alongside the vanilla drops, or replace them entirely.
-|`maxdropgroup:`  `groupid:`|Using `groupid:` within multiple material items under the same `EntityType` or `drop-table:` will combine these CD into their own separately processed group. When combined which `maxdropgroup:`, which limits the number of drops within the same group can be dropped, and the various `chance:` config options, helps to chain tiers of drops together.
+|`maxdropgroup:`  `groupid:`|Using `groupid:` within multiple items under the same `EntityType` or `drop-table:` will combine these CD into their own separately processed group. `maxdropgroup:` applies a limit to the number of selected items from the same groupid to be chosen for processing.
+|`group-limits:`<br />`cap-select:`<br />`cap-per-item:`<br />`cap-total:`<br />`cap-equipped:`<br />`retries:`|The `group-limits:` settings include multiple cap checks to apply to items within the same `groupid:`. If any setting within `group-limits:` is set, then any value for `maxdropgroup:` will be ignored. <br /> `cap-select:` functions identically to the current `maxdropgroup:` setting; a limit to the number of items from the same groupid which will be selected for drop-processing. For example, if three items share the same `groupid:`, and I set `cap-select: 1`, then only one of those items will be selected for potential drop-processing. <br />`cap-per-item:` functions as a cap on the `amount:` of an item on a per-item basis. This is useful for when `retries:` are being used and you do not want the player to receive a lot of the same items.<br />`cap-total:` functions as a cap on the total quantity of items which can be dropped from all sources combined within the same `groupid:`.<br />`cap-equipped:` functions as a cap on the total number of items which an entity can successfully equip from the items within the same `groupid:`.<br />`retries:` functions as a re-roll ability, telling LM to re-process the items within the same `groupid:` X additional times after the first attempt. This provides the ability for a group of items to be processed multiple times in order to increase the odds for a drop or equip event to occur. 
 |`priority:`|By default, CD processes the drops in a similar fashion to how LM processes the rules tree.<br />By setting a `priority:` on an individual CD, you are letting certain items process first before others.
 |`player-caused:`|This represents the check on whether the entity's death was caused by a player, or whether it was environmental.<br />It is recommended that you do not change this from `true`, as making this `false` will cause any levelled entity who dies to potentially drop your special customized drops.
 |`overall_chance:`|This represents a percent chance of any of the EntityType's CD being processed at all. This only needs to be placed once for an EntityType, and if the chance fails, none of the CD for that EntityType will process.
