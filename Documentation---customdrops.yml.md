@@ -128,13 +128,18 @@ There are several placeholders available which you can use when combined with a 
 
 
 ```yml
+# As of LM 3.13.0 b793, PLAYER_HEAD is no longer available.
+# Refer to note below.
 - PLAYER_HEAD:
     mobhead-id: ''
     mobhead-texture: ''
+
 - MATERIAL:
+
 - ENCHANTED_BOOK:
     enchantments:
       ENCHANTMENT: X
+
 - customCommand:
     command: ''
     command: ['', '']
@@ -144,6 +149,34 @@ There are several placeholders available which you can use when combined with a 
 ```
 
 You can specify a PLAYER_HEAD block drop with it's own texture, using the UUID under `mobhead-id:` AND the TEXTURE value under `mobhead-texture:`. When using 3rd party custom-drops which utilize the PLAYER_HEAD material, you may use `mobhead-texture: 'none'` to prevent the texture from being changed by LevelledMobs, inheriting the texture from the 3rd party plugin provider. You can search online for 'minecraft player head database' to find appropriate values. While specifying both is good practice for redundancy, you are only required to specify one or the other to utilize the feature.
+
+***
+
+### Note: As of LM 3.13.0 b793, the `PLAYER_HEAD` material item has been removed.
+
+It has been replaced with a [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) compatibility included in our official [LM_Items](Download from https://www.spigotmc.org/resources/lm-items.102081/) plugin. In order to make the transition smoothly, here is an example of how to convert your `PLAYER_HEAD` into `- HeadDatabase:`.
+
+```yaml
+
+# Original Method:
+# https://minecraft-heads.com/custom-heads/humanoid/61942-demon-helmet
+  - PLAYER_HEAD:
+      mobhead-id: '56dffd7e-58c8-42ac-89df-48883a54636a'
+      mobhead-texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDU0MzM5NWYxOTU3Y2IzMzljMzA5ZjY5NWVkYjE1ZDgyOTNiNDA1ZWYyNjllZDcwYmY5YzhiNzdhNTUzZDc5ZiJ9fX0='
+      amount: 1
+      chance: 1.0
+
+# New Method (Requires LM_Items Addon)
+  - HeadDatabase:61942:
+      amount: 1
+      chance: 1.0
+
+```
+
+Now, instead of providing the `mobhead-id` and `mobhead-texture`, you supply the skull ID number from [Minecraft Heads](https://minecraft-heads.com/), which is provided in the URL of the skull which you select.
+For example, the url `https://minecraft-heads.com/custom-heads/humanoid/61942-demon-helmet` would have the ID `61942`.
+
+***
 
 MATERIAL drops gather their config options from the Defaults section listed above. Any config option listed there can be used within any MATERIAL, PLAYER_HEAD, or customCommand drop. 'customCommand:' tells CD that you wish to setup a command to process like a drop for an EntityType. In order for this feature to function, it requires at minimum the 'command:' config option with a valid console formatted command present. You can also use multiple commands at once by listing them as demonstrated above.
 An example of a valid command might be 'effect give %player% strength %ranged_a% %ranged_b%'.
