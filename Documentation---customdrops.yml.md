@@ -154,7 +154,7 @@ You can specify a PLAYER_HEAD block drop with it's own texture, using the UUID u
 
 ### Note: As of LM 3.13.0 b793, the `PLAYER_HEAD` material item has been removed.
 
-It has been replaced with a [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) compatibility included in our official [LM_Items](Download from https://www.spigotmc.org/resources/lm-items.102081/) plugin. In order to make the transition smoothly, here is an example of how to convert your `PLAYER_HEAD` into `- HeadDatabase:`.
+It has been replaced with a [HeadDatabase](https://www.spigotmc.org/resources/head-database.14280/) compatibility included in our official [LM_Items](https://www.spigotmc.org/resources/lm-items.102081/) plugin. In order to make the transition smoothly, here is an example of how to convert your `PLAYER_HEAD` into `- HeadDatabase:`.
 
 ```yaml
 
