@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.12.0 b771
+This page was last updated for LevelledMobs 3.13.0 b793
 ```
 
 ***
@@ -67,6 +67,9 @@ You can use multiple debug options, separated by commas.
 > ### On-Death Processing<br />
 > Options related to processes handled once a levelled entity has died.
 * `CUSTOM_DROPS` - Reports when a `CustomDrop` from LM has been processed.
+* `CUSTOM_EQUIPS` - Reports when a `CustomDrop` has items which can be equipped during spawn.
+* `MOB_GROUPS` - Reports the internal mob-group which the entity who has died was a part of.
+* `GROUP_LIMITS` - Reports the variables associated with `CustomDrops` `group-limits:` settings.
 * `CUSTOM_COMMANDS` - Reports when a `CustomCommand` from the `CustomDrop` system has been processed.
 * `SET_LEVELLED_ITEM_DROPS` - Reports when LM adjusts an entity's item drops.
 * `SET_LEVELLED_XP_DROPS` - Reports when LM adjusts an entity's experience drops.
