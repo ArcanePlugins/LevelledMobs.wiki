@@ -310,6 +310,7 @@ Below are examples of different custom rules which you can apply to your own fil
 ***
 
 > ### Custom Rules for Specified Coordinates
+> ```yaml
 >  - enabled: true
 >    name: 'Within Coordinates (Sample of Single Point Coordinate [1D-Point])'
 >    conditions:
