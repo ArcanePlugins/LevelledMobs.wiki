@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.13.0 b790
+This page was last updated for LevelledMobs 3.13.3 b801
 ```
 
 ---
@@ -83,10 +83,18 @@ It is not recommended that you change this setting.
 # Summon Command Spawn-Distance-from-Player
 
 ```yaml
-summon-command-spawn-distance-from-player: 5
+summon-command-spawn-max-distance-from-player: 5
 ```
 
-This will determine how far away from a player an entity will spawn when you utilize `/lm summon <quantity> <entity> <level> here`.
+This will determine the maximum distance from a player an entity will spawn when you utilize `/lm summon <quantity> <entity> <level> here`.
+
+<br />
+
+```yaml
+summon-command-spawn-min-distance-from-player: 3
+```
+
+This will determine the minimum distance from a player an entity will spawn when you utilize `/lm summon <quantity> <entity> <level> here`.
 
 <br /><br />
 
