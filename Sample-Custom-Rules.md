@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.9.0 b726
+This page was last updated for LevelledMobs 3.14.0 b808
 ```
 
 ***
@@ -10,9 +10,25 @@ Below are examples of different custom rules which you can apply to your own fil
 
 ***
 
+> ### Original Do-Not-Level Passive and Specific Entitytypes
+> ```yaml
+>   - enabled: true
+>     name: 'NoLevel All Passive + EntityTypes'
+>     use-preset: allowed_worlds
+>     conditions:
+>       entities:
+>         allowed-groups: [ 'all_passive_mobs' ]
+>         allowed-list: [ 'BABY_', 'BAT', 'ENDER_DRAGON', 'PHANTOM', 'RAVAGER', 'WANDERING_TRADER', 'VEX', 'VILLAGER', 'WARDEN', 'WITHER', 'ZOMBIE_VILLAGER' ]
+>     apply-settings:
+>       maxLevel: 0
+> ```
+> LevelledMobs 3.14.0 altered how we apply levels to entities and removed this long-standing custom rule which removed levels from all passive mobs and a select handful of individual entities. With 3.14.0, we now level these mobs but do not modify their stats.
+
+***
+
 > ### Custom Ender Dragon Levelling
 > ```yaml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - Ender Dragon Fight'
 >     use-preset: average_challenge
 >     conditions:
@@ -34,7 +50,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### Boss-Bar Style Nametag using Health Indicators
 > ```yml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - Boss Bar'
 >     use-preset: allowed_worlds, nametag_using_indicator
 >     apply-settings:
@@ -49,7 +65,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### Night Time Difficulty Increase
 > ```yml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - Difficulty Increase at Night'
 >     use-preset: allowed_worlds, advanced_challenge
 >     conditions:
@@ -64,7 +80,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### Deny Levelling in Specific Biomes
 > ```yml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - NoLevel Biomes'
 >     conditions:
 >       worlds:
@@ -80,7 +96,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### Customized Entity Name Based On Level
 > ```yml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - Level Dependent Zombie Custom Names'
 >     use-presets: allowed_worlds
 >     apply-settings:
@@ -101,7 +117,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### Nerfed Spawner Cube Entities
 > ```yml
->   - enabled: false
+>   - enabled: true
 >     name: 'CR - Nerfed Spawner Cubes'
 >     priority: 1
 >     use-preset: allowed_worlds
@@ -123,7 +139,7 @@ Below are examples of different custom rules which you can apply to your own fil
 
 > ### NBT-API | Startled Creepers!
 > ```yml
->   - enabled: false
+>   - enabled: true
 > #   This rule requires the soft-dependency NBT-API to function!
 > #   Make sure you have it installed prior to enabling this rule!
 >     name: 'CR - NBT - 20% Startled Creepers, Short Fuse'
