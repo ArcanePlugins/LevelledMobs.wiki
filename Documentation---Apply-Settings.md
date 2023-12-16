@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.12.1 b778
+This page was last updated for LevelledMobs 3.14.0 b810
 ```
 
 ***
@@ -10,24 +10,29 @@ These represent the many various settings and qualities which are applied utiliz
 
 ```yml
 apply-settings:
+
   baby-mobs-inherit-adult-setting: true
-  creature-death-nametag: '%tiered%Lvl %mob-lvl%&8 | &f%entity-name%'
-  death-messages:
-    1: ['%player% was killed by %death_nametag%!']
-  creeper-max-damage-radius: 3
   level-inheritance: true
+  passenger-match-level: true
+
   maxLevel: 25
   minLevel: 1
+
   nametag: '&8&l༺ %tiered%Lvl %mob-lvl%&8 | &f%displayname%&8 | &f%entity-health-rounded% %tiered%%heart_symbol% &r%health-indicator% &8&l༻'
   nametag-always-visible-time: 4000
   nametag-placeholder-unlevelled: ''
   nametag-placeholder-levelled: ''
   nametag-visibility-method: ['TARGETED', 'TRACKING', 'ATTACKED']
+  creature-death-nametag: '%tiered%Lvl %mob-lvl%&8 | &f%entity-name%'
+  death-messages:
+    1: ['%player% was killed by %death_nametag%!']
+
   nbt-data: ''
   sunlight-intensity: 5
-  passenger-match-level: true
+
   use-custom-item-drops-for-mobs: false
   use-droptable-id: ''
+
   lock-entity: false
 
   entity-name-override:
@@ -54,55 +59,60 @@ apply-settings:
       default: '&#FFFFFF' #White
     merge: true
 
-    multipliers:
-#     Stacked Multipliers
-      use-stacked: true
-      max-health: ['5.0', 'STACKED']
-#     All Entities/Default Attributes
-      max-health: 5.0
-      movement-speed: 0.15
-      attack-damage: 2.25
-      ranged-attack-damage: 2.0
-      creeper-blast-damage: 1.0
-      follow-range: 0
-      item-drop: 3
-      xp-drop: 5
-#     Special Multipliers (0.0 Min - 1.0 Max)
-      armor-bonus: 0.25
-      armor-toughness: 0.15
-      attack-knockback: 0.25
-      knockback-resistance: 0.2
-      zombie-spawn-reinforcements: 0.25
+  multipliers:
+#   Stacked Multipliers
+    use-stacked: true
+    max-health: ['5.0', 'STACKED']
+#   All Entities/Default Attributes
+    max-health: 5.0
+    movement-speed: 0.15
+    attack-damage: 2.25
+    ranged-attack-damage: 2.0
+    creeper-blast-damage: 1.0
+    follow-range: 0
+    item-drop: 3
+    xp-drop: 5
+#   Special Multipliers (0.0 Min - 1.0 Max)
+    armor-bonus: 0.25
+    armor-toughness: 0.15
+    attack-knockback: 0.25
+    knockback-resistance: 0.2
+    zombie-spawn-reinforcements: 0.25
 
-      vanilla-bonus: ['']
+  multipliers:
+    vanilla-bonus: ['']
+ 
+  multipliers:
+    custom-mob-level:
+      EntityType:
+        max-health: 5.0
+        movement-speed: 0.15
+        attack-damage: 2.25
+        ranged-attack-damage: 2.0
+        creeper-blast-damage: 1.0
+        item-drop: 3
+        xp-drop: 5
 
-      custom-mob-level:
-        EntityType:
-          max-health: 5.0
-          movement-speed: 0.15
-          attack-damage: 2.25
-          ranged-attack-damage: 2.0
-          creeper-blast-damage: 1.0
-          item-drop: 3
-          xp-drop: 5
-    tiered-coloring:
-      1-5: '&#22E76B' #Green
-      6-10: '&#528CFF' #Blue
-      11-15: '&#FFCD56' #Yellow
-      16-20: '&#F2003D' #Red
-      21-25: '&#B447FF' #Purple
-      LVL-LVL: 'color'
-      default: '&#FFFFFF' #White
+  creeper-max-damage-radius: 3
 
-    maximum-death-in-chunk-threshold: 0
-    max-adjacent-chunks: 3
-    chunk-max-cooldown-seconds: 300
-    disable-vanilla-drops-on-chunk-max: false
-    disable-item-boost-on-chunk-max: true
-    disable-xp-boost-on-chunk-max: true
+  tiered-coloring:
+    1-5: '&#22E76B' #Green
+    6-10: '&#528CFF' #Blue
+    11-15: '&#FFCD56' #Yellow
+    16-20: '&#F2003D' #Red
+    21-25: '&#B447FF' #Purple
+    LVL-LVL: 'color'
+    default: '&#FFFFFF' #White
 
-    spawner-particles: 'SOUL'
-    spawner-particles-count: 10
+  maximum-death-in-chunk-threshold: 0
+  max-adjacent-chunks: 3
+  chunk-max-cooldown-seconds: 300
+  disable-vanilla-drops-on-chunk-max: false
+  disable-item-boost-on-chunk-max: true
+  disable-xp-boost-on-chunk-max: true
+
+  spawner-particles: 'SOUL'
+  spawner-particles-count: 10
 ```
 
 > ### Here is the formula used when calculating the Default Multipliers.<br />
