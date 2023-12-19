@@ -15,6 +15,7 @@
 *   [🔧 Settings (settings.yml)](https://github.com/lokka30/LevelledMobs/wiki/Documentation---settings.yml)
     *   [Debugging](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Debug-Misc)
 *   [📃 Rules (rules.yml)](https://github.com/lokka30/LevelledMobs/wiki/Documentation---rules.yml)
+    *   [Presets](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Presets)
     *   [Conditions](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Conditions)
     *   [Strategies](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies)
     *   [Apply-Settings](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Apply-Settings)
