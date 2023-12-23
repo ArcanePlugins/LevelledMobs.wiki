@@ -137,6 +137,7 @@ Below consists of a list of premade, built-in placeholders which can be used whe
 |:-:|:---
 |`%displayname%`|This represents the killed entity's CustomName field.
 |`%health-indicator%`|This represents the health-indicator bar system.
+|`%health-indicator-color%`|This represents the tier-color output only from health-indicator system.
 |`%mob-lvl%`|This represents the killed entity's level.
 |`%entity-name%`|This represents the killed entity's EntityType.
 |`%levelledmobs_killed-by%`|This represents the EntityType of the last entity to kill a player.
