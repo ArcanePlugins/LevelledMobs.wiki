@@ -1,6 +1,14 @@
 ```
-This page was last updated for LevelledMobs 3.13.0 b793
+This page was last updated for LevelledMobs 3.14.0 b815
 ```
+
+***
+
+### Note: As of LM 3.14.0 b815, the `debug-misc:` section of the file has been removed.
+
+It has been replaced with the `/lm debug` series of commands which now allow for stricter and filters results.
+
+Check [the debug command structure](https://github.com/ArcanePlugins/LevelledMobs/wiki/Commands#levelledmobs-debug) for how to handle debug situations in the future.
 
 ***
 
