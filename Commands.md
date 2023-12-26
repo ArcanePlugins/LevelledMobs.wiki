@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.2.0 b520
+This page was last updated for LevelledMobs 3.14.0 b815
 ```
 
 ***
@@ -88,8 +88,54 @@ To view the permissions in more depth, please see the Permissions page of this w
   * Requires permissions `levelledmobs.command` and `levelledmobs.command.reload`
 
 # /levelledmobs debug
-  * This initiates the Debug branch of LevelledMobs. In the future, you will be able to enable and disable Debug options via command instead of through the `settings.yml` file alone.
-  * Check back for updates!
+  * This initiates the Debug branch of LevelledMobs.
+    * `chunk-kill-count reset`        - this will reset the chunk-kill-max counts to zero
+    * `create-zip`                    - this will initiate the debug zip folder creation
+    * `lew-clear`                     - this will clear all LivingEntityWrappers (LEW) in memory
+    * `lew-debug`                     - this will display information associated with LivingEntityWrappers (LEW) in memory
+    * `mylocation`                    - this will provide exact coordinates for the player
+    * `nbt-dump`                      - this will output any nbt data associated with the item in the players hand
+    * `show-customdrops`              - this will output all registered custom-drop items
+    * `spawn-distance`                - this will output the current distance the player is from spawn
+  * The following commands are part of the larger debug assessment and filtering system:
+    * `disable`                       - this will disable the output of the debug system
+    * `enable`                        - this will enable the output of the debug system according to established filters 
+    * `enable-all`                    - this will enable the output of the debug system disregarding established filters
+    * `enable-timer X`                - where X is an amount of time, this enables the debug system, matching filters, for a set amount of time
+    * `view-debug-status`             - this will display the enabled or disable status of the debug system, alongside any applied filters or time remaining
+    * `output-debug`                  - this will initiate the debug output selection
+      * `to-console`                  - this will output all debug messages into the console
+      * `to-chat`                     - this will output all debug messages into in-game chat
+      * `to-both`                     - this will output all debug messages into both console and the in-game chat
+    * `filter-results`                - this will initiate the debug filters for the system
+      * `clear-all filters`           - this will clear any currently applied filters
+      * `set-distance-from-players`   - this will set the distance measured in blocks from the player(s) where debug will listen for events
+      * `listen-for`                  - this will initiate the debug listener selection
+        * `failure`                   - this will listen for any failed processing of selected debug events
+        * `success`                   - this will listen for any successful processing of selected debug events
+        * `both`                      - this will listen to failed or successful processing of selected debug events
+      * `set-debug`                   - this will initiate the selection of debug flags section
+        * `add X`                     - this will add the selected (X) option to the `set-debug` filter
+        * `remove X`                  - this will remove the selected (X) option from the `set-debug` filter
+        * `clear`                     - this will clear the `set-debug` filter
+          * <details><summary>Click for all set-debug options</summary>- `Temporary Link` - This <a href="https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---Debug-Misc">link</a> will provide available flags until section is populated<br />- `Option1` - Description<br />- `Option2` - Description<br />- `Option3` - Description<br /></details>
+      * `set-entities`                - this will initiate the selection of the entity flags section
+        * `add X`                     - this will add the selected (X) entity to the `set-entity` filter
+        * `remove X`                  - this will remove the selected (X) entity from the `set-entity` filter
+        * `clear`                     - this will clear the `set-entity` filter
+          * <details><summary>Click for all set-entity options</summary>- `Direct Link to Javadocs` - This <a href="https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html">link</a> will provide all possible EntityTypes associated with this filter. This system is designed to only work on mob-like entities (no paintings, text_display, etc.)</details>
+      * `set-players`                 - this will initiate the selection of players around which debug results are collected
+        * `add X`                     - this will add the selected (X) player to the `set-players` filter
+        * `remove X`                  - this will remove the selected (X) player from the `set-players` filter
+        * `clear`                     - this will clear all players from the `set-players` filter
+      * `set-rules`                   - this will initiate the selection of any rules-based flags section
+        * `add X`                     - this will add the selected (X) rule-check to the `set-rules` filter
+        * `remove X`                  - this will remove the selected (X) rule-check from the `set-rules` filter
+        * `clear`                     - this will clear all rules from the `set-rules` filter
+      * `set-y-height`                - this will initiate the min and max y-height condition filter section
+        * `max-y-height`              - this will limit all debug queries to a maximum y-height
+        * `min-y-height`              - this will limit all debug queries to a minimum y-height
+        * `clear`                     - this will clear the min and max y-height condition filter
 
 # /levelledmobs info
   * This subcommand prints information about the version of the plugin installed, including its name, version, author, description, list of supported Minecraft versions and the great code contributors that also made this plugin possible.
