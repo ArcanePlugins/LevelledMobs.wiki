@@ -121,8 +121,8 @@ There are several placeholders available which you can use when combined with a 
 |`%entity-name%`|This represents the killed entity's EntityType.
 |`%entity-max-health%`|This represents the killed entity's maximum health, exactly.
 |`%entity-max-health-rounded%`|This represents the killed entity's maximum health, rounded to nearest whole number.
-|`%mob-scale%`|This multiplies the configured `mob-scale:` by the `mob-level:` and produces a value.
-|`%mob-scale-rounded%`|This multiplies the configured `mob-scale:` by the `mob-level:` and produces a value, which is rounded.
+|`%mob-scale%`|This multiplies the configured `mob-scale:` by the mob level and produces a value.
+|`%mob-scale-rounded%`|This multiplies the configured `mob-scale:` by the mob level and produces a value, which is rounded.
 |`%wg_region%`|This represents the WorldGuard region where the entity died.
 |`%world%`|This represents the world name where the entity died.
 |`%X%` `%Y%` `%Z%`|This represents the three coordinate points for the location of the entity's death.
