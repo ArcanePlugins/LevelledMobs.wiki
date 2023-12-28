@@ -6,7 +6,7 @@ This page was last updated for LevelledMobs 3.14.0 b815
 
 ### Note: As of LM 3.14.0 b815, the `debug-misc:` section of the file has been deprecated.
 
-It has been replaced with the `/lm debug` series of commands which now allow for stricter and filters results.
+It has been replaced with the `/lm debug` series of commands which now allow for stricter and filtered results.
 
 Check [the debug command structure](https://github.com/ArcanePlugins/LevelledMobs/wiki/Commands#levelledmobs-debug) for how to handle debug situations in the future.
 
