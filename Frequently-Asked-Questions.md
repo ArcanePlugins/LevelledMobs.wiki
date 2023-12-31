@@ -309,8 +309,8 @@ Update it to:
       entities:
         allowed-groups: [ 'all_passive_mobs' ]
         allowed-list: [ 'BABY_', 'WANDERING_TRADER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'BAT' ]
-   apply-settings:
-     maxLevel: 0
+    apply-settings:
+      maxLevel: 0
 ```
 After you save the file, run `/lm rules force_all`
 
