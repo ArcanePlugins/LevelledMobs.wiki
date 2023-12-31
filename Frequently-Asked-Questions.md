@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.9.2 b734
+This page was last updated for LevelledMobs 3.14.1 b817
 
 Note that any approximated line numbers may become outdated as we update the configuration files.
 ```
@@ -282,6 +282,37 @@ allowed-list: [ 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDER
 
 How this area of rules.yml works by default, is that any mobs that pass the condition check (which checks their Entity Type e.g. `WITHER_SKELETON`),
 are set to 'Level 0', i.e., they have no level.
+
+</details>
+
+## How to remove nametags from passive mobs ##
+
+<details>
+<summary>See answer</summary>
+
+In rules.yml locate this rule:
+```yml
+  - enabled: true
+    name: 'No Stat Change for Specific Entities'
+    use-preset: vanilla_challenge, nametag_no_level
+    conditions:
+      entities:
+        allowed-groups: [ 'all_passive_mobs' ]
+        allowed-list: [ 'BABY_', 'WANDERING_TRADER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'BAT' ]
+```
+Update it to:
+```yml
+  - enabled: true
+    name: 'No Stat Change for Specific Entities'
+    use-preset: vanilla_challenge, nametag_no_level
+    conditions:
+      entities:
+        allowed-groups: [ 'all_passive_mobs' ]
+        allowed-list: [ 'BABY_', 'WANDERING_TRADER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'BAT' ]
+   apply-settings:
+     maxLevel: 0
+```
+After you save the file, run `/lm rules force_all`
 
 </details>
 
