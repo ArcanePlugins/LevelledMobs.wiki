@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.14.1 b817
+This page was last updated for LevelledMobs 3.14.2 b819
 
 Note that any approximated line numbers may become outdated as we update the configuration files.
 ```
@@ -221,70 +221,6 @@ Make sure `allowed-list` line starts with the YAML comment symbol (`#`) so it is
 
 </details>
 
-## How do I make Mob X a levelled mob?
-
-### Also: Why are baby zombies, wardens, etc. not levelled?
-
-<details>
-<summary>See answer</summary>
-
-By default, the following mobs are not levelled:
-
-- Passive Mobs
-- Baby Mobs (baby zombies, etc)
-- Ravagers, Ender Dragons, Withers, Wardens
-- Villagers, Zombie Villagers, Wandering Traders
-- Phantoms and Bats
-
-> **Note**: Mobs from spawners are also not levelled by default, we
-have answered how to change this in another answer on the FAQ Wiki page.
-
-Around line `399` in `rules.yml`, you should see something like this:
-
-```yaml
-custom-rules:
-  - enabled: true
-    name: 'CR - NoLevel All Passive + EntityTypes'
-    use-preset: allowed_worlds
-    conditions:
-      entities:
-        allowed-groups: [ 'all_passive_mobs' ]
-        allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-    apply-settings:
-      maxLevel: 0
-```
-
-To make passive mobs levelled, change:
-
-```yaml
-allowed-groups: [ 'all_passive_mobs' ]
-```
-
-to:
-
-```yaml
-allowed-groups: []
-```
-
-To make one of the non-levelled mob types levelled, simply remove
-it from the `allowed-list` line. For example, to make baby mobs
-levelled, change:
-
-```yaml
-allowed-list: [ 'BABY_', 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-```
-
-to:
-
-```yaml
-allowed-list: [ 'ENDER_DRAGON', 'WITHER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'WANDERING_TRADER', 'PHANTOM', 'BAT', 'RAVAGER', 'WARDEN' ]
-```
-
-How this area of rules.yml works by default, is that any mobs that pass the condition check (which checks their Entity Type e.g. `WITHER_SKELETON`),
-are set to 'Level 0', i.e., they have no level.
-
-</details>
-
 ## How to remove nametags from passive mobs ##
 
 <details>
@@ -310,7 +246,8 @@ Update it to:
         allowed-groups: [ 'all_passive_mobs' ]
         allowed-list: [ 'BABY_', 'WANDERING_TRADER', 'VILLAGER', 'ZOMBIE_VILLAGER', 'BAT' ]
     apply-settings:
-      maxLevel: 0
+      nametag: disabled
+      nametag-visibility-method: DISABLED
 ```
 After you save the file, run `/lm rules force_all`
 
@@ -671,34 +608,43 @@ apply to existing levelled mobs on your server. This will re-level every loaded 
 
 </details>
 
-## How do I make mobs from Monster Spawners levelled?
+## How do I make mobs from Monster Spawners not be levelled?
 
 <details>
 <summary>See answer</summary>
 
-> **Note**: We have chosen to not make mobs from spawners levelled by
-default to keep things balanced. We recommend you make spawner mobs
-not have drop bonuses. We also recommend that spawner mobs do not
-have their health changed if you wish to not break mob farms that rely
-on fall damage.
+> **Note**: Prior to LM 3.14.1, we did not level Spawner mobs by default.
+This was done to keep things balanced. We have now made it so that they are
+levelled by default, however have altered stats in order to reduce and
+prevent farm breakage.
 
-Approximately line `325` in `rules.yml`, in the `allowed-spawn-reasons` section, change:
+You can modify the custom rule which handles the Spawner cube entities:
 
 ```yaml
-conditions:
+  - enabled: true
+    name: 'Spawner Cube Entities'
+    use-preset: basic_challenge
+    conditions:
+      allowed-spawn-reasons: ['SPAWNER']
+    strategies:
+      weighted-random: true
+    apply-settings:
+      maxLevel: 5
+      multipliers:
+        max-health: 0.0 #For Farms
+      entity-name-override:
+        all_entities: 'Spawner %displayname%'
+```
+
+If you'd prefer that Spawner cube entities did not have levels or nametags, you
+can disable this custom rule and then return the original `allowed-spawn-reasons:`
+condition to the `default-rule:` as demonstrated below:
+
+```yaml
+  conditions:
     allowed-spawn-reasons:
         excluded-list: [ 'SPAWNER' ]
 ```
-
-to:
-
-```yaml
-conditions:
-    allowed-spawn-reasons:
-        excluded-list: []
-```
-
-This will make all mobs from Monster Spawners have a level.
 
 </details>
 
