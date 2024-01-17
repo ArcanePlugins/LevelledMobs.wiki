@@ -421,7 +421,7 @@ strategies:
     variable: '%level%'
 ```
 
-If you are going to use any other `variable`, you will want to set `match-level` and `use-player-max-level` to `false`, as they will override the `variable` settings. Refer to the
+In order to use the tiers, you will need to set `match-level` and `use-player-max-level` to `false`, as they will ignore the tier section. Refer to the
 [wiki for Player Levelling](https://github.com/lokka30/LevelledMobs/wiki/Documentation---Strategies#player-variable-modifier)
 regarding the various settings and their descriptions.
 
