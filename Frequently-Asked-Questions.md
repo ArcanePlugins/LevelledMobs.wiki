@@ -240,7 +240,7 @@ Update it to:
 ```yml
   - enabled: true
     name: 'No Stat Change for Specific Entities'
-    use-preset: vanilla_challenge, nametag_no_level
+    use-preset: vanilla_challenge
     conditions:
       entities:
         allowed-groups: [ 'all_passive_mobs' ]
@@ -249,7 +249,13 @@ Update it to:
       nametag: disabled
       nametag-visibility-method: DISABLED
 ```
-After you save the file, run `/lm rules force_all`
+Notice that we have removed the `nametag_no_level` preset and disabled nametags specifically for those entities.
+
+While they are still technically levelled mobs, their level is one and their stats are unchanged from vanilla; effectively making them unlevelled.
+
+We recommend leaving them considered as levelled by LevelledMobs, as it will allow you to modify their drops and apply other modifications to the entities if you so desire. If you truly want to return the passive mobs or other entities to an un-levelled state, then please check out this [sample custom rule](https://github.com/ArcanePlugins/LevelledMobs/wiki/Sample-Custom-Rules#original-do-not-level-passive-and-specific-entitytypes) which does this.
+
+After you've made the changes and saved the file, run `/lm rules force_all` to update all mobs to the new rules.
 
 </details>
 
