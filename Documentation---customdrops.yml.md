@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.14.0 b815
+This page was last updated for LevelledMobs 3.15.0 b824
 ```
 
 ***
@@ -74,7 +74,7 @@ defaults:
 
 |Config Line Option|Description
 |:-:|:---
-|`chance:`|This represents the percent chance of an individual CD being dropped.
+|`chance:`|This represents the percent chance of an individual CD being dropped. Supports [sliding values](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---customdrops.yml#sliding-values).
 |`use-chunk-kill-max:`|If the chunk kill count system is enabled in rules.yml, then setting this to true will cause the custom drop to not drop once the threshold has been met, until the cooldown time expires.
 |`amount:`|This represents the number of individual CD being dropped. This may be ranged, such as `1-3`, where a value is randomly selected from between the two min/max values.
 |`minLevel:`  `maxLevel:`|This represents the minimum and maximum level required of the entity before an individual CD will drop.<br />Replace with `-1` to disable the particular level check.
@@ -82,7 +82,7 @@ defaults:
 |`custommodeldata:`|This is an advanced config option; This represents a custom model to apply to the material CD.
 |`nomultiplier:`|This represents the check whether a CD will or will not multiply according to the `item-drop:` value of the killed entity.
 |`nospawner:`|This represents the check whether a CD will or will not apply to an entity spawned by a Spawner Cube.
-|`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish).
+|`equipped:`|This represents the percent chance of an individual CD being equipped by the entity if it is able to.<br />It will first attempt to place in the hands, then the skull, and otherwise will ignore if the entity could not normally equip an item (such as Silverfish). Supports [Sliding values](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---customdrops.yml#sliding-values).
 |`equip-offhand:`|If `equipped:` was successful, and this setting is `true`, then it will equip the item to the off-hand rather than primary if it is unoccupied.
 |`equip-on-helmet:`|When set to `true`, if an item successfully equipped to a mob, that mob will attempt to equip the item to their helmet slot.
 |`name:`|This represents the name to apply to the material drop when it is used on a `MATERIAL` or `PLAYER_HEAD` drop.<br />When used for a `customCommand`, it is merely a debug value.<br />You can use Minecraft's color code or if your server software supports it, HEX colors!
@@ -93,7 +93,7 @@ defaults:
 |`group-limits:`<br />`cap-select:`<br />`cap-per-item:`<br />`cap-total:`<br />`cap-equipped:`<br />`retries:`|The `group-limits:` settings include multiple cap checks to apply to items within the same `groupid:`. If any setting within `group-limits:` is set, then any value for `maxdropgroup:` will be ignored. <br /> `cap-select:` functions identically to the current `maxdropgroup:` setting; a limit to the number of items from the same groupid which will be selected for drop-processing. For example, if three items share the same `groupid:`, and I set `cap-select: 1`, then only one of those items will be selected for potential drop-processing. <br />`cap-per-item:` functions as a cap on the `amount:` of an item on a per-item basis. This is useful for when `retries:` are being used and you do not want the player to receive a lot of the same items.<br />`cap-total:` functions as a cap on the total quantity of items which can be dropped from all sources combined within the same `groupid:`.<br />`cap-equipped:` functions as a cap on the total number of items which an entity can successfully equip from the items within the same `groupid:`.<br />`retries:` functions as a re-roll ability, telling LM to re-process the items within the same `groupid:` X additional times after the first attempt. This provides the ability for a group of items to be processed multiple times in order to increase the odds for a drop or equip event to occur. 
 |`priority:`|By default, CD processes the drops in a similar fashion to how LM processes the rules tree.<br />By setting a `priority:` on an individual CD, you are letting certain items process first before others.
 |`player-caused:`|This represents the check on whether the entity's death was caused by a player, or whether it was environmental.<br />It is recommended that you do not change this from `true`, as making this `false` will cause any levelled entity who dies to potentially drop your special customized drops.
-|`overall_chance:`|This represents a percent chance of any of the EntityType's CD being processed at all. This only needs to be placed once for an EntityType, and if the chance fails, none of the CD for that EntityType will process.
+|`overall_chance:`|This represents a percent chance of any of the EntityType's CD being processed at all. This only needs to be placed once for an EntityType, and if the chance fails, none of the CD for that EntityType will process. Supports [Sliding values](https://github.com/ArcanePlugins/LevelledMobs/wiki/Documentation---customdrops.yml#sliding-values).
 |`nbt-data:`|This allows you to specify any NBT data to apply to a material drop.<br />**NOTE:** This requires the soft-dependency **[NBT-API](https://www.spigotmc.org/resources/nbt-api.7939/)**
 |`item_flags:`|This allows you to specify the various `ITEM_FLAGS` that Minecraft provides to apply to materials.<br />`HIDE_ATTRIBUTES` - Will hide attributes, like damage.<br />`HIDE_DESTROYS` - Will hide what the Item can destroy.<br />`HIDE_DYES` - Will hide the dye color applied to Item.<br />`HIDE_ENCHANTS` - Will hide enchantments on Item.<br />`HIDE_PLACED_ON` - Will hide where the Item can be placed.<br />`HIDE_POTION_EFFECTS` - Will hide potion effects placed on the Item.<br />`HIDE_UNBREAKABLE` - Will hide unbreakable status of Item.
 |`only-drop-if-equipped:`|This represents a check, if an Entity has `equipped:` the item successfully, whether the `chance:` to drop will apply. If set to `true`, then only if the item was successfully equipped will the `chance:` be attempted in the drop. If set to `false`, then the item will attempt to drop regardless of it's equipped status.
@@ -107,6 +107,28 @@ defaults:
 |`run-on-spawn`|Applicable only to custom commands, determines if it will be executed when a mob spawns in
 |`run-on-death`|Applicable only to custom commands, determines if it will be executed when a mob dies
 |`delay`|Applicable only to custom commands, this is the number of ticks that will elapse before the command is executed
+
+# Sliding Values
+There are three options that support sliding values; `chance`, `equipped` and `overall_chance`.
+You can either use a decimal to represent a percent or assign tiers that represent a level range and an assignment range.
+The syntax is:
+```yaml
+chance:
+  lvl-lvl: assignment-assignment
+# OR:
+chance: 0.5 # 50% chance
+```
+On the left side you put the min and max levels that the tier can match, then on the right side put the min and max chance those level ranges will use. If the mob level is between the min and max then it will scale the min and max assignment.
+Example:
+```yml
+  - IRON_SWORD:
+      chance:
+        1-10: 0.2-0.8
+        11-20: 1.0
+```
+In the above example, level 1 mobs will have a 20% chance. Level 10 mobs will have 80% chance and any mob levels in between will scale accordingly.
+For mobs levelled 11 through 20, they will have a 100% chance. Any mob levels without an assignment will have 0% chance, such as level 21+ in the above example.
+
 
 # Further Drop and Command Attributes
 While both material and command drops can utilize any of the Default config options listed above, there are two instances where special config options are available.
