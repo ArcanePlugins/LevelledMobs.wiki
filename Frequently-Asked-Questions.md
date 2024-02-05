@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.14.2 b819
+This page was last updated for LevelledMobs 3.15.0 b824
 
 Note that any approximated line numbers may become outdated as we update the configuration files.
 ```
@@ -51,16 +51,15 @@ default-rule:
     #- lvl-mod_apply-variance
 ```
 
-The first preset, `allowed_worlds`, sets the conditions for what worlds that LevelledMobs will apply. If you refer to the preset of the same name, you can see that we allow LevelledMobs in 'all worlds except for `world_the_end`'. 
+The first preset, `default_worlds` (older configs used `allowed_worlds`), sets the conditions for what worlds that LevelledMobs will apply. If you refer to the preset of the same name, you can see that we allow LevelledMobs in all worlds by default but that can be changed. 
 
 ```yaml
-  allowed_worlds:
-    # This controls the allowed worlds to apply levels too.
-    name: 'Excluded Worldlist'
+  default_worlds:
+    name: 'Default Worlds'
     conditions:
       worlds:
-        # allowed-list: ['*']
-        excluded-list: [ 'world_the_end' ]
+        allowed-list: ['*']
+        #excluded-list: [ 'world_the_end' ]
 ```
 
 The second preset, `nametag_using_numbers`, controls a majority of the nametag related settings. This system has a similar preset called `nametag_using_indicators` which functions essentially the same, but uses a secondary system to add distinction to the ability. Either way, you can choose to edit it to your liking.
@@ -173,15 +172,15 @@ After everything you're still confused or have a question? Don't hesitate to com
 <details>
 <summary>See answer</summary>
 
-Around line 180 in `rules.yml`, you should see the `allowed_worlds` preset:
+Around line 133 in `rules.yml`, you should see the `default_worlds` preset (older configs: `allowed_worlds`):
+
 ```yaml
- allowed_worlds:
-    # This controls the allowed worlds to apply levels too.
-    name: 'Excluded Worldlist'
+  default_worlds:
+    name: 'Default Worlds'
     conditions:
       worlds:
-        # allowed-list: ['*']
-        excluded-list: [ 'world_the_end' ]
+        allowed-list: ['*']
+        #excluded-list: [ 'world_the_end' ]
 ```
 
 ### Whitelist
