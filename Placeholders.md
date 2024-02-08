@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.13.0 b789
+This page was last updated for LevelledMobs 3.15.0 b824
 ```
 
 ---
@@ -21,7 +21,7 @@ This page was last updated for LevelledMobs 3.13.0 b789
 |%health-indicator%|This represents the health-indicator bar system.  
 |%health-indicator-color%|This represents the current color output from the health-indicator bar system.
 |%mob-lvl%|This represents the killed entity's level.  
-|%entity-name%|This represents the killed entity's EntityType.  
+|%entity-name%|This represents the killed entity's name, sanitized and cleaned up.
 |%entity-health%|This represents the killed entity's health, exactly.  
 |%entity-health-rounded%|This represents the killed entity's health, rounded to nearest whole exactly.  
 |%entity-max-health%|This represents the killed entity's maximum health, exactly.  
