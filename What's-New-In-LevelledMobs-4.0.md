@@ -16,7 +16,7 @@ After achieving code parity with the existing live version, new features were ad
 * new `external-plugins` condition that replaces `level-plugins` and includes user defined plugin detection
 * new file `externalplugins.yml` where users can add definitions to detect mobs from any 3rd party plugin. Can also define a placeholder than can be used in nametags and other places.
 
-# Changes features
+# Changed features
 * project-wide namespace was changed to `io.github.arcaneplugins.levelledmobs`. This will break existing 3rd party integrations into LevelledMobs.
 * commands `/lm rules show_rule`, `/lm rules_show_all` and `/lm rules show_effective` have a much better formatted output with friendly names for each value and is grouped into categories.
 
