@@ -5,7 +5,7 @@ This page was last updated for LevelledMobs 4.0.0
 Here is a summary of what's new and changed in LevelledMobs 4.0 (work in progress)
 
 LM 4.0 is a fork of the existing 3.x codebase from 3.15.0 b821 and converted into Kotlin.
-This is a change of plan from the original plan which was to start a new code base from scratch.
+This is a change of plan from the original vision which was to start a new code base from scratch with completely different rules and settings.
 After achieving code parity with the existing live version, new features were added one by one.
 
 # New features
