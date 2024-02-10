@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 3.15.0 b824
+This page was last updated for LevelledMobs 3.15.1 b826
 ```
 
 ---
@@ -17,15 +17,16 @@ This page was last updated for LevelledMobs 3.15.0 b824
 
 |Placeholder|Description  
 |:-:|:---  
-|%displayname%|This represents the killed entity's CustomName field.  
+|%displayname%|This represents the entity's CustomName field.  
 |%health-indicator%|This represents the health-indicator bar system.  
 |%health-indicator-color%|This represents the current color output from the health-indicator bar system.
-|%mob-lvl%|This represents the killed entity's level.  
-|%entity-name%|This represents the killed entity's name, sanitized and cleaned up.
-|%entity-health%|This represents the killed entity's health, exactly.  
-|%entity-health-rounded%|This represents the killed entity's health, rounded to nearest whole exactly.  
-|%entity-max-health%|This represents the killed entity's maximum health, exactly.  
-|%entity-max-health-rounded%|This represents the killed entity's maximum health, rounded to nearest whole number.  
+|%mob-lvl%|This represents the entity's level.  
+|%entity-name%|This represents the entity's name, sanitized and cleaned up.
+|%entity-name-raw%|This represents the entity's EntityType.
+|%entity-health%|This represents the entity's health, exactly.  
+|%entity-health-rounded%|This represents the entity's health, rounded to nearest whole exactly.  
+|%entity-max-health%|This represents the entity's maximum health, exactly.  
+|%entity-max-health-rounded%|This represents the entity's maximum health, rounded to nearest whole number.  
 |%heart\_symbol%|This represents the symbol \`♥\`.  
 |%tiered%|This represents the effective color as selected by \`tiered-coloring:\`.  
 |%wg\_region%|This represents the WorldGuard region where the entity died.  
