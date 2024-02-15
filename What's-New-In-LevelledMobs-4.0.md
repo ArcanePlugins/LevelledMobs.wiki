@@ -1,5 +1,5 @@
 ```
-This page was last updated for LevelledMobs 4.0.0
+This page was last updated for LevelledMobs 4.0.0 b1
 ```
 
 Here is a summary of what's new and changed in LevelledMobs 4.0 (work in progress)
@@ -23,3 +23,11 @@ After achieving code parity with the existing live version, new features were ad
 # Removed features
 * removed support for Minecraft versions 1.18 and older
 * rule priority is now completely gone
+
+# Bug fixes
+* no longer will mobs receive a small empty nametag when used with certain rule configurations
+
+# Misc
+* changed to Gradle from Maven
+* most commands use dashes instead of underscores (such as `/lm rules show-rule`)
+* the console logger uses a different format
