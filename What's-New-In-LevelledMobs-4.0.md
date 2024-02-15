@@ -18,7 +18,7 @@ After achieving code parity with the existing live version, new features were ad
 
 # Changed features
 * project-wide namespace was changed to `io.github.arcaneplugins.levelledmobs`. This will break existing 3rd party integrations into LevelledMobs.
-* commands `/lm rules show_rule`, `/lm rules_show_all` and `/lm rules show_effective` have a much better formatted output with friendly names for each value and is grouped into categories.
+* commands `/lm rules show-rule`, `/lm rules show-all` and `/lm rules show-effective` have a much better formatted output with friendly names for each value and is grouped into categories.
 
 # Removed features
 * removed support for Minecraft versions 1.18 and older
