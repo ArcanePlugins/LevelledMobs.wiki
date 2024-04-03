@@ -18,7 +18,7 @@ To view the permissions in more depth, please see the Permissions page of this w
   * `force_all`                - forces all mobs to be reevaluated by LevelledMobs
   * `help_discord`             - shows the link to join Arcane Plugins Discord
   * `help_wiki`                - shows the link for this wiki
-  * `reset <easy/normal/hard>` - resets the rules.yml with a predefined difficulty
+  * `reset <options>`          - resets the rules.yml with the predefined default difficulty challenges
   * `show_all`                 - shows all rules as configured in rules.yml
   * `show_effective`           - shows current rules applicable to the mob closest to you
   * `show_rule <name>`         - shows the specified rule
