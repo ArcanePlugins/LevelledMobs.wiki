@@ -28,9 +28,9 @@ Every donation, Spigot review, or GitHub star we receive helps to continue the d
 
 ### lokka30
 > ###### Development; Documentation
-> Founder of LevelledMobs, taking major maintenance roles for LM1 and LM2, being the sole maintainer of the former. lokka30 worked alongside Oath in LM v2.6 to construct the deepest foundational logic that comprised the 'New Settings' system, where through Penal's development became the Rules System, a keystone of LM3's release. Aside from development on the upcoming LM4, lokka30 'keeps the lights on' by guiding the project's direction, and periodically provides support on the Discord and keeps Wiki information up-to-date.
-> * `Ko-fi` https://ko-fi.com/lokka30
-> * `PayPal` https://paypal.me/lachlanadamson
+> Founder of LevelledMobs, taking major maintenance roles for LM1 and LM2, being the sole maintainer of the former. lokka30 worked alongside Oath in LM v2.6/v3.0 to construct the deepest foundational logic that comprised the 'New Settings' system, where through Penal's development became the Rules System, a keystone of LM3's release. lokka30 'keeps the lights on' by guiding the project's direction, and periodically provides support on the Discord and keeps Wiki information up-to-date.
+>
+> I've removed my donation links - please support PenalBuffalo and UltimaOath instead. :)
 
 ***
 
