@@ -5,34 +5,49 @@ This page was last updated for LevelledMobs 3.1.0 b475
 ***
 
 # Maven Dependency
-Add the JitPack repository.
+### Maven
+Add the repository.
 ```xml
 <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+    <id>Central Sonatype</id>
+    <url>https://central.sonatype.com/</url>
 </repository>
 ```
 
 Add the LevelledMobs dependency.
 ```xml
 <dependency>
-    <groupId>com.github.lokka30</groupId>
-    <artifactId>LevelledMobs</artifactId>
-    <version>REPLACE ME</version>
+    <groupId>io.github.arcaneplugins</groupId>
+    <artifactId>LevelledMobs-plugin</artifactId>
+    <version>4.0.2</version>
 </dependency>
+```
+
+### Gradle
+
+Add the repository.
+```kotlin
+repositories {
+    maven("https://central.sonatype.com/")
+}
+```
+
+Add the LevelledMobs dependency.
+```kotlin
+implementation("io.github.arcaneplugins:levelledmobs-plugin:4.0.2")
 ```
 Replace `REPLACE ME` with the latest version (not including build number!) of LevelledMobs, e.g. `3.1.0`.
 
 # Accessing LevelledMobs directly
-We offer the [LevelInterface](https://github.com/lokka30/LevelledMobs/blob/master/src/main/java/me/lokka30/levelledmobs/LevelInterface.java) class to interact directly with LevelledMobs.
+We offer the [LevelInterface](https://github.com/ArcanePlugins/LevelledMobs/blob/master/levelledmobs-plugin/src/main/kotlin/io/github/arcaneplugins/levelledmobs/LevelInterface.kt) class to interact directly with LevelledMobs.
 
 # Events
-We also offer a bunch of [events](https://github.com/lokka30/LevelledMobs/tree/master/src/main/java/me/lokka30/levelledmobs/events) which you can listen to and modify.
+We also offer a bunch of [events](https://github.com/ArcanePlugins/LevelledMobs/tree/master/levelledmobs-plugin/src/main/kotlin/io/github/arcaneplugins/levelledmobs/events) which you can listen to and modify.
 
 You can prevent mobs from being levelled, run stuff after they have been levelled, and so on.
 
 # Javadocs
-You may view the [javadocs](https://lokka30.github.io/LevelledMobs/) we have compiled so far.
+You may view the [javadocs](https://arcaneplugins.github.io/LevelledMobs/) we have compiled so far.
 
 These show our code documentation which we are gradually improving.
 
