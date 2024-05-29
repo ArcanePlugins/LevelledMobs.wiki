@@ -1,13 +1,17 @@
 <div align="center">
 
+# Welcome to the LevelledMobs 3 Wiki<br />[Outdated]
+Note: This wiki is out of date for any version of LevelledMobs 4 or higher.<br />Please refer to the new wiki for LevelledMobs 4 here:<br />https://arcaneplugins.gitbook.io/levelledmobs-the-ultimate-mob-levelling-solution
+
+<br />
+
 <img src="https://i.ibb.co/ySgMPd0/Levelled-Mobs-Banner-v2-0.png" alt="LevelledMobs Banner Graphic" height="300px"></img>
 
-# Welcome to the (old )LM Wiki
-Note this wiki is out of date as of version 4.0. Please refer to the new docs here: https://arcaneplugins.gitbook.io/levelledmobs-the-ultimate-mob-levelling-solution
+<br /><br /><br />
 
 **Learn how to install and use LevelledMobs! 😀**
 
-<br /><br />
+
 
 ### About & Download
 
