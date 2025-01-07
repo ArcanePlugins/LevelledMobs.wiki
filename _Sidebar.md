@@ -1,3 +1,9 @@
+***
+
+# ⚠️ Note: This wiki is out of date for any version of LevelledMobs 4 or higher.<br />Please refer to the new wiki for LevelledMobs 4 [here](https://arcaneplugins.gitbook.io/levelledmobs-the-ultimate-mob-levelling-solution). ⚠️
+
+***
+
 # 📜 Wiki Navigation
 
 ***
